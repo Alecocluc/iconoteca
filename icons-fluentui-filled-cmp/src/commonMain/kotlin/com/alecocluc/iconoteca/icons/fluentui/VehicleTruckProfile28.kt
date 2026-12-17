@@ -1,0 +1,70 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.VehicleTruckProfile28: ImageVector
+    get() {
+        if (_VehicleTruckProfile28 != null) {
+            return _VehicleTruckProfile28!!
+        }
+        _VehicleTruckProfile28 = ImageVector.Builder(
+            name = "VehicleTruckProfile28",
+            defaultWidth = 28.dp,
+            defaultHeight = 28.dp,
+            viewportWidth = 28f,
+            viewportHeight = 28f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(2f, 5.75f)
+                arcTo(2.75f, 2.75f, 0f, false, true, 4.75f, 3f)
+                horizontalLineToRelative(11.5f)
+                arcTo(2.75f, 2.75f, 0f, false, true, 19f, 5.75f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(2.24f)
+                curveToRelative(1.06f, 0f, 2.02f, 0.6f, 2.48f, 1.56f)
+                lineToRelative(2.01f, 4.2f)
+                curveToRelative(0.18f, 0.38f, 0.27f, 0.78f, 0.27f, 1.2f)
+                verticalLineToRelative(6.29f)
+                arcTo(2.75f, 2.75f, 0f, false, true, 23.25f, 23f)
+                horizontalLineToRelative(-2.29f)
+                arcToRelative(3.5f, 3.5f, 0f, false, true, -6.92f, 0f)
+                horizontalLineToRelative(-2.08f)
+                arcToRelative(3.5f, 3.5f, 0f, false, true, -6.92f, 0f)
+                horizontalLineToRelative(-0.29f)
+                arcTo(2.75f, 2.75f, 0f, false, true, 2f, 20.25f)
+                verticalLineTo(5.75f)
+                close()
+                moveTo(15.56f, 23f)
+                arcToRelative(2f, 2f, 0f, true, false, 3.88f, -1f)
+                arcToRelative(2f, 2f, 0f, false, false, -3.88f, 1f)
+                close()
+                moveTo(8.5f, 24.5f)
+                arcToRelative(2f, 2f, 0f, true, false, 0f, -4f)
+                arcToRelative(2f, 2f, 0f, false, false, 0f, 4f)
+                close()
+                moveToRelative(16f, -6.5f)
+                horizontalLineToRelative(-1.75f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 0f, 1.5f)
+                horizontalLineToRelative(1.75f)
+                verticalLineTo(18f)
+                close()
+                moveTo(19f, 13f)
+                horizontalLineToRelative(5.18f)
+                lineToRelative(-1.81f, -3.79f)
+                curveToRelative(-0.21f, -0.43f, -0.65f, -0.71f, -1.13f, -0.71f)
+                horizontalLineTo(19f)
+                verticalLineTo(13f)
+                close()
+            }
+        }.build()
+        return _VehicleTruckProfile28!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _VehicleTruckProfile28: ImageVector? = null

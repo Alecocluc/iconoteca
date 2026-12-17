@@ -1,0 +1,59 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.NestCamWiredStand: ImageVector
+    get() {
+        if (_NestCamWiredStand != null) {
+            return _NestCamWiredStand!!
+        }
+        _NestCamWiredStand = ImageVector.Builder(
+            name = "NestCamWiredStand",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(320f, 920f)
+                quadTo(303f, 920f, 291.5f, 908.5f)
+                quadTo(280f, 897f, 280f, 880f)
+                lineTo(280f, 800f)
+                quadTo(280f, 716f, 338.5f, 658f)
+                quadTo(397f, 600f, 480f, 600f)
+                quadTo(497f, 600f, 512f, 602f)
+                quadTo(527f, 604f, 542f, 609f)
+                lineTo(566f, 572f)
+                lineTo(469f, 563f)
+                quadTo(371f, 553f, 305.5f, 480.5f)
+                quadTo(240f, 408f, 240f, 310f)
+                quadTo(240f, 210f, 305.5f, 137.5f)
+                quadTo(371f, 65f, 469f, 56f)
+                lineTo(656f, 37f)
+                quadTo(682f, 35f, 701.5f, 52.5f)
+                quadTo(721f, 70f, 721f, 97f)
+                lineTo(721f, 521f)
+                quadTo(721f, 548f, 701.5f, 565.5f)
+                quadTo(682f, 583f, 656f, 581f)
+                lineTo(634f, 579f)
+                lineTo(596f, 636f)
+                quadTo(634f, 663f, 657f, 706f)
+                quadTo(680f, 749f, 680f, 800f)
+                lineTo(680f, 880f)
+                quadTo(680f, 897f, 668.5f, 908.5f)
+                quadTo(657f, 920f, 640f, 920f)
+                lineTo(320f, 920f)
+                close()
+            }
+        }.build()
+        return _NestCamWiredStand!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _NestCamWiredStand: ImageVector? = null

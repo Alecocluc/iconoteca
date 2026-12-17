@@ -1,0 +1,89 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Rounded.ChildCare: ImageVector
+    get() {
+        if (_ChildCare != null) {
+            return _ChildCare!!
+        }
+        _ChildCare = ImageVector.Builder(
+            name = "ChildCare",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13.25f, 10.5f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 2.5f, 0f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, -2.5f, 0f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(8.25f, 10.5f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 2.5f, 0f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, -2.5f, 0f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(16.1f, 14f)
+                horizontalLineTo(7.9f)
+                curveToRelative(-0.19f, 0f, -0.32f, 0.2f, -0.23f, 0.37f)
+                curveTo(8.5f, 15.94f, 10.13f, 17f, 12f, 17f)
+                reflectiveCurveToRelative(3.5f, -1.06f, 4.33f, -2.63f)
+                arcToRelative(0.262f, 0.262f, 0f, false, false, -0.23f, -0.37f)
+                close()
+                moveToRelative(6.84f, -2.66f)
+                arcToRelative(4.008f, 4.008f, 0f, false, false, -2.81f, -3.17f)
+                arcToRelative(9.114f, 9.114f, 0f, false, false, -2.19f, -2.91f)
+                curveTo(16.36f, 3.85f, 14.28f, 3f, 12f, 3f)
+                reflectiveCurveToRelative(-4.36f, 0.85f, -5.94f, 2.26f)
+                curveToRelative(-0.92f, 0.81f, -1.67f, 1.8f, -2.19f, 2.91f)
+                arcToRelative(3.994f, 3.994f, 0f, false, false, -2.81f, 3.17f)
+                curveToRelative(-0.04f, 0.21f, -0.06f, 0.43f, -0.06f, 0.66f)
+                curveToRelative(0f, 0.23f, 0.02f, 0.45f, 0.06f, 0.66f)
+                arcToRelative(4.008f, 4.008f, 0f, false, false, 2.81f, 3.17f)
+                arcToRelative(8.977f, 8.977f, 0f, false, false, 2.17f, 2.89f)
+                curveTo(7.62f, 20.14f, 9.71f, 21f, 12f, 21f)
+                reflectiveCurveToRelative(4.38f, -0.86f, 5.97f, -2.28f)
+                curveToRelative(0.9f, -0.8f, 1.65f, -1.79f, 2.17f, -2.89f)
+                arcToRelative(3.998f, 3.998f, 0f, false, false, 2.8f, -3.17f)
+                curveToRelative(0.04f, -0.21f, 0.06f, -0.43f, 0.06f, -0.66f)
+                curveToRelative(0f, -0.23f, -0.02f, -0.45f, -0.06f, -0.66f)
+                close()
+                moveTo(19f, 14f)
+                curveToRelative(-0.1f, 0f, -0.19f, -0.02f, -0.29f, -0.03f)
+                curveToRelative(-0.2f, 0.67f, -0.49f, 1.29f, -0.86f, 1.86f)
+                curveTo(16.6f, 17.74f, 14.45f, 19f, 12f, 19f)
+                reflectiveCurveToRelative(-4.6f, -1.26f, -5.85f, -3.17f)
+                curveToRelative(-0.37f, -0.57f, -0.66f, -1.19f, -0.86f, -1.86f)
+                curveToRelative(-0.1f, 0.01f, -0.19f, 0.03f, -0.29f, 0.03f)
+                curveToRelative(-1.1f, 0f, -2f, -0.9f, -2f, -2f)
+                reflectiveCurveToRelative(0.9f, -2f, 2f, -2f)
+                curveToRelative(0.1f, 0f, 0.19f, 0.02f, 0.29f, 0.03f)
+                curveToRelative(0.2f, -0.67f, 0.49f, -1.29f, 0.86f, -1.86f)
+                curveTo(7.4f, 6.26f, 9.55f, 5f, 12f, 5f)
+                reflectiveCurveToRelative(4.6f, 1.26f, 5.85f, 3.17f)
+                curveToRelative(0.37f, 0.57f, 0.66f, 1.19f, 0.86f, 1.86f)
+                curveToRelative(0.1f, -0.01f, 0.19f, -0.03f, 0.29f, -0.03f)
+                curveToRelative(1.1f, 0f, 2f, 0.9f, 2f, 2f)
+                reflectiveCurveToRelative(-0.9f, 2f, -2f, 2f)
+                close()
+            }
+        }.build()
+        return _ChildCare!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ChildCare: ImageVector? = null

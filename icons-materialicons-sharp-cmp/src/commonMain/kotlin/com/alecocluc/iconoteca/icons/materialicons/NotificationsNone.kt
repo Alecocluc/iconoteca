@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.NotificationsNone: ImageVector
+    get() {
+        if (_NotificationsNone != null) {
+            return _NotificationsNone!!
+        }
+        _NotificationsNone = ImageVector.Builder(
+            name = "NotificationsNone",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12f, 22f)
+                curveToRelative(1.1f, 0f, 2f, -0.9f, 2f, -2f)
+                horizontalLineToRelative(-4f)
+                curveToRelative(0f, 1.1f, 0.9f, 2f, 2f, 2f)
+                close()
+                moveToRelative(6f, -6f)
+                verticalLineToRelative(-5f)
+                curveToRelative(0f, -3.07f, -1.63f, -5.64f, -4.5f, -6.32f)
+                verticalLineTo(2.5f)
+                horizontalLineToRelative(-3f)
+                verticalLineToRelative(2.18f)
+                curveTo(7.64f, 5.36f, 6f, 7.92f, 6f, 11f)
+                verticalLineToRelative(5f)
+                lineToRelative(-2f, 2f)
+                verticalLineToRelative(1f)
+                horizontalLineToRelative(16f)
+                verticalLineToRelative(-1f)
+                lineToRelative(-2f, -2f)
+                close()
+                moveToRelative(-2f, 1f)
+                horizontalLineTo(8f)
+                verticalLineToRelative(-6f)
+                curveToRelative(0f, -2.48f, 1.51f, -4.5f, 4f, -4.5f)
+                reflectiveCurveToRelative(4f, 2.02f, 4f, 4.5f)
+                verticalLineToRelative(6f)
+                close()
+            }
+        }.build()
+        return _NotificationsNone!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _NotificationsNone: ImageVector? = null

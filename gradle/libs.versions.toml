@@ -1,0 +1,17 @@
+# Single source of truth for plugin/toolchain versions (ARCHITECTURE §4).
+# Library/published version lives in gradle.properties (icons.version), read by
+# the icons.publish convention plugin.
+[versions]
+kotlin = "2.4.10"
+composeMultiplatform = "1.11.1"
+agp = "9.3.0"
+vanniktechPublish = "0.37.0"
+foojay = "1.0.0"
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
+androidLibrary = { id = "com.android.library", version.ref = "agp" }
+vanniktechMavenPublish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktechPublish" }

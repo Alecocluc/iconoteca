@@ -1,0 +1,87 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.AirportShuttle: ImageVector
+    get() {
+        if (_AirportShuttle != null) {
+            return _AirportShuttle!!
+        }
+        _AirportShuttle = ImageVector.Builder(
+            name = "AirportShuttle",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(152f, 727.92f)
+                quadTo(120f, 695.83f, 120f, 650f)
+                lineTo(40f, 650f)
+                lineTo(40f, 270f)
+                quadTo(40f, 241.12f, 60.56f, 220.56f)
+                quadTo(81.13f, 200f, 110f, 200f)
+                lineTo(686f, 200f)
+                lineTo(920f, 434f)
+                lineTo(920f, 650f)
+                lineTo(840f, 650f)
+                quadTo(840f, 695.83f, 807.88f, 727.92f)
+                quadTo(775.76f, 760f, 729.88f, 760f)
+                quadTo(684f, 760f, 652f, 727.92f)
+                quadTo(620f, 695.83f, 620f, 650f)
+                lineTo(340f, 650f)
+                quadTo(340f, 696f, 307.88f, 728f)
+                quadTo(275.76f, 760f, 229.88f, 760f)
+                quadTo(184f, 760f, 152f, 727.92f)
+                close()
+                moveTo(600f, 400f)
+                lineTo(794f, 400f)
+                lineTo(654f, 260f)
+                lineTo(600f, 260f)
+                lineTo(600f, 400f)
+                close()
+                moveTo(350f, 400f)
+                lineTo(540f, 400f)
+                lineTo(540f, 260f)
+                lineTo(350f, 260f)
+                lineTo(350f, 400f)
+                close()
+                moveTo(100f, 400f)
+                lineTo(290f, 400f)
+                lineTo(290f, 260f)
+                lineTo(100f, 260f)
+                lineTo(100f, 400f)
+                close()
+                moveTo(272.5f, 692.64f)
+                quadTo(290f, 675.28f, 290f, 650.14f)
+                quadTo(290f, 625f, 272.64f, 607.5f)
+                quadTo(255.28f, 590f, 230.14f, 590f)
+                quadTo(205f, 590f, 187.5f, 607.36f)
+                quadTo(170f, 624.72f, 170f, 649.86f)
+                quadTo(170f, 675f, 187.36f, 692.5f)
+                quadTo(204.72f, 710f, 229.86f, 710f)
+                quadTo(255f, 710f, 272.5f, 692.64f)
+                close()
+                moveTo(772.5f, 692.64f)
+                quadTo(790f, 675.28f, 790f, 650.14f)
+                quadTo(790f, 625f, 772.64f, 607.5f)
+                quadTo(755.28f, 590f, 730.14f, 590f)
+                quadTo(705f, 590f, 687.5f, 607.36f)
+                quadTo(670f, 624.72f, 670f, 649.86f)
+                quadTo(670f, 675f, 687.36f, 692.5f)
+                quadTo(704.72f, 710f, 729.86f, 710f)
+                quadTo(755f, 710f, 772.5f, 692.64f)
+                close()
+            }
+        }.build()
+        return _AirportShuttle!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AirportShuttle: ImageVector? = null

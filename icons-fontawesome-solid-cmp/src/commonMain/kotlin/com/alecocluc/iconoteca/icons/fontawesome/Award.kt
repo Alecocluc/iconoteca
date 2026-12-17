@@ -1,0 +1,65 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.Award: ImageVector
+    get() {
+        if (_Award != null) {
+            return _Award!!
+        }
+        _Award = ImageVector.Builder(
+            name = "Award",
+            defaultWidth = 448.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 448f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(245.9f, -25.9f)
+                curveToRelative(-13.4f, -8.2f, -30.3f, -8.2f, -43.7f, 0f)
+                curveToRelative(-24.4f, 14.9f, -39.5f, 18.9f, -68.1f, 18.3f)
+                curveToRelative(-15.7f, -0.4f, -30.3f, 8.1f, -37.9f, 21.9f)
+                curveToRelative(-13.7f, 25.1f, -24.8f, 36.2f, -49.9f, 49.9f)
+                curveToRelative(-13.8f, 7.5f, -22.2f, 22.2f, -21.9f, 37.9f)
+                curveToRelative(0.7f, 28.6f, -3.4f, 43.7f, -18.3f, 68.1f)
+                curveToRelative(-8.2f, 13.4f, -8.2f, 30.3f, 0f, 43.7f)
+                curveToRelative(14.9f, 24.4f, 18.9f, 39.5f, 18.3f, 68.1f)
+                curveToRelative(-0.4f, 15.7f, 8.1f, 30.3f, 21.9f, 37.9f)
+                curveToRelative(22.1f, 12.1f, 33.3f, 22.1f, 45.1f, 41.5f)
+                lineTo(42.7f, 458.5f)
+                curveToRelative(-5.9f, 11.9f, -1.1f, 26.3f, 10.7f, 32.2f)
+                lineToRelative(86f, 43f)
+                curveToRelative(11.5f, 5.7f, 25.5f, 1.4f, 31.7f, -9.8f)
+                lineToRelative(52.8f, -95.1f)
+                lineToRelative(52.8f, 95.1f)
+                curveToRelative(6.2f, 11.2f, 20.2f, 15.6f, 31.7f, 9.8f)
+                lineToRelative(86f, -43f)
+                curveToRelative(11.9f, -5.9f, 16.7f, -20.3f, 10.7f, -32.2f)
+                lineToRelative(-48.6f, -97.2f)
+                curveToRelative(11.7f, -19.4f, 23f, -29.4f, 45.1f, -41.5f)
+                curveToRelative(13.8f, -7.5f, 22.2f, -22.2f, 21.9f, -37.9f)
+                curveToRelative(-0.7f, -28.6f, 3.4f, -43.7f, 18.3f, -68.1f)
+                curveToRelative(8.2f, -13.4f, 8.2f, -30.3f, 0f, -43.7f)
+                curveToRelative(-14.9f, -24.4f, -18.9f, -39.5f, -18.3f, -68.1f)
+                curveToRelative(0.4f, -15.7f, -8.1f, -30.3f, -21.9f, -37.9f)
+                curveToRelative(-25.1f, -13.7f, -36.2f, -24.8f, -49.9f, -49.9f)
+                curveToRelative(-7.5f, -13.8f, -22.2f, -22.2f, -37.9f, -21.9f)
+                curveToRelative(-28.6f, 0.7f, -43.7f, -3.4f, -68.1f, -18.3f)
+                close()
+                moveTo(224f, 96f)
+                arcToRelative(96f, 96f, 0f, true, true, 0f, 192f)
+                arcToRelative(96f, 96f, 0f, true, true, 0f, -192f)
+                close()
+            }
+        }.build()
+        return _Award!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Award: ImageVector? = null

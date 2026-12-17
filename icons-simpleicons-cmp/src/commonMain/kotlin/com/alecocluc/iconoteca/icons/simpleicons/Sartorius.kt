@@ -1,0 +1,145 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Sartorius: ImageVector
+    get() {
+        if (_Sartorius != null) {
+            return _Sartorius!!
+        }
+        _Sartorius = ImageVector.Builder(
+            name = "Sartorius",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(21.3766f, 12.4988f)
+                curveToRelative(0f, 0.6105f, -0.2898f, 1.0715f, -0.9317f, 1.0715f)
+                reflectiveCurveToRelative(-0.9315f, -0.4733f, -0.9315f, -1.0715f)
+                verticalLineTo(9.988f)
+                horizontalLineToRelative(-0.588f)
+                verticalLineToRelative(2.51f)
+                curveToRelative(0f, 0.8212f, 0.5135f, 1.5959f, 1.5195f, 1.5959f)
+                curveToRelative(0.9829f, 0f, 1.5097f, -0.7747f, 1.5097f, -1.5958f)
+                verticalLineToRelative(-0.1646f)
+                horizontalLineToRelative(-0.578f)
+                close()
+                moveToRelative(-3.8398f, 1.5133f)
+                horizontalLineToRelative(0.588f)
+                verticalLineTo(9.988f)
+                horizontalLineToRelative(-0.588f)
+                close()
+                moveToRelative(-5.3263f, -4.0183f)
+                horizontalLineToRelative(-0.095f)
+                verticalLineToRelative(0.5125f)
+                horizontalLineToRelative(0.095f)
+                curveToRelative(0.8374f, 0f, 1.498f, 0.6697f, 1.498f, 1.5316f)
+                curveToRelative(0f, 0.8678f, -0.6606f, 1.5375f, -1.498f, 1.5375f)
+                reflectiveCurveToRelative(-1.4991f, -0.6697f, -1.4991f, -1.5375f)
+                horizontalLineToRelative(-0.5463f)
+                curveToRelative(0f, 1.1473f, 0.905f, 2.05f, 2.0454f, 2.05f)
+                reflectiveCurveToRelative(2.0442f, -0.9027f, 2.0442f, -2.05f)
+                curveToRelative(0f, -1.1415f, -0.9038f, -2.044f, -2.0442f, -2.044f)
+                moveToRelative(11.052f, 1.7986f)
+                curveToRelative(-0.2856f, -0.1283f, -0.6287f, -0.1934f, -0.8787f, -0.2983f)
+                curveToRelative(-0.2737f, -0.1168f, -0.3738f, -0.2753f, -0.3738f, -0.5377f)
+                curveToRelative(0f, -0.315f, 0.2618f, -0.5543f, 0.6604f, -0.5543f)
+                curveToRelative(0.5237f, 0f, 0.768f, 0.2568f, 0.7796f, 0.6302f)
+                horizontalLineToRelative(0.5294f)
+                curveToRelative(0.0178f, -0.5835f, -0.4045f, -1.1262f, -1.309f, -1.1262f)
+                curveToRelative(-0.7437f, 0f, -1.2386f, 0.4611f, -1.2386f, 1.0445f)
+                curveToRelative(0f, 0.495f, 0.231f, 0.7768f, 0.5999f, 0.9751f)
+                curveToRelative(0.2856f, 0.1517f, 0.5851f, 0.1868f, 0.8648f, 0.2917f)
+                curveToRelative(0.4089f, 0.1513f, 0.5329f, 0.3598f, 0.5329f, 0.6551f)
+                curveToRelative(0f, 0.4044f, -0.278f, 0.6626f, -0.7362f, 0.6626f)
+                horizontalLineToRelative(-0.058f)
+                verticalLineToRelative(0.4782f)
+                horizontalLineToRelative(0.0348f)
+                curveToRelative(0.8139f, 0f, 1.33f, -0.5083f, 1.33f, -1.1435f)
+                curveToRelative(0.0001f, -0.4174f, -0.2027f, -0.8387f, -0.7375f, -1.0774f)
+                moveToRelative(-6.4054f, -0.5346f)
+                curveToRelative(0f, -0.728f, -0.5226f, -1.2695f, -1.277f, -1.2695f)
+                horizontalLineToRelative(-1.194f)
+                verticalLineToRelative(0.5302f)
+                horizontalLineToRelative(1.1752f)
+                curveToRelative(0.38f, 0f, 0.7484f, 0.297f, 0.7484f, 0.739f)
+                curveToRelative(0f, 0.4252f, -0.3387f, 0.7455f, -0.7662f, 0.7455f)
+                horizontalLineToRelative(-0.62f)
+                verticalLineToRelative(0.53f)
+                lineToRelative(0.467f, -0.0046f)
+                lineToRelative(0.7814f, 1.484f)
+                horizontalLineToRelative(0.6475f)
+                lineToRelative(-0.8442f, -1.552f)
+                curveToRelative(0.4416f, -0.1346f, 0.8819f, -0.5913f, 0.8819f, -1.2032f)
+                close()
+                moveTo(11.3194f, 9.988f)
+                horizontalLineTo(8.3478f)
+                verticalLineToRelative(0.5293f)
+                horizontalLineToRelative(0.7138f)
+                verticalLineToRelative(3.495f)
+                horizontalLineToRelative(0.5819f)
+                verticalLineToRelative(-3.495f)
+                horizontalLineToRelative(1.6759f)
+                close()
+                moveToRelative(-7.312f, 0f)
+                lineTo(2.469f, 14.0123f)
+                horizontalLineToRelative(0.5705f)
+                lineToRelative(1.2708f, -3.3314f)
+                lineToRelative(1.3126f, 3.3314f)
+                horizontalLineToRelative(0.6118f)
+                lineTo(4.6132f, 9.988f)
+                close()
+                moveTo(0.553f, 12.761f)
+                verticalLineToRelative(-0.215f)
+                horizontalLineTo(0.0005f)
+                verticalLineToRelative(0.2147f)
+                curveToRelative(-0.0178f, 0.652f, 0.4202f, 1.2525f, 1.412f, 1.2525f)
+                horizontalLineToRelative(0.0355f)
+                verticalLineToRelative(-0.4887f)
+                horizontalLineToRelative(-0.0356f)
+                curveToRelative(-0.5287f, 0f, -0.8594f, -0.3379f, -0.8594f, -0.7632f)
+                close()
+                moveToRelative(1.4118f, -0.9614f)
+                curveToRelative(-0.2852f, -0.128f, -0.6474f, -0.198f, -0.897f, -0.303f)
+                curveToRelative(-0.2732f, -0.1159f, -0.3564f, -0.2795f, -0.3564f, -0.5417f)
+                curveToRelative(0f, -0.3146f, 0.2608f, -0.5534f, 0.6594f, -0.5534f)
+                curveToRelative(0.5227f, 0f, 0.7662f, 0.2563f, 0.7781f, 0.6292f)
+                horizontalLineToRelative(0.5285f)
+                curveToRelative(0.0178f, -0.5827f, -0.4039f, -1.1245f, -1.3069f, -1.1245f)
+                curveToRelative(-0.7426f, 0f, -1.2415f, 0.4602f, -1.2416f, 1.0433f)
+                curveToRelative(0f, 0.466f, 0.1903f, 0.7806f, 0.5822f, 0.9785f)
+                curveToRelative(0.2852f, 0.145f, 0.594f, 0.1865f, 0.8733f, 0.2913f)
+                curveToRelative(0.297f, 0.1107f, 0.41f, 0.204f, 0.4514f, 0.3671f)
+                horizontalLineToRelative(0.6f)
+                curveToRelative(-0.0829f, -0.3437f, -0.3146f, -0.6229f, -0.671f, -0.7865f)
+                close()
+                moveToRelative(6.1307f, -0.5426f)
+                curveToRelative(0f, -0.728f, -0.5226f, -1.2695f, -1.277f, -1.2695f)
+                horizontalLineToRelative(-1.216f)
+                verticalLineToRelative(0.53f)
+                horizontalLineToRelative(1.1972f)
+                curveToRelative(0.38f, 0f, 0.7483f, 0.297f, 0.7483f, 0.739f)
+                curveToRelative(0f, 0.4252f, -0.3385f, 0.7454f, -0.7661f, 0.7454f)
+                horizontalLineToRelative(-0.6415f)
+                verticalLineToRelative(0.53f)
+                lineToRelative(0.4894f, -0.0046f)
+                lineToRelative(0.7812f, 1.484f)
+                horizontalLineToRelative(0.6474f)
+                lineToRelative(-0.8437f, -1.552f)
+                curveToRelative(0.4405f, -0.1334f, 0.8808f, -0.59f, 0.8808f, -1.202f)
+                close()
+            }
+        }.build()
+        return _Sartorius!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Sartorius: ImageVector? = null

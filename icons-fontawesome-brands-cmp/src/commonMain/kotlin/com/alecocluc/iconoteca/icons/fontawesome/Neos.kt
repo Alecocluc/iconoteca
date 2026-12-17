@@ -1,0 +1,81 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Neos: ImageVector
+    get() {
+        if (_Neos != null) {
+            return _Neos!!
+        }
+        _Neos = ImageVector.Builder(
+            name = "Neos",
+            defaultWidth = 448.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 448f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(383.8f, 512f)
+                lineToRelative(-95.1f, 0f)
+                lineToRelative(-108.2f, -154.5f)
+                lineToRelative(0f, 91.1f)
+                lineToRelative(-86.4f, 63.4f)
+                lineToRelative(-97.7f, 0f)
+                lineToRelative(0f, -482.2f)
+                lineToRelative(40.5f, -29.8f)
+                lineToRelative(108f, 0f)
+                lineToRelative(123.7f, 176.1f)
+                lineToRelative(0f, -112.7f)
+                lineToRelative(86.4f, -63.4f)
+                lineToRelative(97.7f, 0f)
+                lineToRelative(0f, 461.5f)
+                lineToRelative(-68.9f, 50.5f)
+                close()
+                moveTo(7.2f, 35.3f)
+                lineToRelative(0f, 460.7f)
+                lineToRelative(72f, -52.9f)
+                lineToRelative(0f, -249.1f)
+                lineToRelative(215.5f, 307.6f)
+                lineToRelative(84.8f, 0f)
+                lineToRelative(52.4f, -38.2f)
+                lineToRelative(-78.3f, 0f)
+                lineToRelative(-316.1f, -450.5f)
+                lineToRelative(-30.2f, 22.3f)
+                close()
+                moveTo(89.7f, 501.9f)
+                lineToRelative(80f, -58.8f)
+                lineToRelative(0f, -101f)
+                lineToRelative(-79.8f, -114.4f)
+                lineToRelative(0f, 220.9f)
+                lineToRelative(-72.6f, 53.3f)
+                lineToRelative(72.3f, 0f)
+                lineToRelative(0f, 0f)
+                close()
+                moveTo(49f, 10.8f)
+                lineToRelative(310.6f, 442.6f)
+                lineToRelative(82.4f, 0f)
+                lineToRelative(0f, -442.6f)
+                lineToRelative(-79.8f, 0f)
+                lineToRelative(0f, 317.6f)
+                lineToRelative(-222.9f, -317.6f)
+                lineToRelative(-90.3f, 0f)
+                close()
+                moveTo(279.4f, 191.6f)
+                lineToRelative(72f, 102.8f)
+                lineToRelative(0f, -278.5f)
+                lineToRelative(-72f, 53f)
+                lineToRelative(0f, 122.7f)
+                close()
+            }
+        }.build()
+        return _Neos!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Neos: ImageVector? = null

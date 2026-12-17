@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.CameraSwitch20: ImageVector
+    get() {
+        if (_CameraSwitch20 != null) {
+            return _CameraSwitch20!!
+        }
+        _CameraSwitch20 = ImageVector.Builder(
+            name = "CameraSwitch20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14.15f, 2.15f)
+                curveToRelative(0.2f, -0.2f, 0.5f, -0.2f, 0.7f, 0f)
+                lineToRelative(2f, 2f)
+                curveToRelative(0.2f, 0.2f, 0.2f, 0.5f, 0f, 0.7f)
+                lineToRelative(-2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.7f, -0.7f)
+                lineTo(15.29f, 5f)
+                horizontalLineTo(4f)
+                arcToRelative(1f, 1f, 0f, false, false, -1f, 1f)
+                verticalLineToRelative(6.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -1f, 0f)
+                verticalLineTo(6f)
+                curveToRelative(0f, -1.1f, 0.9f, -2f, 2f, -2f)
+                horizontalLineToRelative(11.3f)
+                lineToRelative(-1.15f, -1.15f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, -0.7f)
+                close()
+                moveTo(17f, 14f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineTo(4.7f)
+                lineToRelative(1.15f, -1.15f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.7f, -0.7f)
+                lineToRelative(-2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 0.7f)
+                lineToRelative(2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.7f, -0.7f)
+                lineTo(4.71f, 16f)
+                horizontalLineTo(16f)
+                arcToRelative(2f, 2f, 0f, false, false, 2f, -2f)
+                verticalLineTo(7.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -1f, 0f)
+                verticalLineTo(14f)
+                close()
+                moveToRelative(-4f, -4f)
+                arcToRelative(3f, 3f, 0f, true, true, -6f, 0f)
+                arcToRelative(3f, 3f, 0f, false, true, 6f, 0f)
+                close()
+            }
+        }.build()
+        return _CameraSwitch20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CameraSwitch20: ImageVector? = null

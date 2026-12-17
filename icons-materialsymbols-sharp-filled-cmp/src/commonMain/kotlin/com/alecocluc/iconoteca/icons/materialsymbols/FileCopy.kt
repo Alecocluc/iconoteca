@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.FileCopy: ImageVector
+    get() {
+        if (_FileCopy != null) {
+            return _FileCopy!!
+        }
+        _FileCopy = ImageVector.Builder(
+            name = "FileCopy",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(200f, 800f)
+                lineTo(200f, 40f)
+                lineTo(608f, 40f)
+                lineTo(840f, 272f)
+                lineTo(840f, 800f)
+                lineTo(200f, 800f)
+                close()
+                moveTo(578f, 298f)
+                lineTo(780f, 298f)
+                lineTo(578f, 100f)
+                lineTo(578f, 298f)
+                close()
+                moveTo(80f, 920f)
+                lineTo(80f, 241f)
+                lineTo(140f, 241f)
+                lineTo(140f, 860f)
+                lineTo(638f, 860f)
+                lineTo(638f, 920f)
+                lineTo(80f, 920f)
+                close()
+            }
+        }.build()
+        return _FileCopy!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FileCopy: ImageVector? = null

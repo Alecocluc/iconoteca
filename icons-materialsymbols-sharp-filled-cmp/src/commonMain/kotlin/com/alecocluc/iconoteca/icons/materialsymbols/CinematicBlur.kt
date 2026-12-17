@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.CinematicBlur: ImageVector
+    get() {
+        if (_CinematicBlur != null) {
+            return _CinematicBlur!!
+        }
+        _CinematicBlur = ImageVector.Builder(
+            name = "CinematicBlur",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(140f, 120f)
+                lineTo(214f, 272f)
+                lineTo(344f, 272f)
+                lineTo(270f, 120f)
+                lineTo(359f, 120f)
+                lineTo(433f, 272f)
+                lineTo(563f, 272f)
+                lineTo(489f, 120f)
+                lineTo(578f, 120f)
+                lineTo(652f, 272f)
+                lineTo(782f, 272f)
+                lineTo(708f, 120f)
+                lineTo(880f, 120f)
+                lineTo(880f, 840f)
+                lineTo(80f, 840f)
+                lineTo(80f, 120f)
+                lineTo(140f, 120f)
+                close()
+                moveTo(320f, 720f)
+                lineTo(640f, 720f)
+                lineTo(640f, 688f)
+                quadTo(640f, 646f, 597.5f, 623f)
+                quadTo(555f, 600f, 480f, 600f)
+                quadTo(405f, 600f, 362.5f, 623f)
+                quadTo(320f, 646f, 320f, 688f)
+                lineTo(320f, 720f)
+                close()
+                moveTo(532.5f, 518.5f)
+                quadTo(554f, 497f, 554f, 466f)
+                quadTo(554f, 435f, 532.5f, 413.5f)
+                quadTo(511f, 392f, 480f, 392f)
+                quadTo(449f, 392f, 427.5f, 413.5f)
+                quadTo(406f, 435f, 406f, 466f)
+                quadTo(406f, 497f, 427.5f, 518.5f)
+                quadTo(449f, 540f, 480f, 540f)
+                quadTo(511f, 540f, 532.5f, 518.5f)
+                close()
+            }
+        }.build()
+        return _CinematicBlur!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CinematicBlur: ImageVector? = null

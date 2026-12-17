@@ -1,0 +1,65 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.HouseholdSupplies: ImageVector
+    get() {
+        if (_HouseholdSupplies != null) {
+            return _HouseholdSupplies!!
+        }
+        _HouseholdSupplies = ImageVector.Builder(
+            name = "HouseholdSupplies",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(240f, 880f)
+                lineTo(240f, 635f)
+                quadTo(240f, 554f, 264f, 478.5f)
+                quadTo(288f, 403f, 342f, 329f)
+                quadTo(297f, 331f, 268.5f, 301.5f)
+                quadTo(240f, 272f, 240f, 232f)
+                lineTo(240f, 184f)
+                quadTo(240f, 139f, 274.5f, 110f)
+                quadTo(309f, 81f, 351f, 85f)
+                lineTo(761f, 129f)
+                lineTo(761f, 288f)
+                lineTo(684f, 295f)
+                quadTo(693f, 344f, 720f, 383.5f)
+                quadTo(747f, 423f, 780f, 448f)
+                lineTo(750f, 498f)
+                quadTo(704f, 472f, 670.5f, 415.5f)
+                quadTo(637f, 359f, 624f, 301f)
+                lineTo(547f, 310f)
+                quadTo(555f, 370f, 578f, 423.5f)
+                quadTo(601f, 477f, 637f, 534f)
+                quadTo(656f, 563f, 665.5f, 600.5f)
+                quadTo(675f, 638f, 675f, 674f)
+                lineTo(675f, 880f)
+                lineTo(240f, 880f)
+                close()
+                moveTo(301f, 184f)
+                lineTo(301f, 232f)
+                quadTo(301f, 252f, 316.5f, 262.5f)
+                quadTo(332f, 273f, 349f, 270f)
+                lineTo(701f, 233f)
+                lineTo(701f, 182f)
+                lineTo(349f, 145f)
+                quadTo(332f, 143f, 316.5f, 153.5f)
+                quadTo(301f, 164f, 301f, 184f)
+                close()
+            }
+        }.build()
+        return _HouseholdSupplies!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _HouseholdSupplies: ImageVector? = null

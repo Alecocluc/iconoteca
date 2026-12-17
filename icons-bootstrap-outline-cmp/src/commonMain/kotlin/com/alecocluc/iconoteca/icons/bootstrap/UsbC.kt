@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.bootstrap
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Bootstrap.Outline.UsbC: ImageVector
+    get() {
+        if (_UsbC != null) {
+            return _UsbC!!
+        }
+        _UsbC = ImageVector.Builder(
+            name = "UsbC",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(3.5f, 7.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 1f)
+                horizontalLineToRelative(9f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, -1f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(0f, 8f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                horizontalLineToRelative(10f)
+                arcToRelative(3f, 3f, 0f, true, true, 0f, 6f)
+                horizontalLineTo(3f)
+                arcToRelative(3f, 3f, 0f, false, true, -3f, -3f)
+                moveToRelative(3f, -2f)
+                arcToRelative(2f, 2f, 0f, true, false, 0f, 4f)
+                horizontalLineToRelative(10f)
+                arcToRelative(2f, 2f, 0f, true, false, 0f, -4f)
+                close()
+            }
+        }.build()
+        return _UsbC!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _UsbC: ImageVector? = null

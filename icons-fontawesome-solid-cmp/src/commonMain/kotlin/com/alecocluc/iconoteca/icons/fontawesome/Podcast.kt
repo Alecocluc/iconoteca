@@ -1,0 +1,68 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.Podcast: ImageVector
+    get() {
+        if (_Podcast != null) {
+            return _Podcast!!
+        }
+        _Podcast = ImageVector.Builder(
+            name = "Podcast",
+            defaultWidth = 448.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 448f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(336f, 359.8f)
+                curveToRelative(39.1f, -32.3f, 64f, -81.1f, 64f, -135.8f)
+                curveToRelative(0f, -97.2f, -78.8f, -176f, -176f, -176f)
+                reflectiveCurveTo(48f, 126.8f, 48f, 224f)
+                curveTo(48f, 278.7f, 72.9f, 327.5f, 112f, 359.8f)
+                curveTo(112.4f, 377.4f, 115.2f, 400.2f, 118.4f, 421.6f)
+                curveTo(48f, 383.9f, 0f, 309.5f, 0f, 224f)
+                curveTo(0f, 100.3f, 100.3f, 0f, 224f, 0f)
+                reflectiveCurveTo(448f, 100.3f, 448f, 224f)
+                curveToRelative(0f, 85.6f, -48f, 159.9f, -118.5f, 197.6f)
+                curveToRelative(3.3f, -21.4f, 6f, -44.2f, 6.4f, -61.8f)
+                close()
+                moveToRelative(-14f, -53.4f)
+                curveToRelative(-8.3f, -12.6f, -19.2f, -21.6f, -30.4f, -27.8f)
+                curveToRelative(-2.1f, -1.1f, -4.2f, -2.2f, -6.3f, -3.2f)
+                curveToRelative(11.7f, -13.9f, 18.8f, -31.9f, 18.8f, -51.5f)
+                curveToRelative(0f, -44.2f, -35.8f, -80f, -80f, -80f)
+                reflectiveCurveToRelative(-80f, 35.8f, -80f, 80f)
+                curveToRelative(0f, 19.6f, 7.1f, 37.6f, 18.8f, 51.5f)
+                curveToRelative(-2.1f, 1f, -4.2f, 2f, -6.3f, 3.2f)
+                curveToRelative(-11.2f, 6.2f, -22.1f, 15.2f, -30.4f, 27.8f)
+                curveToRelative(-18.8f, -22.3f, -30.1f, -51f, -30.1f, -82.4f)
+                curveToRelative(0f, -70.7f, 57.3f, -128f, 128f, -128f)
+                reflectiveCurveToRelative(128f, 57.3f, 128f, 128f)
+                curveToRelative(0f, 31.4f, -11.3f, 60.2f, -30.1f, 82.4f)
+                close()
+                moveTo(224f, 312f)
+                curveToRelative(32.9f, 0f, 64f, 8.6f, 64f, 43.8f)
+                curveToRelative(0f, 33f, -12.9f, 104.1f, -20.6f, 132.9f)
+                curveToRelative(-5.1f, 19f, -24.5f, 23.4f, -43.4f, 23.4f)
+                reflectiveCurveToRelative(-38.2f, -4.4f, -43.4f, -23.4f)
+                curveToRelative(-7.8f, -28.5f, -20.6f, -99.7f, -20.6f, -132.8f)
+                curveToRelative(0f, -35.1f, 31.1f, -43.8f, 64f, -43.8f)
+                close()
+                moveToRelative(0f, -128f)
+                arcToRelative(40f, 40f, 0f, true, true, 0f, 80f)
+                arcToRelative(40f, 40f, 0f, true, true, 0f, -80f)
+                close()
+            }
+        }.build()
+        return _Podcast!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Podcast: ImageVector? = null

@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.LocalCafe: ImageVector
+    get() {
+        if (_LocalCafe != null) {
+            return _LocalCafe!!
+        }
+        _LocalCafe = ImageVector.Builder(
+            name = "LocalCafe",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(20f, 3f)
+                horizontalLineTo(4f)
+                verticalLineToRelative(14f)
+                horizontalLineToRelative(14f)
+                verticalLineToRelative(-7f)
+                horizontalLineToRelative(2f)
+                curveToRelative(1.1f, 0f, 2f, -0.9f, 2f, -2f)
+                verticalLineTo(5f)
+                curveToRelative(0f, -1.1f, -0.9f, -2f, -2f, -2f)
+                close()
+                moveToRelative(0f, 5f)
+                horizontalLineToRelative(-2f)
+                verticalLineTo(5f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(3f)
+                close()
+                moveTo(2f, 21f)
+                horizontalLineToRelative(18f)
+                verticalLineToRelative(-2f)
+                horizontalLineTo(2f)
+                verticalLineToRelative(2f)
+                close()
+            }
+        }.build()
+        return _LocalCafe!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LocalCafe: ImageVector? = null

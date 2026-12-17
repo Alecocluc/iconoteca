@@ -1,0 +1,77 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Timer10Alt1: ImageVector
+    get() {
+        if (_Timer10Alt1 != null) {
+            return _Timer10Alt1!!
+        }
+        _Timer10Alt1 = ImageVector.Builder(
+            name = "Timer10Alt1",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(365f, 679f)
+                lineTo(425f, 679f)
+                lineTo(425f, 359f)
+                lineTo(315f, 359f)
+                lineTo(315f, 419f)
+                lineTo(365f, 419f)
+                lineTo(365f, 679f)
+                close()
+                moveTo(465f, 679f)
+                lineTo(645f, 679f)
+                lineTo(645f, 359f)
+                lineTo(465f, 359f)
+                lineTo(465f, 679f)
+                close()
+                moveTo(525f, 619f)
+                lineTo(525f, 419f)
+                lineTo(585f, 419f)
+                lineTo(585f, 619f)
+                lineTo(525f, 619f)
+                close()
+                moveTo(360f, 100f)
+                lineTo(360f, 40f)
+                lineTo(600f, 40f)
+                lineTo(600f, 100f)
+                lineTo(360f, 100f)
+                close()
+                moveTo(340.5f, 850.5f)
+                quadTo(275f, 822f, 226f, 773f)
+                quadTo(177f, 724f, 148.5f, 658.5f)
+                quadTo(120f, 593f, 120f, 519f)
+                quadTo(120f, 445f, 148.5f, 379.5f)
+                quadTo(177f, 314f, 226f, 265f)
+                quadTo(275f, 216f, 340.5f, 187.5f)
+                quadTo(406f, 159f, 480f, 159f)
+                quadTo(547f, 159f, 605.5f, 181f)
+                quadTo(664f, 203f, 710f, 243f)
+                lineTo(761f, 192f)
+                lineTo(804f, 235f)
+                lineTo(753f, 286f)
+                quadTo(789f, 326f, 814.5f, 383f)
+                quadTo(840f, 440f, 840f, 519f)
+                quadTo(840f, 593f, 811.5f, 658.5f)
+                quadTo(783f, 724f, 734f, 773f)
+                quadTo(685f, 822f, 619.5f, 850.5f)
+                quadTo(554f, 879f, 480f, 879f)
+                quadTo(406f, 879f, 340.5f, 850.5f)
+                close()
+            }
+        }.build()
+        return _Timer10Alt1!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Timer10Alt1: ImageVector? = null

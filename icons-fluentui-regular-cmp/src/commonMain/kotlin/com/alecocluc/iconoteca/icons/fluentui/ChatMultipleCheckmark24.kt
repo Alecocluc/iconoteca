@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.ChatMultipleCheckmark24: ImageVector
+    get() {
+        if (_ChatMultipleCheckmark24 != null) {
+            return _ChatMultipleCheckmark24!!
+        }
+        _ChatMultipleCheckmark24 = ImageVector.Builder(
+            name = "ChatMultipleCheckmark24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13.06f, 9f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, -1.12f, -1f)
+                lineToRelative(-3.5f, 3.94f)
+                lineTo(7f, 10.64f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, -1f, 1.1f)
+                lineToRelative(2f, 1.82f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 1.06f, -0.06f)
+                lineToRelative(4f, -4.5f)
+                close()
+                moveToRelative(-11f, 1.5f)
+                arcToRelative(7.5f, 7.5f, 0f, true, true, 4.41f, 6.84f)
+                lineToRelative(-2.93f, 0.7f)
+                arcToRelative(1.25f, 1.25f, 0f, false, true, -1.5f, -1.53f)
+                lineToRelative(0.72f, -2.84f)
+                arcToRelative(7.47f, 7.47f, 0f, false, true, -0.7f, -3.17f)
+                close()
+                moveToRelative(7.5f, -6f)
+                arcToRelative(6f, 6f, 0f, false, false, -5.33f, 8.75f)
+                lineToRelative(0.13f, 0.25f)
+                lineToRelative(-0.07f, 0.28f)
+                lineToRelative(-0.7f, 2.7f)
+                lineToRelative(2.8f, -0.66f)
+                lineToRelative(0.26f, -0.07f)
+                lineToRelative(0.24f, 0.12f)
+                arcTo(6f, 6f, 0f, true, false, 9.56f, 4.5f)
+                close()
+                moveTo(9.46f, 19f)
+                arcToRelative(7.47f, 7.47f, 0f, false, false, 8.19f, 1.34f)
+                curveToRelative(1.04f, 0.24f, 2.19f, 0.48f, 2.91f, 0.64f)
+                curveToRelative(0.9f, 0.18f, 1.67f, -0.62f, 1.47f, -1.5f)
+                curveToRelative(-0.16f, -0.7f, -0.42f, -1.8f, -0.67f, -2.8f)
+                arcToRelative(7.5f, 7.5f, 0f, false, false, -4.34f, -10.26f)
+                curveToRelative(0.35f, 0.63f, 0.62f, 1.31f, 0.8f, 2.04f)
+                arcToRelative(6f, 6f, 0f, false, true, 2.08f, 7.79f)
+                lineToRelative(-0.13f, 0.25f)
+                lineToRelative(0.07f, 0.28f)
+                curveToRelative(0.23f, 0.9f, 0.46f, 1.9f, 0.64f, 2.65f)
+                lineToRelative(-2.74f, -0.61f)
+                lineToRelative(-0.26f, -0.07f)
+                lineToRelative(-0.25f, 0.12f)
+                arcToRelative(5.97f, 5.97f, 0f, false, true, -5.59f, -0.13f)
+                arcToRelative(8.52f, 8.52f, 0f, false, true, -2.18f, 0.26f)
+                close()
+            }
+        }.build()
+        return _ChatMultipleCheckmark24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ChatMultipleCheckmark24: ImageVector? = null

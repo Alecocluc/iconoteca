@@ -1,0 +1,19 @@
+# Radix Icons — the raw 15x15 SVG set. Upstream currently updates these assets
+# between npm releases, so this pack follows `main` but pins an exact commit.
+[pack]
+name        = "radix"
+receiver    = "Radix"
+package     = "com.alecocluc.iconoteca.icons.radix"
+license     = "MIT"
+license_url = "https://github.com/radix-ui/icons/blob/main/LICENSE"
+
+[source]
+kind   = "git"
+repo   = "https://github.com/radix-ui/icons.git"
+branch = "main"
+ref    = "112af91ad275a63c3a29b0da2588342af74ef9bf"
+
+[[variant]]
+id            = ""
+glob          = "packages/radix-icons/icons/*.svg"
+default_color = "#000000"

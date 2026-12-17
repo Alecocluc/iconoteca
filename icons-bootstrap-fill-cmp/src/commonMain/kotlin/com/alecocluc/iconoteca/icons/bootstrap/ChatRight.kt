@@ -1,0 +1,41 @@
+package com.alecocluc.iconoteca.icons.bootstrap
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Bootstrap.Fill.ChatRight: ImageVector
+    get() {
+        if (_ChatRight != null) {
+            return _ChatRight!!
+        }
+        _ChatRight = ImageVector.Builder(
+            name = "ChatRight",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14f, 0f)
+                arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
+                verticalLineToRelative(12.793f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.854f, 0.353f)
+                lineToRelative(-2.853f, -2.853f)
+                arcToRelative(1f, 1f, 0f, false, false, -0.707f, -0.293f)
+                horizontalLineTo(2f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineTo(2f)
+                arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
+                close()
+            }
+        }.build()
+        return _ChatRight!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ChatRight: ImageVector? = null

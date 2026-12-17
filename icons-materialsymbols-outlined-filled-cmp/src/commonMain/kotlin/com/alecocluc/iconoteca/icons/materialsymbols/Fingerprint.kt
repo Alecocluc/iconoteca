@@ -1,0 +1,148 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.Fingerprint: ImageVector
+    get() {
+        if (_Fingerprint != null) {
+            return _Fingerprint!!
+        }
+        _Fingerprint = ImageVector.Builder(
+            name = "Fingerprint",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(481f, 181f)
+                quadTo(589f, 181f, 684.5f, 227f)
+                quadTo(780f, 273f, 843f, 359f)
+                quadTo(846f, 364f, 845.5f, 367f)
+                quadTo(845f, 370f, 842f, 373f)
+                quadTo(839f, 376f, 834.5f, 376f)
+                quadTo(830f, 376f, 826f, 371f)
+                quadTo(767f, 289f, 675.5f, 245f)
+                quadTo(584f, 201f, 481f, 201f)
+                quadTo(378f, 201f, 288f, 245.5f)
+                quadTo(198f, 290f, 138f, 371f)
+                quadTo(134f, 376f, 130.5f, 377f)
+                quadTo(127f, 378f, 123f, 376f)
+                quadTo(119f, 374f, 119f, 369.5f)
+                quadTo(119f, 365f, 121f, 361f)
+                quadTo(183f, 275f, 278f, 228f)
+                quadTo(373f, 181f, 481f, 181f)
+                close()
+                moveTo(481f, 277f)
+                quadTo(617f, 277f, 714.5f, 367f)
+                quadTo(812f, 457f, 812f, 589f)
+                quadTo(812f, 635f, 778f, 667f)
+                quadTo(744f, 699f, 696f, 699f)
+                quadTo(647f, 699f, 612f, 667f)
+                quadTo(577f, 635f, 577f, 589f)
+                quadTo(577f, 550f, 548.5f, 524f)
+                quadTo(520f, 498f, 481f, 498f)
+                quadTo(442f, 498f, 413f, 524f)
+                quadTo(384f, 550f, 384f, 589f)
+                quadTo(384f, 693f, 447f, 762.5f)
+                quadTo(510f, 832f, 604f, 860f)
+                quadTo(610f, 862f, 611.5f, 865f)
+                quadTo(613f, 868f, 612f, 872f)
+                quadTo(611f, 877f, 608f, 879f)
+                quadTo(605f, 881f, 600f, 879f)
+                quadTo(497f, 853f, 430.5f, 776f)
+                quadTo(364f, 699f, 364f, 589f)
+                quadTo(364f, 542f, 398.5f, 510f)
+                quadTo(433f, 478f, 481f, 478f)
+                quadTo(529f, 478f, 563.5f, 510f)
+                quadTo(598f, 542f, 598f, 589f)
+                quadTo(598f, 627f, 627.5f, 653f)
+                quadTo(657f, 679f, 696f, 679f)
+                quadTo(734f, 679f, 762.5f, 653f)
+                quadTo(791f, 627f, 791f, 589f)
+                quadTo(791f, 466f, 699.5f, 383f)
+                quadTo(608f, 300f, 481f, 300f)
+                quadTo(354f, 300f, 262.5f, 383f)
+                quadTo(171f, 466f, 171f, 589f)
+                quadTo(171f, 613f, 176.5f, 651.5f)
+                quadTo(182f, 690f, 200f, 739f)
+                quadTo(202f, 744f, 200f, 746.5f)
+                quadTo(198f, 749f, 195f, 751f)
+                quadTo(191f, 753f, 186.5f, 752f)
+                quadTo(182f, 751f, 180f, 746f)
+                quadTo(167f, 708f, 159.5f, 668.5f)
+                quadTo(152f, 629f, 152f, 589f)
+                quadTo(152f, 460f, 250f, 368.5f)
+                quadTo(348f, 277f, 481f, 277f)
+                close()
+                moveTo(481f, 80f)
+                quadTo(546f, 80f, 608.5f, 96f)
+                quadTo(671f, 112f, 728f, 141f)
+                quadTo(733f, 143f, 733.5f, 147f)
+                quadTo(734f, 151f, 732f, 154f)
+                quadTo(730f, 157f, 726.5f, 159f)
+                quadTo(723f, 161f, 718f, 159f)
+                quadTo(663f, 132f, 603f, 116.5f)
+                quadTo(543f, 101f, 481f, 101f)
+                quadTo(419f, 101f, 360f, 115.5f)
+                quadTo(301f, 130f, 247f, 159f)
+                quadTo(242f, 161f, 239.5f, 159.5f)
+                quadTo(237f, 158f, 235f, 155f)
+                quadTo(233f, 153f, 233f, 149f)
+                quadTo(233f, 145f, 236f, 143f)
+                quadTo(293f, 112f, 355.5f, 96f)
+                quadTo(418f, 80f, 481f, 80f)
+                close()
+                moveTo(481f, 378f)
+                quadTo(573f, 378f, 639.5f, 439f)
+                quadTo(706f, 500f, 706f, 589f)
+                quadTo(706f, 594f, 703.5f, 596.5f)
+                quadTo(701f, 599f, 696f, 599f)
+                quadTo(691f, 599f, 688f, 596.5f)
+                quadTo(685f, 594f, 685f, 589f)
+                quadTo(685f, 508f, 624.5f, 453f)
+                quadTo(564f, 398f, 481f, 398f)
+                quadTo(398f, 398f, 338.5f, 453f)
+                quadTo(279f, 508f, 279f, 589f)
+                quadTo(279f, 674f, 308.5f, 734f)
+                quadTo(338f, 794f, 396f, 854f)
+                quadTo(400f, 858f, 399.5f, 861.5f)
+                quadTo(399f, 865f, 396f, 868f)
+                quadTo(394f, 870f, 389.5f, 871.5f)
+                quadTo(385f, 873f, 381f, 868f)
+                quadTo(323f, 808f, 290.5f, 742f)
+                quadTo(258f, 676f, 258f, 589f)
+                quadTo(258f, 500f, 323.5f, 439f)
+                quadTo(389f, 378f, 481f, 378f)
+                close()
+                moveTo(480f, 578f)
+                quadTo(485f, 578f, 487.5f, 581f)
+                quadTo(490f, 584f, 490f, 589f)
+                quadTo(490f, 670f, 549.5f, 722.5f)
+                quadTo(609f, 775f, 687f, 775f)
+                quadTo(695f, 775f, 706f, 774f)
+                quadTo(717f, 773f, 730f, 771f)
+                quadTo(735f, 770f, 738f, 772.5f)
+                quadTo(741f, 775f, 742f, 778f)
+                quadTo(743f, 782f, 741.5f, 785f)
+                quadTo(740f, 788f, 735f, 789f)
+                quadTo(717f, 794f, 703.5f, 794.5f)
+                quadTo(690f, 795f, 687f, 795f)
+                quadTo(599f, 795f, 534.5f, 736.5f)
+                quadTo(470f, 678f, 470f, 589f)
+                quadTo(470f, 584f, 472.5f, 581f)
+                quadTo(475f, 578f, 480f, 578f)
+                close()
+            }
+        }.build()
+        return _Fingerprint!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Fingerprint: ImageVector? = null

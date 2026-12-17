@@ -1,0 +1,42 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.Reorder20Legacy: ImageVector
+    get() {
+        if (_Reorder20Legacy != null) {
+            return _Reorder20Legacy!!
+        }
+        _Reorder20Legacy = ImageVector.Builder(
+            name = "Reorder20Legacy",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(2.5f, 8f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 1f)
+                horizontalLineToRelative(15f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, -1f)
+                horizontalLineToRelative(-15f)
+                close()
+                moveToRelative(0f, 3f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 1f)
+                horizontalLineToRelative(15f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, -1f)
+                horizontalLineToRelative(-15f)
+                close()
+            }
+        }.build()
+        return _Reorder20Legacy!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Reorder20Legacy: ImageVector? = null

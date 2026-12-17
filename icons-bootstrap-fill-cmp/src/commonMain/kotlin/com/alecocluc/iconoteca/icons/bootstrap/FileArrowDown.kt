@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.bootstrap
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Bootstrap.Fill.FileArrowDown: ImageVector
+    get() {
+        if (_FileArrowDown != null) {
+            return _FileArrowDown!!
+        }
+        _FileArrowDown = ImageVector.Builder(
+            name = "FileArrowDown",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12f, 0f)
+                horizontalLineTo(4f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(12f)
+                arcToRelative(2f, 2f, 0f, false, false, 2f, 2f)
+                horizontalLineToRelative(8f)
+                arcToRelative(2f, 2f, 0f, false, false, 2f, -2f)
+                verticalLineTo(2f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                moveTo(8f, 5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.5f, 0.5f)
+                verticalLineToRelative(3.793f)
+                lineToRelative(1.146f, -1.147f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.708f, 0.708f)
+                lineToRelative(-2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.708f, 0f)
+                lineToRelative(-2f, -2f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, 0.708f, -0.708f)
+                lineTo(7.5f, 9.293f)
+                verticalLineTo(5.5f)
+                arcTo(0.5f, 0.5f, 0f, false, true, 8f, 5f)
+            }
+        }.build()
+        return _FileArrowDown!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FileArrowDown: ImageVector? = null

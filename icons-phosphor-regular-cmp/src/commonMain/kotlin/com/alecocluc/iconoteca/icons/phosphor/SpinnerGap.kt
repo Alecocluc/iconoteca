@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.SpinnerGap: ImageVector
+    get() {
+        if (_SpinnerGap != null) {
+            return _SpinnerGap!!
+        }
+        _SpinnerGap = ImageVector.Builder(
+            name = "SpinnerGap",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(136f, 32f)
+                verticalLineTo(64f)
+                arcToRelative(8f, 8f, 0f, false, true, -16f, 0f)
+                verticalLineTo(32f)
+                arcToRelative(8f, 8f, 0f, false, true, 16f, 0f)
+                close()
+                moveToRelative(88f, 88f)
+                horizontalLineTo(192f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 16f)
+                horizontalLineToRelative(32f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, -16f)
+                close()
+                moveToRelative(-45.09f, 47.6f)
+                arcToRelative(8f, 8f, 0f, false, false, -11.31f, 11.31f)
+                lineToRelative(22.62f, 22.63f)
+                arcToRelative(8f, 8f, 0f, false, false, 11.32f, -11.32f)
+                close()
+                moveTo(128f, 184f)
+                arcToRelative(8f, 8f, 0f, false, false, -8f, 8f)
+                verticalLineToRelative(32f)
+                arcToRelative(8f, 8f, 0f, false, false, 16f, 0f)
+                verticalLineTo(192f)
+                arcTo(8f, 8f, 0f, false, false, 128f, 184f)
+                close()
+                moveTo(77.09f, 167.6f)
+                lineTo(54.46f, 190.22f)
+                arcToRelative(8f, 8f, 0f, false, false, 11.32f, 11.32f)
+                lineTo(88.4f, 178.91f)
+                arcTo(8f, 8f, 0f, false, false, 77.09f, 167.6f)
+                close()
+                moveTo(72f, 128f)
+                arcToRelative(8f, 8f, 0f, false, false, -8f, -8f)
+                horizontalLineTo(32f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 16f)
+                horizontalLineTo(64f)
+                arcTo(8f, 8f, 0f, false, false, 72f, 128f)
+                close()
+                moveTo(65.78f, 54.46f)
+                arcTo(8f, 8f, 0f, false, false, 54.46f, 65.78f)
+                lineTo(77.09f, 88.4f)
+                arcTo(8f, 8f, 0f, false, false, 88.4f, 77.09f)
+                close()
+            }
+        }.build()
+        return _SpinnerGap!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SpinnerGap: ImageVector? = null

@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.TheaterComedy: ImageVector
+    get() {
+        if (_TheaterComedy != null) {
+            return _TheaterComedy!!
+        }
+        _TheaterComedy = ImageVector.Builder(
+            name = "TheaterComedy",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(773f, 284f)
+                quadTo(786.6f, 284f, 795.8f, 274.8f)
+                quadTo(805f, 265.6f, 805f, 252f)
+                quadTo(805f, 238.4f, 795.8f, 229.2f)
+                quadTo(786.6f, 220f, 773f, 220f)
+                quadTo(759.4f, 220f, 750.2f, 229f)
+                quadTo(741f, 238f, 741f, 252f)
+                quadTo(741f, 266f, 750.2f, 275f)
+                quadTo(759.4f, 284f, 773f, 284f)
+                close()
+                moveTo(601f, 284f)
+                quadTo(614.6f, 284f, 623.8f, 274.8f)
+                quadTo(633f, 265.6f, 633f, 252f)
+                quadTo(633f, 238.4f, 624f, 229.2f)
+                quadTo(615f, 220f, 601f, 220f)
+                quadTo(587f, 220f, 578f, 229f)
+                quadTo(569f, 238f, 569f, 252f)
+                quadTo(569f, 266f, 578.2f, 275f)
+                quadTo(587.4f, 284f, 601f, 284f)
+                close()
+                moveTo(630.5f, 369f)
+                quadTo(604f, 378f, 588f, 401f)
+                quadTo(582f, 411f, 589f, 420.5f)
+                quadTo(596f, 430f, 608.86f, 430f)
+                lineTo(763.14f, 430f)
+                quadTo(776f, 430f, 783f, 420.5f)
+                quadTo(790f, 411f, 784f, 401f)
+                quadTo(768f, 378f, 741.5f, 369f)
+                quadTo(715f, 360f, 686f, 360f)
+                quadTo(657f, 360f, 630.5f, 369f)
+                close()
+                moveTo(108.5f, 810.75f)
+                quadTo(40f, 742.5f, 40f, 645f)
+                lineTo(40f, 438f)
+                quadTo(40f, 413.25f, 57.63f, 395.62f)
+                quadTo(75.25f, 378f, 100f, 378f)
+                lineTo(448f, 378f)
+                quadTo(472.75f, 378f, 490.38f, 395.62f)
+                quadTo(508f, 413.25f, 508f, 438f)
+                lineTo(508f, 645f)
+                quadTo(508f, 742.5f, 439.5f, 810.75f)
+                quadTo(371f, 879f, 274f, 879f)
+                quadTo(177f, 879f, 108.5f, 810.75f)
+                close()
+                moveTo(397f, 767.89f)
+                quadTo(448f, 716.77f, 448f, 645f)
+                lineTo(448f, 438f)
+                lineTo(100f, 438f)
+                lineTo(100f, 645f)
+                quadTo(100f, 716.77f, 151.16f, 767.89f)
+                quadTo(202.32f, 819f, 274.16f, 819f)
+                quadTo(346f, 819f, 397f, 767.89f)
+                close()
+                moveTo(920f, 140f)
+                lineTo(920f, 356f)
+                quadTo(920f, 451.62f, 850.5f, 516.31f)
+                quadTo(781f, 581f, 687f, 581f)
+                quadTo(664f, 581f, 640f, 576.5f)
+                quadTo(616f, 572f, 594f, 564f)
+                quadTo(582f, 559f, 577f, 547.91f)
+                quadTo(572f, 536.83f, 577f, 525f)
+                quadTo(582f, 514f, 593.09f, 508.5f)
+                quadTo(604.17f, 503f, 616f, 508f)
+                quadTo(633f, 514f, 651.5f, 517.5f)
+                quadTo(670f, 521f, 689f, 521f)
+                quadTo(758f, 521f, 809f, 473.5f)
+                quadTo(860f, 426f, 860f, 356f)
+                lineTo(860f, 140f)
+                lineTo(509f, 140f)
+                lineTo(509f, 299f)
+                quadTo(509f, 311.75f, 500.32f, 320.37f)
+                quadTo(491.65f, 329f, 478.82f, 329f)
+                quadTo(466f, 329f, 457.5f, 320.37f)
+                quadTo(449f, 311.75f, 449f, 299f)
+                lineTo(449f, 140f)
+                quadTo(449f, 115.25f, 466.63f, 97.62f)
+                quadTo(484.25f, 80f, 509f, 80f)
+                lineTo(860f, 80f)
+                quadTo(884.75f, 80f, 902.38f, 97.62f)
+                quadTo(920f, 115.25f, 920f, 140f)
+                close()
+                moveTo(189f, 574f)
+                quadTo(202.6f, 574f, 211.8f, 564.8f)
+                quadTo(221f, 555.6f, 221f, 542f)
+                quadTo(221f, 528.4f, 211.8f, 519.2f)
+                quadTo(202.6f, 510f, 189f, 510f)
+                quadTo(175.4f, 510f, 166.2f, 519.2f)
+                quadTo(157f, 528.4f, 157f, 542f)
+                quadTo(157f, 555.6f, 166.2f, 564.8f)
+                quadTo(175.4f, 574f, 189f, 574f)
+                close()
+                moveTo(385f, 564.8f)
+                quadTo(394f, 555.6f, 394f, 542f)
+                quadTo(394f, 528.4f, 384.8f, 519.2f)
+                quadTo(375.6f, 510f, 362f, 510f)
+                quadTo(348.4f, 510f, 339.2f, 519.2f)
+                quadTo(330f, 528.4f, 330f, 542f)
+                quadTo(330f, 555.6f, 339f, 564.8f)
+                quadTo(348f, 574f, 362f, 574f)
+                quadTo(376f, 574f, 385f, 564.8f)
+                close()
+                moveTo(332.5f, 720f)
+                quadTo(359f, 711f, 375.21f, 688.37f)
+                quadTo(381f, 678f, 373.96f, 668.5f)
+                quadTo(366.91f, 659f, 354f, 659f)
+                lineTo(200f, 659f)
+                quadTo(187.09f, 659f, 180.04f, 668.5f)
+                quadTo(173f, 678f, 178.79f, 688.37f)
+                quadTo(195f, 711f, 221.5f, 720f)
+                quadTo(248f, 729f, 277f, 729f)
+                quadTo(306f, 729f, 332.5f, 720f)
+                close()
+                moveTo(274f, 628f)
+                close()
+                moveTo(680f, 330f)
+                close()
+            }
+        }.build()
+        return _TheaterComedy!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TheaterComedy: ImageVector? = null

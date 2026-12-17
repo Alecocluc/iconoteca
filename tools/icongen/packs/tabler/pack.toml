@@ -1,0 +1,23 @@
+# Tabler — two variants. `outline` is stroke-based (24x24, stroke-width 2,
+# round caps/joins); `filled` is solid-fill.
+[pack]
+name        = "tabler"
+receiver    = "Tabler"
+package     = "com.alecocluc.iconoteca.icons.tabler"
+license     = "MIT"
+license_url = "https://github.com/tabler/tabler-icons/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/tabler/tabler-icons.git"
+ref  = "v3.44.0"
+
+[[variant]]
+id            = "outline"
+glob          = "icons/outline/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "filled"
+glob          = "icons/filled/*.svg"
+default_color = "#000000"

@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.BeakerEdit24: ImageVector
+    get() {
+        if (_BeakerEdit24 != null) {
+            return _BeakerEdit24!!
+        }
+        _BeakerEdit24 = ImageVector.Builder(
+            name = "BeakerEdit24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(6f, 3.5f)
+                horizontalLineToRelative(1f)
+                verticalLineToRelative(6.24f)
+                curveToRelative(0f, 0.37f, -0.1f, 0.74f, -0.27f, 1.07f)
+                lineToRelative(-3.59f, 6.6f)
+                arcTo(1.75f, 1.75f, 0f, false, false, 4.68f, 20f)
+                horizontalLineToRelative(6.74f)
+                lineToRelative(0.1f, -0.42f)
+                curveToRelative(0.1f, -0.39f, 0.25f, -0.75f, 0.46f, -1.08f)
+                horizontalLineToRelative(-7.3f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.22f, -0.37f)
+                lineToRelative(1.97f, -3.63f)
+                horizontalLineToRelative(7.14f)
+                lineToRelative(0.8f, 1.48f)
+                lineToRelative(1.1f, -1.1f)
+                lineToRelative(-2.2f, -4.07f)
+                curveToRelative(-0.18f, -0.33f, -0.27f, -0.7f, -0.27f, -1.07f)
+                verticalLineTo(3.5f)
+                horizontalLineToRelative(1f)
+                arcTo(0.75f, 0.75f, 0f, false, false, 14f, 2f)
+                horizontalLineTo(6f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 0f, 1.5f)
+                close()
+                moveToRelative(2.5f, 6.24f)
+                verticalLineTo(3.5f)
+                horizontalLineToRelative(3f)
+                verticalLineToRelative(6.24f)
+                curveToRelative(0f, 0.62f, 0.16f, 1.24f, 0.45f, 1.79f)
+                lineToRelative(0.8f, 1.47f)
+                horizontalLineToRelative(-5.5f)
+                lineToRelative(0.8f, -1.47f)
+                curveToRelative(0.3f, -0.55f, 0.45f, -1.17f, 0.45f, -1.8f)
+                close()
+                moveToRelative(10.6f, 2.93f)
+                lineToRelative(-5.9f, 5.9f)
+                curveToRelative(-0.35f, 0.35f, -0.6f, 0.78f, -0.7f, 1.25f)
+                lineToRelative(-0.47f, 1.83f)
+                curveToRelative(-0.2f, 0.8f, 0.53f, 1.52f, 1.32f, 1.32f)
+                lineToRelative(1.83f, -0.46f)
+                curveToRelative(0.47f, -0.12f, 0.9f, -0.36f, 1.25f, -0.7f)
+                lineToRelative(5.9f, -5.9f)
+                arcToRelative(2.29f, 2.29f, 0f, false, false, -3.23f, -3.24f)
+                close()
+            }
+        }.build()
+        return _BeakerEdit24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BeakerEdit24: ImageVector? = null

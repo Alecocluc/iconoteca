@@ -1,0 +1,9 @@
+# icongen emits LF; pin it so generated output is byte-identical across platforms
+# and the `icongen validate` determinism guard holds regardless of core.autocrlf.
+* text=auto eol=lf
+*.kt   text eol=lf
+*.kts  text eol=lf
+*.xml  text eol=lf
+*.py   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf

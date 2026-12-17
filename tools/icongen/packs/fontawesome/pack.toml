@@ -1,0 +1,42 @@
+# Font Awesome Free — three free styles: solid, regular (outline subset), and
+# brands. 512x512, fill="currentColor". Sourced from the npm package so we only
+# pull the SVGs; `repo` is recorded for the LICENSE.md attribution text.
+# Icons are CC BY 4.0; only the Free styles are shipped.
+[pack]
+name        = "fontawesome"
+receiver    = "FontAwesome"
+package     = "com.alecocluc.iconoteca.icons.fontawesome"
+license     = "CC-BY-4.0"
+license_url = "https://fontawesome.com/license/free"
+
+[source]
+kind    = "npm"
+package = "@fortawesome/fontawesome-free"
+repo    = "https://github.com/FortAwesome/Font-Awesome"
+ref     = "7.3.0"
+
+[[variant]]
+id            = "solid"
+glob          = "svgs/solid/*.svg"
+default_color = "#000000"
+# Drop FA's byte-identical legacy aliases whose PascalCase differs from the
+# canonical hyphenated form only by case (e.g. eyedropper -> Eyedropper vs
+# eye-dropper -> EyeDropper). Keeping both would clash on case-insensitive
+# filesystems; we keep the hyphenated names.
+exclude_glob  = [
+    "svgs/solid/eyedropper.svg",
+    "svgs/solid/paintbrush.svg",
+    "svgs/solid/tshirt.svg",
+    "svgs/solid/thumbtack.svg",
+    "svgs/solid/thumbtack-slash.svg",
+]
+
+[[variant]]
+id            = "regular"
+glob          = "svgs/regular/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "brands"
+glob          = "svgs/brands/*.svg"
+default_color = "#000000"

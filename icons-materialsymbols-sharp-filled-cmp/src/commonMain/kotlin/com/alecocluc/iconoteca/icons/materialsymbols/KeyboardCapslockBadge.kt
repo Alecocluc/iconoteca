@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.KeyboardCapslockBadge: ImageVector
+    get() {
+        if (_KeyboardCapslockBadge != null) {
+            return _KeyboardCapslockBadge!!
+        }
+        _KeyboardCapslockBadge = ImageVector.Builder(
+            name = "KeyboardCapslockBadge",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(294f, 670f)
+                lineTo(666f, 670f)
+                lineTo(666f, 610f)
+                lineTo(294f, 610f)
+                lineTo(294f, 670f)
+                close()
+                moveTo(336f, 506f)
+                lineTo(480f, 362f)
+                lineTo(624f, 506f)
+                lineTo(666f, 464f)
+                lineTo(480f, 278f)
+                lineTo(294f, 464f)
+                lineTo(336f, 506f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _KeyboardCapslockBadge!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _KeyboardCapslockBadge: ImageVector? = null

@@ -1,0 +1,148 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.SolarPower: ImageVector
+    get() {
+        if (_SolarPower != null) {
+            return _SolarPower!!
+        }
+        _SolarPower = ImageVector.Builder(
+            name = "SolarPower",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(150f, 140f)
+                quadTo(137.25f, 140f, 128.63f, 131.32f)
+                quadTo(120f, 122.65f, 120f, 109.82f)
+                quadTo(120f, 97f, 128.63f, 88.5f)
+                quadTo(137.25f, 80f, 150f, 80f)
+                lineTo(210f, 80f)
+                quadTo(222.75f, 80f, 231.38f, 88.68f)
+                quadTo(240f, 97.35f, 240f, 110.18f)
+                quadTo(240f, 123f, 231.38f, 131.5f)
+                quadTo(222.75f, 140f, 210f, 140f)
+                lineTo(150f, 140f)
+                close()
+                moveTo(176f, 710f)
+                lineTo(154f, 820f)
+                lineTo(450f, 820f)
+                lineTo(450f, 710f)
+                lineTo(176f, 710f)
+                close()
+                moveTo(213f, 296f)
+                lineTo(255f, 254f)
+                quadTo(264f, 245f, 276.16f, 245f)
+                quadTo(288.32f, 245f, 297.16f, 253.61f)
+                quadTo(306f, 263f, 306f, 275.47f)
+                quadTo(306f, 287.93f, 297f, 297f)
+                lineTo(255f, 339f)
+                quadTo(246f, 348f, 233.84f, 348f)
+                quadTo(221.68f, 348f, 212.84f, 339.39f)
+                quadTo(204f, 330f, 204f, 317.53f)
+                quadTo(204f, 305.07f, 213f, 296f)
+                close()
+                moveTo(188f, 650f)
+                lineTo(450f, 650f)
+                lineTo(450f, 540f)
+                lineTo(210f, 540f)
+                lineTo(188f, 650f)
+                close()
+                moveTo(369.5f, 220f)
+                quadTo(322f, 180f, 306f, 120f)
+                quadTo(302f, 108f, 308f, 97.5f)
+                quadTo(314f, 87f, 325.8f, 83f)
+                quadTo(337.61f, 79f, 348.3f, 85f)
+                quadTo(359f, 91f, 363f, 103f)
+                quadTo(373f, 145.03f, 405f, 172.52f)
+                quadTo(437f, 200f, 480f, 200f)
+                quadTo(523f, 200f, 555f, 172.52f)
+                quadTo(587f, 145.03f, 597f, 103f)
+                quadTo(601f, 91f, 611.7f, 85f)
+                quadTo(622.39f, 79f, 634.2f, 83f)
+                quadTo(646f, 87f, 652f, 97.5f)
+                quadTo(658f, 108f, 654f, 120f)
+                quadTo(638f, 180f, 590.5f, 220f)
+                quadTo(543f, 260f, 480f, 260f)
+                quadTo(417f, 260f, 369.5f, 220f)
+                close()
+                moveTo(480f, 80f)
+                close()
+                moveTo(450f, 410f)
+                lineTo(450f, 350f)
+                quadTo(450f, 337.25f, 458.68f, 328.62f)
+                quadTo(467.35f, 320f, 480.18f, 320f)
+                quadTo(493f, 320f, 501.5f, 328.62f)
+                quadTo(510f, 337.25f, 510f, 350f)
+                lineTo(510f, 410f)
+                quadTo(510f, 422.75f, 501.32f, 431.37f)
+                quadTo(492.65f, 440f, 479.82f, 440f)
+                quadTo(467f, 440f, 458.5f, 431.37f)
+                quadTo(450f, 422.75f, 450f, 410f)
+                close()
+                moveTo(510f, 820f)
+                lineTo(806f, 820f)
+                lineTo(784f, 710f)
+                lineTo(510f, 710f)
+                lineTo(510f, 820f)
+                close()
+                moveTo(510f, 650f)
+                lineTo(772f, 650f)
+                lineTo(750f, 540f)
+                lineTo(510f, 540f)
+                lineTo(510f, 650f)
+                close()
+                moveTo(705f, 337f)
+                lineTo(662f, 295f)
+                quadTo(653f, 286f, 653f, 274f)
+                quadTo(653f, 262f, 662f, 253f)
+                quadTo(671f, 244f, 683f, 244.5f)
+                quadTo(695f, 245f, 704f, 253f)
+                lineTo(747f, 295f)
+                quadTo(756f, 304f, 756.5f, 316f)
+                quadTo(757f, 328f, 747.95f, 337f)
+                quadTo(738.89f, 346f, 726.45f, 346f)
+                quadTo(714f, 346f, 705f, 337f)
+                close()
+                moveTo(810f, 140f)
+                lineTo(750f, 140f)
+                quadTo(737.25f, 140f, 728.63f, 131.32f)
+                quadTo(720f, 122.65f, 720f, 109.82f)
+                quadTo(720f, 97f, 728.63f, 88.5f)
+                quadTo(737.25f, 80f, 750f, 80f)
+                lineTo(810f, 80f)
+                quadTo(822.75f, 80f, 831.38f, 88.68f)
+                quadTo(840f, 97.35f, 840f, 110.18f)
+                quadTo(840f, 123f, 831.38f, 131.5f)
+                quadTo(822.75f, 140f, 810f, 140f)
+                close()
+                moveTo(94f, 808f)
+                lineTo(150f, 528f)
+                quadTo(155f, 507f, 171f, 493.5f)
+                quadTo(187f, 480f, 209f, 480f)
+                lineTo(751f, 480f)
+                quadTo(773f, 480f, 789f, 493.5f)
+                quadTo(805f, 507f, 810f, 528f)
+                lineTo(866f, 808f)
+                quadTo(871f, 836f, 853.5f, 858f)
+                quadTo(836f, 880f, 807f, 880f)
+                lineTo(153f, 880f)
+                quadTo(124f, 880f, 106.5f, 858f)
+                quadTo(89f, 836f, 94f, 808f)
+                close()
+            }
+        }.build()
+        return _SolarPower!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SolarPower: ImageVector? = null

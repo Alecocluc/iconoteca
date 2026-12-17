@@ -1,0 +1,64 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.DoorSliding: ImageVector
+    get() {
+        if (_DoorSliding != null) {
+            return _DoorSliding!!
+        }
+        _DoorSliding = ImageVector.Builder(
+            name = "DoorSliding",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(393.5f, 500.5f)
+                quadTo(404f, 490f, 404f, 476f)
+                quadTo(404f, 462f, 393.5f, 451.5f)
+                quadTo(383f, 441f, 369f, 441f)
+                quadTo(355f, 441f, 344.5f, 451.5f)
+                quadTo(334f, 462f, 334f, 476f)
+                quadTo(334f, 490f, 344.5f, 500.5f)
+                quadTo(355f, 511f, 369f, 511f)
+                quadTo(383f, 511f, 393.5f, 500.5f)
+                close()
+                moveTo(616.5f, 500.5f)
+                quadTo(627f, 490f, 627f, 476f)
+                quadTo(627f, 462f, 616.5f, 451.5f)
+                quadTo(606f, 441f, 592f, 441f)
+                quadTo(578f, 441f, 567.5f, 451.5f)
+                quadTo(557f, 462f, 557f, 476f)
+                quadTo(557f, 490f, 567.5f, 500.5f)
+                quadTo(578f, 511f, 592f, 511f)
+                quadTo(606f, 511f, 616.5f, 500.5f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 780f)
+                lineTo(166f, 780f)
+                lineTo(166f, 120f)
+                lineTo(465f, 120f)
+                lineTo(465f, 780f)
+                lineTo(495f, 780f)
+                lineTo(495f, 120f)
+                lineTo(794f, 120f)
+                lineTo(794f, 780f)
+                lineTo(840f, 780f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _DoorSliding!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _DoorSliding: ImageVector? = null

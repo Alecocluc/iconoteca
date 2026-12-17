@@ -1,0 +1,92 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Thin.Exclude: ImageVector
+    get() {
+        if (_Exclude != null) {
+            return _Exclude!!
+        }
+        _Exclude = ImageVector.Builder(
+            name = "Exclude",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(171.17f, 84.83f)
+                arcToRelative(76f, 76f, 0f, true, false, -86.34f, 86.34f)
+                arcToRelative(76f, 76f, 0f, true, false, 86.34f, -86.34f)
+                close()
+                moveTo(228f, 160f)
+                arcToRelative(68.63f, 68.63f, 0f, false, true, -1.27f, 13.07f)
+                lineToRelative(-57.34f, -57.34f)
+                arcTo(76f, 76f, 0f, false, false, 172f, 96f)
+                curveToRelative(0f, -1f, 0f, -2f, -0.07f, -2.93f)
+                arcTo(68.1f, 68.1f, 0f, false, true, 228f, 160f)
+                close()
+                moveToRelative(-17.2f, 45.14f)
+                lineToRelative(-58.34f, -58.33f)
+                arcToRelative(76.35f, 76.35f, 0f, false, false, 14.09f, -22.6f)
+                lineTo(224.33f, 182f)
+                arcTo(68.14f, 68.14f, 0f, false, true, 210.8f, 205.14f)
+                close()
+                moveTo(182f, 224.33f)
+                lineToRelative(-57.78f, -57.78f)
+                arcToRelative(76.35f, 76.35f, 0f, false, false, 22.6f, -14.09f)
+                lineToRelative(58.33f, 58.34f)
+                arcTo(68.14f, 68.14f, 0f, false, true, 182f, 224.33f)
+                close()
+                moveTo(45.2f, 50.86f)
+                lineToRelative(58.34f, 58.33f)
+                arcToRelative(76.35f, 76.35f, 0f, false, false, -14.09f, 22.6f)
+                lineTo(31.67f, 74f)
+                arcTo(68.14f, 68.14f, 0f, false, true, 45.2f, 50.86f)
+                close()
+                moveTo(74f, 31.67f)
+                lineToRelative(57.78f, 57.78f)
+                arcToRelative(76.35f, 76.35f, 0f, false, false, -22.6f, 14.09f)
+                lineTo(50.86f, 45.2f)
+                arcTo(68.14f, 68.14f, 0f, false, true, 74f, 31.67f)
+                close()
+                moveTo(92f, 160f)
+                arcToRelative(68.07f, 68.07f, 0f, false, true, 68f, -68f)
+                curveToRelative(1.3f, 0f, 2.6f, 0f, 3.88f, 0.12f)
+                curveTo(164f, 93.4f, 164f, 94.7f, 164f, 96f)
+                arcToRelative(68.07f, 68.07f, 0f, false, true, -68f, 68f)
+                curveToRelative(-1.3f, 0f, -2.6f, -0.05f, -3.88f, -0.12f)
+                curveTo(92.05f, 162.6f, 92f, 161.3f, 92f, 160f)
+                close()
+                moveToRelative(70.93f, -75.93f)
+                curveToRelative(-1f, 0f, -2f, -0.07f, -2.93f, -0.07f)
+                arcToRelative(76f, 76f, 0f, false, false, -19.73f, 2.61f)
+                lineTo(82.93f, 29.27f)
+                arcToRelative(68f, 68f, 0f, false, true, 80f, 54.8f)
+                close()
+                moveTo(28f, 96f)
+                arcToRelative(68.63f, 68.63f, 0f, false, true, 1.27f, -13.07f)
+                lineToRelative(57.34f, 57.34f)
+                arcTo(76f, 76f, 0f, false, false, 84f, 160f)
+                curveToRelative(0f, 1f, 0f, 2f, 0.07f, 2.93f)
+                arcTo(68.1f, 68.1f, 0f, false, true, 28f, 96f)
+                close()
+                moveToRelative(65.07f, 75.93f)
+                curveToRelative(1f, 0f, 2f, 0.07f, 2.93f, 0.07f)
+                arcToRelative(76f, 76f, 0f, false, false, 19.73f, -2.61f)
+                lineToRelative(57.34f, 57.34f)
+                arcToRelative(68f, 68f, 0f, false, true, -80f, -54.8f)
+                close()
+            }
+        }.build()
+        return _Exclude!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Exclude: ImageVector? = null

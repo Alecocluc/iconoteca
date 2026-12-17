@@ -1,0 +1,61 @@
+package com.alecocluc.iconoteca.icons.tabler
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Tabler.Outline.Number52Small: ImageVector
+    get() {
+        if (_Number52Small != null) {
+            return _Number52Small!!
+        }
+        _Number52Small = ImageVector.Builder(
+            name = "Number52Small",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineWidth = 2f,
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+            ) {
+                moveTo(14f, 8f)
+                horizontalLineToRelative(3f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, 1f)
+                verticalLineToRelative(2f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineToRelative(-2f)
+                arcToRelative(1f, 1f, 0f, false, false, -1f, 1f)
+                verticalLineToRelative(2f)
+                arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
+                horizontalLineToRelative(3f)
+            }
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineWidth = 2f,
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+            ) {
+                moveTo(6f, 15f)
+                arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
+                horizontalLineToRelative(2f)
+                arcToRelative(1f, 1f, 0f, false, false, 1f, -1f)
+                verticalLineToRelative(-2f)
+                arcToRelative(1f, 1f, 0f, false, false, -1f, -1f)
+                horizontalLineToRelative(-3f)
+                verticalLineToRelative(-4f)
+                horizontalLineToRelative(4f)
+            }
+        }.build()
+        return _Number52Small!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Number52Small: ImageVector? = null

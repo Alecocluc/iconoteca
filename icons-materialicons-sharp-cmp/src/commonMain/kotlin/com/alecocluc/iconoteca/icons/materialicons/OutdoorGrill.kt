@@ -1,0 +1,79 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.OutdoorGrill: ImageVector
+    get() {
+        if (_OutdoorGrill != null) {
+            return _OutdoorGrill!!
+        }
+        _OutdoorGrill = ImageVector.Builder(
+            name = "OutdoorGrill",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(17f, 22f)
+                curveToRelative(1.66f, 0f, 3f, -1.34f, 3f, -3f)
+                reflectiveCurveToRelative(-1.34f, -3f, -3f, -3f)
+                curveToRelative(-1.3f, 0f, -2.4f, 0.84f, -2.82f, 2f)
+                horizontalLineTo(9.14f)
+                lineToRelative(1.99f, -3.06f)
+                arcToRelative(6.36f, 6.36f, 0f, false, false, 1.74f, 0f)
+                lineToRelative(1.02f, 1.57f)
+                curveToRelative(0.42f, -0.53f, 0.96f, -0.95f, 1.6f, -1.21f)
+                lineToRelative(-0.6f, -0.93f)
+                arcTo(6.992f, 6.992f, 0f, false, false, 19f, 8f)
+                horizontalLineTo(5f)
+                curveToRelative(0f, 2.84f, 1.69f, 5.27f, 4.12f, 6.37f)
+                lineToRelative(-4.5f, 6.92f)
+                lineToRelative(1.68f, 1.09f)
+                lineTo(7.84f, 20f)
+                horizontalLineToRelative(6.34f)
+                curveToRelative(0.42f, 1.16f, 1.52f, 2f, 2.82f, 2f)
+                close()
+                moveToRelative(0f, -4f)
+                curveToRelative(0.55f, 0f, 1f, 0.45f, 1f, 1f)
+                reflectiveCurveToRelative(-0.45f, 1f, -1f, 1f)
+                reflectiveCurveToRelative(-1f, -0.45f, -1f, -1f)
+                reflectiveCurveToRelative(0.45f, -1f, 1f, -1f)
+                close()
+                moveTo(9.41f, 7f)
+                horizontalLineToRelative(1f)
+                curveToRelative(0.15f, -1.15f, 0.23f, -1.64f, -0.89f, -2.96f)
+                curveToRelative(-0.42f, -0.5f, -0.68f, -0.77f, -0.46f, -2.04f)
+                horizontalLineToRelative(-0.99f)
+                curveToRelative(-0.21f, 1.11f, 0.03f, 2.05f, 0.89f, 2.96f)
+                curveToRelative(0.22f, 0.24f, 0.79f, 0.67f, 0.45f, 2.04f)
+                close()
+                moveToRelative(2.48f, 0f)
+                horizontalLineToRelative(1f)
+                curveToRelative(0.15f, -1.15f, 0.23f, -1.64f, -0.89f, -2.96f)
+                curveToRelative(-0.42f, -0.5f, -0.68f, -0.78f, -0.46f, -2.04f)
+                horizontalLineToRelative(-0.99f)
+                curveToRelative(-0.21f, 1.11f, 0.03f, 2.05f, 0.89f, 2.96f)
+                curveToRelative(0.23f, 0.24f, 0.8f, 0.67f, 0.45f, 2.04f)
+                close()
+                moveToRelative(2.52f, 0f)
+                horizontalLineToRelative(1f)
+                curveToRelative(0.15f, -1.15f, 0.23f, -1.64f, -0.89f, -2.96f)
+                curveToRelative(-0.42f, -0.5f, -0.68f, -0.77f, -0.46f, -2.04f)
+                horizontalLineToRelative(-0.99f)
+                curveToRelative(-0.21f, 1.11f, 0.03f, 2.05f, 0.89f, 2.96f)
+                curveToRelative(0.22f, 0.24f, 0.79f, 0.67f, 0.45f, 2.04f)
+                close()
+            }
+        }.build()
+        return _OutdoorGrill!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _OutdoorGrill: ImageVector? = null

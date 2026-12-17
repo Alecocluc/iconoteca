@@ -1,0 +1,75 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Filter: ImageVector
+    get() {
+        if (_Filter != null) {
+            return _Filter!!
+        }
+        _Filter = ImageVector.Builder(
+            name = "Filter",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(506f, 547f)
+                lineTo(450f, 475f)
+                quadTo(445f, 469f, 438f, 469.5f)
+                quadTo(431f, 470f, 426f, 476f)
+                lineTo(363f, 559f)
+                quadTo(358f, 567f, 362f, 575f)
+                quadTo(366f, 583f, 375f, 583f)
+                lineTo(706f, 583f)
+                quadTo(715f, 583f, 719f, 575f)
+                quadTo(723f, 567f, 718f, 559f)
+                lineTo(621f, 428f)
+                quadTo(616f, 422f, 609f, 422f)
+                quadTo(602f, 422f, 597f, 428f)
+                lineTo(506f, 547f)
+                close()
+                moveTo(260f, 760f)
+                quadTo(236f, 760f, 218f, 742f)
+                quadTo(200f, 724f, 200f, 700f)
+                lineTo(200f, 140f)
+                quadTo(200f, 116f, 218f, 98f)
+                quadTo(236f, 80f, 260f, 80f)
+                lineTo(820f, 80f)
+                quadTo(844f, 80f, 862f, 98f)
+                quadTo(880f, 116f, 880f, 140f)
+                lineTo(880f, 700f)
+                quadTo(880f, 724f, 862f, 742f)
+                quadTo(844f, 760f, 820f, 760f)
+                lineTo(260f, 760f)
+                close()
+                moveTo(140f, 880f)
+                quadTo(116f, 880f, 98f, 862f)
+                quadTo(80f, 844f, 80f, 820f)
+                lineTo(80f, 230f)
+                quadTo(80f, 217f, 88.5f, 208.5f)
+                quadTo(97f, 200f, 110f, 200f)
+                quadTo(123f, 200f, 131.5f, 208.5f)
+                quadTo(140f, 217f, 140f, 230f)
+                lineTo(140f, 820f)
+                lineTo(730f, 820f)
+                quadTo(743f, 820f, 751.5f, 828.5f)
+                quadTo(760f, 837f, 760f, 850f)
+                quadTo(760f, 863f, 751.5f, 871.5f)
+                quadTo(743f, 880f, 730f, 880f)
+                lineTo(140f, 880f)
+                close()
+            }
+        }.build()
+        return _Filter!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Filter: ImageVector? = null

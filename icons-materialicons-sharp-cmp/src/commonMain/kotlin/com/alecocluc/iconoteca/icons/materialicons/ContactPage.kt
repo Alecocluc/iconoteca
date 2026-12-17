@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.ContactPage: ImageVector
+    get() {
+        if (_ContactPage != null) {
+            return _ContactPage!!
+        }
+        _ContactPage = ImageVector.Builder(
+            name = "ContactPage",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14f, 2f)
+                horizontalLineTo(4f)
+                verticalLineToRelative(20f)
+                horizontalLineToRelative(16f)
+                verticalLineTo(8f)
+                lineToRelative(-6f, -6f)
+                close()
+                moveToRelative(-2f, 8f)
+                curveToRelative(1.1f, 0f, 2f, 0.9f, 2f, 2f)
+                reflectiveCurveToRelative(-0.9f, 2f, -2f, 2f)
+                reflectiveCurveToRelative(-2f, -0.9f, -2f, -2f)
+                reflectiveCurveToRelative(0.9f, -2f, 2f, -2f)
+                close()
+                moveToRelative(4f, 8f)
+                horizontalLineTo(8f)
+                verticalLineToRelative(-0.57f)
+                curveToRelative(0f, -0.81f, 0.48f, -1.53f, 1.22f, -1.85f)
+                arcToRelative(6.95f, 6.95f, 0f, false, true, 5.56f, 0f)
+                arcTo(2.01f, 2.01f, 0f, false, true, 16f, 17.43f)
+                verticalLineTo(18f)
+                close()
+            }
+        }.build()
+        return _ContactPage!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ContactPage: ImageVector? = null

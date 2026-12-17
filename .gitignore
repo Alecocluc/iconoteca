@@ -1,0 +1,14 @@
+# icongen work dir: upstream SVGs fetched on demand, never committed (ADR-0001)
+tools/icongen/.work/
+__pycache__/
+*.pyc
+
+# Local static icon preview catalog, rebuilt from generated Android XML.
+tools/icon-preview/catalog.js
+
+# Gradle / IDE (for later phases)
+.gradle/
+build/
+.idea/
+local.properties
+.kotlin/

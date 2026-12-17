@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.HealthAndSafety: ImageVector
+    get() {
+        if (_HealthAndSafety != null) {
+            return _HealthAndSafety!!
+        }
+        _HealthAndSafety = ImageVector.Builder(
+            name = "HealthAndSafety",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(440f, 600f)
+                lineTo(520f, 600f)
+                lineTo(520f, 500f)
+                lineTo(620f, 500f)
+                lineTo(620f, 420f)
+                lineTo(520f, 420f)
+                lineTo(520f, 320f)
+                lineTo(440f, 320f)
+                lineTo(440f, 420f)
+                lineTo(340f, 420f)
+                lineTo(340f, 500f)
+                lineTo(440f, 500f)
+                lineTo(440f, 600f)
+                close()
+                moveTo(480f, 879f)
+                quadTo(340f, 844f, 250f, 716.5f)
+                quadTo(160f, 589f, 160f, 437f)
+                lineTo(160f, 199f)
+                lineTo(480f, 79f)
+                lineTo(800f, 199f)
+                lineTo(800f, 437f)
+                quadTo(800f, 589f, 710f, 716.5f)
+                quadTo(620f, 844f, 480f, 879f)
+                close()
+            }
+        }.build()
+        return _HealthAndSafety!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _HealthAndSafety: ImageVector? = null

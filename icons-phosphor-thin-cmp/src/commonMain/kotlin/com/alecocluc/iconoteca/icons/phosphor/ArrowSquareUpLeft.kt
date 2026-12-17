@@ -1,0 +1,60 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Thin.ArrowSquareUpLeft: ImageVector
+    get() {
+        if (_ArrowSquareUpLeft != null) {
+            return _ArrowSquareUpLeft!!
+        }
+        _ArrowSquareUpLeft = ImageVector.Builder(
+            name = "ArrowSquareUpLeft",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(208f, 36f)
+                horizontalLineTo(48f)
+                arcTo(12f, 12f, 0f, false, false, 36f, 48f)
+                verticalLineTo(208f)
+                arcToRelative(12f, 12f, 0f, false, false, 12f, 12f)
+                horizontalLineTo(208f)
+                arcToRelative(12f, 12f, 0f, false, false, 12f, -12f)
+                verticalLineTo(48f)
+                arcTo(12f, 12f, 0f, false, false, 208f, 36f)
+                close()
+                moveToRelative(4f, 172f)
+                arcToRelative(4f, 4f, 0f, false, true, -4f, 4f)
+                horizontalLineTo(48f)
+                arcToRelative(4f, 4f, 0f, false, true, -4f, -4f)
+                verticalLineTo(48f)
+                arcToRelative(4f, 4f, 0f, false, true, 4f, -4f)
+                horizontalLineTo(208f)
+                arcToRelative(4f, 4f, 0f, false, true, 4f, 4f)
+                close()
+                moveToRelative(-49.17f, -50.83f)
+                arcToRelative(4f, 4f, 0f, false, true, -5.66f, 5.66f)
+                lineTo(100f, 105.66f)
+                verticalLineTo(144f)
+                arcToRelative(4f, 4f, 0f, false, true, -8f, 0f)
+                verticalLineTo(96f)
+                arcToRelative(4f, 4f, 0f, false, true, 4f, -4f)
+                horizontalLineToRelative(48f)
+                arcToRelative(4f, 4f, 0f, false, true, 0f, 8f)
+                horizontalLineTo(105.66f)
+                close()
+            }
+        }.build()
+        return _ArrowSquareUpLeft!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ArrowSquareUpLeft: ImageVector? = null

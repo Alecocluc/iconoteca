@@ -1,0 +1,17 @@
+# Lucide — single-variant, stroke-based, 24x24, stroke-width 2, round caps/joins.
+[pack]
+name        = "lucide"
+receiver    = "Lucide"
+package     = "com.alecocluc.iconoteca.icons.lucide"
+license     = "ISC"
+license_url = "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/lucide-icons/lucide.git"
+ref  = "1.21.0"
+
+[[variant]]
+id            = ""
+glob          = "icons/*.svg"
+default_color = "#000000"

@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Stairs: ImageVector
+    get() {
+        if (_Stairs != null) {
+            return _Stairs!!
+        }
+        _Stairs = ImageVector.Builder(
+            name = "Stairs",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(250f, 710f)
+                lineTo(407f, 710f)
+                lineTo(407f, 577f)
+                lineTo(510f, 577f)
+                lineTo(510f, 444f)
+                lineTo(613f, 444f)
+                lineTo(613f, 310f)
+                lineTo(710f, 310f)
+                lineTo(710f, 250f)
+                lineTo(553f, 250f)
+                lineTo(553f, 383f)
+                lineTo(450f, 383f)
+                lineTo(450f, 516f)
+                lineTo(347f, 516f)
+                lineTo(347f, 650f)
+                lineTo(250f, 650f)
+                lineTo(250f, 710f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _Stairs!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Stairs: ImageVector? = null

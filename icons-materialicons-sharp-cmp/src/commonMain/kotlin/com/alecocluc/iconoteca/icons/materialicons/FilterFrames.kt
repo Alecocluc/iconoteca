@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.FilterFrames: ImageVector
+    get() {
+        if (_FilterFrames != null) {
+            return _FilterFrames!!
+        }
+        _FilterFrames = ImageVector.Builder(
+            name = "FilterFrames",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(22f, 4f)
+                horizontalLineToRelative(-6f)
+                lineToRelative(-4f, -4f)
+                lineToRelative(-4f, 4f)
+                horizontalLineTo(2f)
+                verticalLineToRelative(18f)
+                horizontalLineToRelative(20f)
+                verticalLineTo(4f)
+                close()
+                moveToRelative(-2f, 16f)
+                horizontalLineTo(4f)
+                verticalLineTo(6f)
+                horizontalLineToRelative(4.52f)
+                lineToRelative(3.52f, -3.5f)
+                lineTo(15.52f, 6f)
+                horizontalLineTo(20f)
+                verticalLineToRelative(14f)
+                close()
+                moveTo(18f, 8f)
+                horizontalLineTo(6f)
+                verticalLineToRelative(10f)
+                horizontalLineToRelative(12f)
+            }
+        }.build()
+        return _FilterFrames!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FilterFrames: ImageVector? = null

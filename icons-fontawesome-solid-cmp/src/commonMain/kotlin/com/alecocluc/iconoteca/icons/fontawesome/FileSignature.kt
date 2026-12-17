@@ -1,0 +1,80 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.FileSignature: ImageVector
+    get() {
+        if (_FileSignature != null) {
+            return _FileSignature!!
+        }
+        _FileSignature = ImageVector.Builder(
+            name = "FileSignature",
+            defaultWidth = 640.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 640f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(64.1f, 64f)
+                curveToRelative(0f, -35.3f, 28.7f, -64f, 64f, -64f)
+                lineTo(277.6f, 0f)
+                curveToRelative(17f, 0f, 33.3f, 6.7f, 45.3f, 18.7f)
+                lineTo(429.3f, 125.3f)
+                curveToRelative(12f, 12f, 18.7f, 28.3f, 18.7f, 45.3f)
+                lineToRelative(0f, 97.5f)
+                lineToRelative(-132f, 132f)
+                lineToRelative(-42.1f, 0f)
+                lineToRelative(-16.1f, -53.6f)
+                curveToRelative(-4.7f, -15.7f, -19.1f, -26.4f, -35.5f, -26.4f)
+                curveToRelative(-11.3f, 0f, -21.9f, 5.1f, -28.9f, 13.9f)
+                lineTo(133.3f, 409f)
+                curveToRelative(-8.3f, 10.3f, -6.6f, 25.5f, 3.7f, 33.7f)
+                reflectiveCurveToRelative(25.5f, 6.6f, 33.7f, -3.8f)
+                lineToRelative(47.1f, -58.8f)
+                lineToRelative(15.2f, 50.7f)
+                curveToRelative(3f, 10.2f, 12.4f, 17.1f, 23f, 17.1f)
+                lineToRelative(31.5f, 0f)
+                curveToRelative(-0.9f, 3.1f, -1.7f, 6.3f, -2.3f, 9.5f)
+                lineToRelative(-10.9f, 54.5f)
+                lineToRelative(-146.2f, 0f)
+                curveToRelative(-35.3f, 0f, -64f, -28.7f, -64f, -64f)
+                lineToRelative(0f, -384f)
+                close()
+                moveToRelative(208f, -5.5f)
+                lineToRelative(0f, 93.5f)
+                curveToRelative(0f, 13.3f, 10.7f, 24f, 24f, 24f)
+                lineToRelative(93.5f, 0f)
+                lineToRelative(-117.5f, -117.5f)
+                close()
+                moveToRelative(60.2f, 408.4f)
+                curveToRelative(2.5f, -12.4f, 8.6f, -23.8f, 17.5f, -32.7f)
+                lineToRelative(118.9f, -118.9f)
+                lineToRelative(80f, 80f)
+                lineToRelative(-118.9f, 118.9f)
+                curveToRelative(-8.9f, 8.9f, -20.3f, 15f, -32.7f, 17.5f)
+                lineToRelative(-59.6f, 11.9f)
+                curveToRelative(-0.9f, 0.2f, -1.9f, 0.3f, -2.9f, 0.3f)
+                curveToRelative(-8f, 0f, -14.6f, -6.5f, -14.6f, -14.6f)
+                curveToRelative(0f, -1f, 0.1f, -1.9f, 0.3f, -2.9f)
+                lineToRelative(11.9f, -59.6f)
+                close()
+                moveToRelative(267.8f, -123f)
+                lineToRelative(-28.8f, 28.8f)
+                lineToRelative(-80f, -80f)
+                lineToRelative(28.8f, -28.8f)
+                curveToRelative(22.1f, -22.1f, 57.9f, -22.1f, 80f, 0f)
+                reflectiveCurveToRelative(22.1f, 57.9f, 0f, 80f)
+                close()
+            }
+        }.build()
+        return _FileSignature!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FileSignature: ImageVector? = null

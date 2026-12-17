@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.RecentActors: ImageVector
+    get() {
+        if (_RecentActors != null) {
+            return _RecentActors!!
+        }
+        _RecentActors = ImageVector.Builder(
+            name = "RecentActors",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(40f, 760f)
+                lineTo(40f, 200f)
+                lineTo(600f, 200f)
+                lineTo(600f, 760f)
+                lineTo(40f, 760f)
+                close()
+                moveTo(100f, 648f)
+                quadTo(149f, 616f, 205.5f, 600f)
+                quadTo(262f, 584f, 320f, 584f)
+                quadTo(378f, 584f, 434.5f, 600f)
+                quadTo(491f, 616f, 540f, 648f)
+                lineTo(540f, 260f)
+                lineTo(100f, 260f)
+                lineTo(100f, 648f)
+                close()
+                moveTo(241.5f, 498.5f)
+                quadTo(209f, 466f, 209f, 420f)
+                quadTo(209f, 374f, 241.5f, 341.5f)
+                quadTo(274f, 309f, 320f, 309f)
+                quadTo(366f, 309f, 398.5f, 341.5f)
+                quadTo(431f, 374f, 431f, 420f)
+                quadTo(431f, 466f, 398.5f, 498.5f)
+                quadTo(366f, 531f, 320f, 531f)
+                quadTo(274f, 531f, 241.5f, 498.5f)
+                close()
+                moveTo(700f, 760f)
+                lineTo(700f, 200f)
+                lineTo(760f, 200f)
+                lineTo(760f, 760f)
+                lineTo(700f, 760f)
+                close()
+                moveTo(860f, 760f)
+                lineTo(860f, 200f)
+                lineTo(920f, 200f)
+                lineTo(920f, 760f)
+                lineTo(860f, 760f)
+                close()
+            }
+        }.build()
+        return _RecentActors!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RecentActors: ImageVector? = null

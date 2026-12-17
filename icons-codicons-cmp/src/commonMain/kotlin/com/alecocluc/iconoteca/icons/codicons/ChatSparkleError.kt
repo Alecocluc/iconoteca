@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.codicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Codicons.ChatSparkleError: ImageVector
+    get() {
+        if (_ChatSparkleError != null) {
+            return _ChatSparkleError!!
+        }
+        _ChatSparkleError = ImageVector.Builder(
+            name = "ChatSparkleError",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13.99f, 4.002f)
+                curveTo(14.04f, 4.002f, 14.089f, 4.018f, 14.13f, 4.046f)
+                curveTo(14.171f, 4.075f, 14.202f, 4.116f, 14.218f, 4.163f)
+                lineTo(14.417f, 4.775f)
+                curveTo(14.479f, 4.961f, 14.583f, 5.129f, 14.722f, 5.268f)
+                curveTo(14.861f, 5.407f, 15.03f, 5.512f, 15.216f, 5.574f)
+                verticalLineTo(5.572f)
+                lineTo(15.828f, 5.771f)
+                lineTo(15.84f, 5.774f)
+                curveTo(15.887f, 5.791f, 15.928f, 5.822f, 15.957f, 5.862f)
+                curveTo(15.986f, 5.903f, 16.001f, 5.952f, 16.001f, 6.002f)
+                curveTo(16.001f, 6.052f, 15.985f, 6.101f, 15.957f, 6.142f)
+                curveTo(15.929f, 6.183f, 15.887f, 6.215f, 15.84f, 6.231f)
+                lineTo(15.229f, 6.429f)
+                curveTo(15.043f, 6.491f, 14.874f, 6.596f, 14.735f, 6.735f)
+                curveTo(14.673f, 6.797f, 14.618f, 6.864f, 14.571f, 6.937f)
+                curveTo(13.825f, 6.434f, 12.95f, 6.11f, 12.006f, 6.024f)
+                curveTo(12.006f, 6.017f, 12.003f, 6.009f, 12.003f, 6.001f)
+                curveTo(12.003f, 5.951f, 12.019f, 5.902f, 12.047f, 5.861f)
+                curveTo(12.075f, 5.82f, 12.117f, 5.789f, 12.164f, 5.773f)
+                lineTo(12.776f, 5.574f)
+                curveTo(12.96f, 5.511f, 13.126f, 5.404f, 13.262f, 5.266f)
+                curveTo(13.399f, 5.127f, 13.502f, 4.96f, 13.563f, 4.776f)
+                lineTo(13.761f, 4.164f)
+                curveTo(13.778f, 4.117f, 13.809f, 4.076f, 13.849f, 4.047f)
+                curveTo(13.89f, 4.018f, 13.94f, 4.002f, 13.99f, 4.002f)
+                close()
+                moveTo(9.2f, 2.782f)
+                lineTo(9.966f, 3.032f)
+                lineTo(10.049f, 3.061f)
+                curveTo(10.049f, 3.061f, 10.054f, 3.064f, 10.056f, 3.065f)
+                curveTo(10.119f, 3.09f, 10.182f, 3.12f, 10.241f, 3.153f)
+                curveTo(10.367f, 3.224f, 10.482f, 3.312f, 10.585f, 3.414f)
+                curveTo(10.739f, 3.567f, 10.86f, 3.751f, 10.938f, 3.953f)
+                curveTo(10.948f, 3.98f, 10.957f, 4.007f, 10.966f, 4.034f)
+                lineTo(11.215f, 4.799f)
+                curveTo(11.236f, 4.858f, 11.274f, 4.909f, 11.326f, 4.945f)
+                curveTo(11.377f, 4.981f, 11.438f, 5.001f, 11.501f, 5.001f)
+                horizontalLineTo(11.505f)
+                curveTo(11.566f, 5.001f, 11.626f, 4.981f, 11.676f, 4.945f)
+                curveTo(11.71f, 4.921f, 11.738f, 4.889f, 11.76f, 4.854f)
+                curveTo(11.771f, 4.836f, 11.78f, 4.817f, 11.787f, 4.798f)
+                lineTo(12.036f, 4.033f)
+                curveTo(12.113f, 3.8f, 12.244f, 3.589f, 12.417f, 3.416f)
+                curveTo(12.59f, 3.243f, 12.802f, 3.112f, 13.035f, 3.035f)
+                lineTo(13.8f, 2.786f)
+                curveTo(13.859f, 2.765f, 13.911f, 2.727f, 13.947f, 2.676f)
+                curveTo(13.983f, 2.625f, 14.003f, 2.564f, 14.003f, 2.501f)
+                curveTo(14.003f, 2.438f, 13.984f, 2.378f, 13.947f, 2.326f)
+                curveTo(13.911f, 2.275f, 13.859f, 2.237f, 13.8f, 2.217f)
+                lineTo(13.785f, 2.213f)
+                lineTo(13.02f, 1.964f)
+                curveTo(12.861f, 1.911f, 12.712f, 1.834f, 12.578f, 1.735f)
+                curveTo(12.516f, 1.689f, 12.457f, 1.638f, 12.402f, 1.583f)
+                curveTo(12.229f, 1.41f, 12.098f, 1.198f, 12.021f, 0.966f)
+                lineTo(11.772f, 0.201f)
+                curveTo(11.751f, 0.142f, 11.713f, 0.091f, 11.661f, 0.055f)
+                curveTo(11.614f, 0.022f, 11.559f, 0.003f, 11.502f, 0f)
+                horizontalLineTo(11.487f)
+                curveTo(11.424f, 0f, 11.363f, 0.019f, 11.312f, 0.055f)
+                curveTo(11.261f, 0.091f, 11.222f, 0.142f, 11.202f, 0.201f)
+                lineTo(10.953f, 0.966f)
+                curveTo(10.877f, 1.197f, 10.749f, 1.407f, 10.578f, 1.58f)
+                curveTo(10.553f, 1.605f, 10.528f, 1.629f, 10.502f, 1.652f)
+                curveTo(10.347f, 1.79f, 10.166f, 1.896f, 9.969f, 1.964f)
+                lineTo(9.374f, 2.157f)
+                horizontalLineTo(9.372f)
+                lineTo(9.2f, 2.212f)
+                curveTo(9.141f, 2.233f, 9.09f, 2.272f, 9.054f, 2.323f)
+                curveTo(9.018f, 2.374f, 8.998f, 2.435f, 8.998f, 2.498f)
+                curveTo(8.998f, 2.561f, 9.018f, 2.622f, 9.054f, 2.672f)
+                curveTo(9.09f, 2.723f, 9.141f, 2.761f, 9.2f, 2.782f)
+                close()
+                moveTo(15.998f, 11.501f)
+                curveTo(15.998f, 13.986f, 13.983f, 16.001f, 11.498f, 16.001f)
+                curveTo(9.013f, 16.001f, 6.998f, 13.986f, 6.998f, 11.501f)
+                curveTo(6.998f, 9.016f, 9.013f, 7.001f, 11.498f, 7.001f)
+                curveTo(13.983f, 7.001f, 15.998f, 9.016f, 15.998f, 11.501f)
+                close()
+                moveTo(13.498f, 12.794f)
+                lineTo(12.205f, 11.5f)
+                lineTo(13.436f, 10.208f)
+                curveTo(13.631f, 10.013f, 13.631f, 9.696f, 13.436f, 9.501f)
+                curveTo(13.241f, 9.306f, 12.924f, 9.306f, 12.729f, 9.501f)
+                lineTo(11.498f, 10.793f)
+                lineTo(10.206f, 9.501f)
+                curveTo(10.011f, 9.306f, 9.694f, 9.306f, 9.499f, 9.501f)
+                curveTo(9.304f, 9.696f, 9.304f, 10.013f, 9.499f, 10.208f)
+                lineTo(10.792f, 11.5f)
+                lineTo(9.498f, 12.794f)
+                curveTo(9.303f, 12.989f, 9.303f, 13.306f, 9.498f, 13.501f)
+                curveTo(9.693f, 13.696f, 10.01f, 13.696f, 10.205f, 13.501f)
+                lineTo(11.498f, 12.207f)
+                lineTo(12.792f, 13.501f)
+                curveTo(12.987f, 13.696f, 13.304f, 13.696f, 13.499f, 13.501f)
+                curveTo(13.694f, 13.306f, 13.693f, 12.989f, 13.498f, 12.794f)
+                close()
+                moveTo(4f, 13.9f)
+                verticalLineTo(11.002f)
+                horizontalLineTo(2.5f)
+                curveTo(1.672f, 11.002f, 1f, 10.33f, 1f, 9.502f)
+                verticalLineTo(4.502f)
+                curveTo(1f, 3.674f, 1.672f, 3.002f, 2.5f, 3.002f)
+                horizontalLineTo(8f)
+                verticalLineTo(2.002f)
+                horizontalLineTo(2.5f)
+                curveTo(1.119f, 2.002f, 0f, 3.121f, 0f, 4.502f)
+                verticalLineTo(9.502f)
+                curveTo(0f, 10.883f, 1.119f, 12.002f, 2.5f, 12.002f)
+                horizontalLineTo(3f)
+                verticalLineTo(13.944f)
+                curveTo(3f, 14.786f, 3.992f, 15.236f, 4.625f, 14.681f)
+                lineTo(6.281f, 13.232f)
+                curveTo(6.162f, 12.875f, 6.078f, 12.503f, 6.035f, 12.119f)
+                lineTo(4f, 13.9f)
+                close()
+            }
+        }.build()
+        return _ChatSparkleError!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ChatSparkleError: ImageVector? = null

@@ -1,0 +1,81 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Wordpress: ImageVector
+    get() {
+        if (_Wordpress != null) {
+            return _Wordpress!!
+        }
+        _Wordpress = ImageVector.Builder(
+            name = "Wordpress",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(61.7f, 169.4f)
+                lineToRelative(101.5f, 278f)
+                curveToRelative(-71f, -34.4f, -119.9f, -107.2f, -119.9f, -191.4f)
+                curveToRelative(0f, -30.9f, 6.6f, -60.1f, 18.4f, -86.6f)
+                close()
+                moveToRelative(337.9f, 75.9f)
+                curveToRelative(0f, -26.3f, -9.4f, -44.5f, -17.5f, -58.7f)
+                curveToRelative(-10.8f, -17.5f, -20.9f, -32.4f, -20.9f, -49.9f)
+                curveToRelative(0f, -19.6f, 14.8f, -37.8f, 35.7f, -37.8f)
+                curveToRelative(0.9f, 0f, 1.8f, 0.1f, 2.8f, 0.2f)
+                curveToRelative(-37.9f, -34.7f, -88.3f, -55.9f, -143.7f, -55.9f)
+                curveToRelative(-74.3f, 0f, -139.7f, 38.1f, -177.8f, 95.9f)
+                curveToRelative(5f, 0.2f, 9.7f, 0.3f, 13.7f, 0.3f)
+                curveToRelative(22.2f, 0f, 56.7f, -2.7f, 56.7f, -2.7f)
+                curveToRelative(11.5f, -0.7f, 12.8f, 16.2f, 1.4f, 17.5f)
+                curveToRelative(0f, 0f, -11.5f, 1.3f, -24.3f, 2f)
+                lineToRelative(77.5f, 230.4f)
+                lineToRelative(46.6f, -139.6f)
+                lineToRelative(-33.1f, -90.8f)
+                curveToRelative(-11.5f, -0.7f, -22.3f, -2f, -22.3f, -2f)
+                curveToRelative(-11.5f, -0.7f, -10.1f, -18.2f, 1.3f, -17.5f)
+                curveToRelative(0f, 0f, 35.1f, 2.7f, 56f, 2.7f)
+                curveToRelative(22.2f, 0f, 56.7f, -2.7f, 56.7f, -2.7f)
+                curveToRelative(11.5f, -0.7f, 12.8f, 16.2f, 1.4f, 17.5f)
+                curveToRelative(0f, 0f, -11.5f, 1.3f, -24.3f, 2f)
+                lineToRelative(76.9f, 228.7f)
+                lineToRelative(21.2f, -70.9f)
+                curveToRelative(9f, -29.4f, 16f, -50.5f, 16f, -68.7f)
+                close()
+                moveTo(259.7f, 274.6f)
+                lineTo(195.9f, 460.1f)
+                curveToRelative(19.1f, 5.6f, 39.2f, 8.7f, 60.1f, 8.7f)
+                curveToRelative(24.8f, 0f, 48.5f, -4.3f, 70.6f, -12.1f)
+                curveToRelative(-0.6f, -0.9f, -1.1f, -1.9f, -1.5f, -2.9f)
+                lineTo(259.7f, 274.6f)
+                close()
+                moveToRelative(183f, -120.7f)
+                curveToRelative(0.9f, 6.8f, 1.4f, 14f, 1.4f, 21.9f)
+                curveToRelative(0f, 21.6f, -4f, 45.8f, -16.2f, 76.2f)
+                lineToRelative(-65f, 187.9f)
+                curveToRelative(63.3f, -36.9f, 105.8f, -105.4f, 105.8f, -183.9f)
+                curveToRelative(0f, -37f, -9.4f, -71.8f, -26f, -102.1f)
+                close()
+                moveTo(8f, 256f)
+                arcToRelative(248f, 248f, 0f, true, true, 496f, 0f)
+                arcToRelative(248f, 248f, 0f, true, true, -496f, 0f)
+                close()
+                moveToRelative(484.6f, 0f)
+                arcToRelative(236.6f, 236.6f, 0f, true, false, -473.2f, 0f)
+                arcToRelative(236.6f, 236.6f, 0f, true, false, 473.2f, 0f)
+                close()
+            }
+        }.build()
+        return _Wordpress!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Wordpress: ImageVector? = null

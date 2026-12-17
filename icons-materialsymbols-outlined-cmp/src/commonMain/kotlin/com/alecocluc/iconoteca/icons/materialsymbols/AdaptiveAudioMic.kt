@@ -1,0 +1,147 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Outlined.AdaptiveAudioMic: ImageVector
+    get() {
+        if (_AdaptiveAudioMic != null) {
+            return _AdaptiveAudioMic!!
+        }
+        _AdaptiveAudioMic = ImageVector.Builder(
+            name = "AdaptiveAudioMic",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(709f, 506f)
+                close()
+                moveTo(920f, 566f)
+                lineTo(727f, 566f)
+                quadTo(724.75f, 550.16f, 719.88f, 535.08f)
+                quadTo(715f, 520f, 709f, 506f)
+                lineTo(860f, 506f)
+                quadTo(860f, 492f, 853f, 480f)
+                quadTo(846f, 468f, 833f, 461f)
+                quadTo(798f, 442f, 760f, 433.5f)
+                quadTo(722f, 425f, 680f, 424f)
+                lineTo(667f, 424f)
+                quadTo(661f, 424f, 654f, 425f)
+                quadTo(638f, 410f, 620.5f, 397.5f)
+                quadTo(603f, 385f, 583f, 376f)
+                quadTo(606f, 370f, 630.5f, 367f)
+                quadTo(655f, 364f, 680f, 364f)
+                quadTo(728f, 364f, 773f, 375f)
+                quadTo(818f, 386f, 860f, 408f)
+                quadTo(888f, 422f, 904f, 448f)
+                quadTo(920f, 474f, 920f, 506f)
+                lineTo(920f, 566f)
+                close()
+                moveTo(680f, 320f)
+                quadTo(630f, 320f, 595f, 285f)
+                quadTo(560f, 250f, 560f, 200f)
+                quadTo(560f, 150f, 595f, 115f)
+                quadTo(630f, 80f, 680f, 80f)
+                quadTo(730f, 80f, 765f, 115f)
+                quadTo(800f, 150f, 800f, 200f)
+                quadTo(800f, 250f, 765f, 285f)
+                quadTo(730f, 320f, 680f, 320f)
+                close()
+                moveTo(680f, 260f)
+                quadTo(705.5f, 260f, 722.75f, 242.75f)
+                quadTo(740f, 225.5f, 740f, 200f)
+                quadTo(740f, 174.5f, 722.75f, 157.25f)
+                quadTo(705.5f, 140f, 680f, 140f)
+                quadTo(654.5f, 140f, 637.25f, 157.25f)
+                quadTo(620f, 174.5f, 620f, 200f)
+                quadTo(620f, 225.5f, 637.25f, 242.75f)
+                quadTo(654.5f, 260f, 680f, 260f)
+                close()
+                moveTo(680f, 200f)
+                close()
+                moveTo(251f, 506f)
+                close()
+                moveTo(40f, 566f)
+                lineTo(40f, 506f)
+                quadTo(40f, 474f, 56f, 448f)
+                quadTo(72f, 422f, 100f, 408f)
+                quadTo(142f, 386f, 187f, 375f)
+                quadTo(232f, 364f, 280f, 364f)
+                quadTo(305f, 364f, 329.5f, 367f)
+                quadTo(354f, 370f, 377f, 376f)
+                quadTo(357f, 385f, 339.5f, 397.5f)
+                quadTo(322f, 410f, 306f, 425f)
+                quadTo(299f, 424f, 293f, 424f)
+                lineTo(280f, 424f)
+                quadTo(238f, 425f, 200f, 433.5f)
+                quadTo(162f, 442f, 127f, 461f)
+                quadTo(114f, 468f, 107f, 480f)
+                quadTo(100f, 492f, 100f, 506f)
+                lineTo(251f, 506f)
+                quadTo(245f, 520f, 240.13f, 535.08f)
+                quadTo(235.25f, 550.16f, 233f, 566f)
+                lineTo(40f, 566f)
+                close()
+                moveTo(280f, 320f)
+                quadTo(230f, 320f, 195f, 285f)
+                quadTo(160f, 250f, 160f, 200f)
+                quadTo(160f, 150f, 195f, 115f)
+                quadTo(230f, 80f, 280f, 80f)
+                quadTo(330f, 80f, 365f, 115f)
+                quadTo(400f, 150f, 400f, 200f)
+                quadTo(400f, 250f, 365f, 285f)
+                quadTo(330f, 320f, 280f, 320f)
+                close()
+                moveTo(280f, 260f)
+                quadTo(305.5f, 260f, 322.75f, 242.75f)
+                quadTo(340f, 225.5f, 340f, 200f)
+                quadTo(340f, 174.5f, 322.75f, 157.25f)
+                quadTo(305.5f, 140f, 280f, 140f)
+                quadTo(254.5f, 140f, 237.25f, 157.25f)
+                quadTo(220f, 174.5f, 220f, 200f)
+                quadTo(220f, 225.5f, 237.25f, 242.75f)
+                quadTo(254.5f, 260f, 280f, 260f)
+                close()
+                moveTo(280f, 200f)
+                close()
+                moveTo(479.91f, 677f)
+                quadTo(451f, 677f, 430.5f, 656.44f)
+                quadTo(410f, 635.87f, 410f, 607f)
+                lineTo(410f, 485f)
+                quadTo(410f, 456.12f, 430.59f, 435.56f)
+                quadTo(451.18f, 415f, 480.09f, 415f)
+                quadTo(509f, 415f, 529.5f, 435.56f)
+                quadTo(550f, 456.12f, 550f, 485f)
+                lineTo(550f, 607f)
+                quadTo(550f, 635.87f, 529.41f, 656.44f)
+                quadTo(508.82f, 677f, 479.91f, 677f)
+                close()
+                moveTo(460f, 880f)
+                lineTo(460f, 798f)
+                quadTo(388f, 790f, 339f, 736f)
+                quadTo(290f, 682f, 290f, 607f)
+                lineTo(330f, 607f)
+                quadTo(330f, 669.97f, 373.5f, 714.49f)
+                quadTo(417f, 759f, 480f, 759f)
+                quadTo(543f, 759f, 586.5f, 714.49f)
+                quadTo(630f, 669.97f, 630f, 607f)
+                lineTo(670f, 607f)
+                quadTo(670f, 682f, 621f, 736f)
+                quadTo(572f, 790f, 500f, 798f)
+                lineTo(500f, 880f)
+                lineTo(460f, 880f)
+                close()
+            }
+        }.build()
+        return _AdaptiveAudioMic!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AdaptiveAudioMic: ImageVector? = null

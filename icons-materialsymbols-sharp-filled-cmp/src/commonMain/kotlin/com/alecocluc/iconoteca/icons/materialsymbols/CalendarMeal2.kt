@@ -1,0 +1,80 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.CalendarMeal2: ImageVector
+    get() {
+        if (_CalendarMeal2 != null) {
+            return _CalendarMeal2!!
+        }
+        _CalendarMeal2 = ImageVector.Builder(
+            name = "CalendarMeal2",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(414f, 610f)
+                quadTo(372f, 610f, 350f, 582f)
+                quadTo(328f, 554f, 317f, 510f)
+                lineTo(643f, 510f)
+                quadTo(632f, 554f, 610f, 582f)
+                quadTo(588f, 610f, 546f, 610f)
+                lineTo(414f, 610f)
+                close()
+                moveTo(354f, 450f)
+                quadTo(358f, 420f, 377.5f, 405f)
+                quadTo(397f, 390f, 420f, 390f)
+                lineTo(469f, 390f)
+                quadTo(495f, 364f, 507.5f, 357f)
+                quadTo(520f, 350f, 540f, 350f)
+                quadTo(569f, 350f, 589.5f, 370.5f)
+                quadTo(610f, 391f, 610f, 420f)
+                lineTo(610f, 450f)
+                lineTo(354f, 450f)
+                close()
+                moveTo(414f, 670f)
+                lineTo(546f, 670f)
+                quadTo(631f, 670f, 669.5f, 607f)
+                quadTo(708f, 544f, 710f, 450f)
+                lineTo(670f, 450f)
+                lineTo(670f, 420f)
+                quadTo(670f, 366f, 632f, 328f)
+                quadTo(594f, 290f, 540f, 290f)
+                quadTo(511f, 290f, 487.5f, 300f)
+                quadTo(464f, 310f, 444f, 330f)
+                lineTo(420f, 330f)
+                quadTo(372f, 330f, 335.5f, 363f)
+                quadTo(299f, 396f, 292f, 450f)
+                lineTo(250f, 450f)
+                quadTo(252f, 544f, 290.5f, 607f)
+                quadTo(329f, 670f, 414f, 670f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 100f)
+                lineTo(245f, 100f)
+                lineTo(245f, 40f)
+                lineTo(310f, 40f)
+                lineTo(310f, 100f)
+                lineTo(650f, 100f)
+                lineTo(650f, 40f)
+                lineTo(715f, 40f)
+                lineTo(715f, 100f)
+                lineTo(840f, 100f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _CalendarMeal2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CalendarMeal2: ImageVector? = null

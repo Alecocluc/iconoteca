@@ -1,0 +1,84 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.SpeakerGroup: ImageVector
+    get() {
+        if (_SpeakerGroup != null) {
+            return _SpeakerGroup!!
+        }
+        _SpeakerGroup = ImageVector.Builder(
+            name = "SpeakerGroup",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(339f, 740f)
+                lineTo(780f, 740f)
+                lineTo(780f, 100f)
+                lineTo(339f, 100f)
+                lineTo(339f, 740f)
+                close()
+                moveTo(280f, 800f)
+                lineTo(280f, 40f)
+                lineTo(840f, 40f)
+                lineTo(840f, 800f)
+                lineTo(280f, 800f)
+                close()
+                moveTo(560f, 327f)
+                quadTo(593.75f, 327f, 617.38f, 304f)
+                quadTo(641f, 281f, 641f, 246f)
+                quadTo(641f, 213.08f, 617.38f, 190.04f)
+                quadTo(593.75f, 167f, 560f, 167f)
+                quadTo(527.08f, 167f, 504.04f, 190.04f)
+                quadTo(481f, 213.08f, 481f, 246f)
+                quadTo(481f, 281f, 504.04f, 304f)
+                quadTo(527.08f, 327f, 560f, 327f)
+                close()
+                moveTo(561f, 673f)
+                quadTo(618.17f, 673f, 658.59f, 632.5f)
+                quadTo(699f, 592f, 699f, 533f)
+                quadTo(699f, 474f, 658.59f, 433.5f)
+                quadTo(618.17f, 393f, 561f, 393f)
+                quadTo(502.17f, 393f, 460.59f, 433.5f)
+                quadTo(419f, 474f, 419f, 533f)
+                quadTo(419f, 592f, 460.59f, 632.5f)
+                quadTo(502.17f, 673f, 561f, 673f)
+                close()
+                moveTo(558.53f, 613f)
+                quadTo(525f, 613f, 502f, 589.74f)
+                quadTo(479f, 566.47f, 479f, 533.24f)
+                quadTo(479f, 500f, 502f, 476.5f)
+                quadTo(525f, 453f, 558.53f, 453f)
+                quadTo(592.06f, 453f, 615.53f, 476.26f)
+                quadTo(639f, 499.53f, 639f, 532.76f)
+                quadTo(639f, 566f, 615.53f, 589.5f)
+                quadTo(592.06f, 613f, 558.53f, 613f)
+                close()
+                moveTo(519f, 920f)
+                lineTo(160f, 920f)
+                lineTo(160f, 160f)
+                lineTo(220f, 160f)
+                lineTo(220f, 860f)
+                lineTo(519f, 860f)
+                lineTo(519f, 920f)
+                close()
+                moveTo(339f, 100f)
+                lineTo(339f, 740f)
+                lineTo(339f, 100f)
+                close()
+            }
+        }.build()
+        return _SpeakerGroup!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SpeakerGroup: ImageVector? = null

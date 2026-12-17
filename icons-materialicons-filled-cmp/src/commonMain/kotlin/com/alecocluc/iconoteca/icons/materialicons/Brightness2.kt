@@ -1,0 +1,38 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Filled.Brightness2: ImageVector
+    get() {
+        if (_Brightness2 != null) {
+            return _Brightness2!!
+        }
+        _Brightness2 = ImageVector.Builder(
+            name = "Brightness2",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10f, 2f)
+                curveToRelative(-1.82f, 0f, -3.53f, 0.5f, -5f, 1.35f)
+                curveTo(7.99f, 5.08f, 10f, 8.3f, 10f, 12f)
+                reflectiveCurveToRelative(-2.01f, 6.92f, -5f, 8.65f)
+                curveTo(6.47f, 21.5f, 8.18f, 22f, 10f, 22f)
+                curveToRelative(5.52f, 0f, 10f, -4.48f, 10f, -10f)
+                reflectiveCurveTo(15.52f, 2f, 10f, 2f)
+                close()
+            }
+        }.build()
+        return _Brightness2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Brightness2: ImageVector? = null

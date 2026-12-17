@@ -1,0 +1,46 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Twotone.Looks: ImageVector
+    get() {
+        if (_Looks != null) {
+            return _Looks!!
+        }
+        _Looks = ImageVector.Builder(
+            name = "Looks",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12f, 6f)
+                curveTo(5.93f, 6f, 1f, 10.93f, 1f, 17f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0f, -4.96f, 4.04f, -9f, 9f, -9f)
+                reflectiveCurveToRelative(9f, 4.04f, 9f, 9f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0f, -6.07f, -4.93f, -11f, -11f, -11f)
+                close()
+                moveToRelative(0f, 6f)
+                curveToRelative(2.76f, 0f, 5f, 2.24f, 5f, 5f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0f, -3.86f, -3.14f, -7f, -7f, -7f)
+                reflectiveCurveToRelative(-7f, 3.14f, -7f, 7f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0f, -2.76f, 2.24f, -5f, 5f, -5f)
+                close()
+            }
+        }.build()
+        return _Looks!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Looks: ImageVector? = null

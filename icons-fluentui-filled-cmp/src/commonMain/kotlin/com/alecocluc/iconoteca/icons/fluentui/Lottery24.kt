@@ -1,0 +1,60 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.Lottery24: ImageVector
+    get() {
+        if (_Lottery24 != null) {
+            return _Lottery24!!
+        }
+        _Lottery24 = ImageVector.Builder(
+            name = "Lottery24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(15.56f, 4.17f)
+                arcTo(6f, 6f, 0f, false, false, 12f, 6.68f)
+                arcToRelative(6f, 6f, 0f, false, false, -3.56f, -2.5f)
+                arcToRelative(4f, 4f, 0f, false, true, 7.12f, 0f)
+                close()
+                moveToRelative(-11.5f, 9.87f)
+                arcToRelative(8f, 8f, 0f, false, true, 6.98f, -6.98f)
+                arcToRelative(5f, 5f, 0f, true, false, -6.98f, 6.98f)
+                close()
+                moveToRelative(15.88f, 0f)
+                arcToRelative(5f, 5f, 0f, true, false, -6.98f, -6.98f)
+                arcToRelative(8f, 8f, 0f, false, true, 6.98f, 6.98f)
+                close()
+                moveTo(12f, 22f)
+                arcToRelative(7f, 7f, 0f, true, false, 0f, -14f)
+                arcToRelative(7f, 7f, 0f, false, false, 0f, 14f)
+                close()
+                moveToRelative(-2.5f, -8.75f)
+                curveToRelative(0f, -0.41f, 0.34f, -0.75f, 0.75f, -0.75f)
+                horizontalLineToRelative(4.25f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0.5f, 1.31f)
+                lineToRelative(-0.02f, 0.02f)
+                arcToRelative(3.24f, 3.24f, 0f, false, false, -0.26f, 0.26f)
+                arcToRelative(9.55f, 9.55f, 0f, false, false, -2.25f, 3.86f)
+                arcToRelative(0.75f, 0.75f, 0f, true, true, -1.44f, -0.4f)
+                curveToRelative(0.4f, -1.5f, 1.15f, -2.7f, 1.78f, -3.54f)
+                lineToRelative(0.01f, -0.01f)
+                horizontalLineToRelative(-2.57f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.75f, -0.75f)
+                close()
+            }
+        }.build()
+        return _Lottery24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Lottery24: ImageVector? = null

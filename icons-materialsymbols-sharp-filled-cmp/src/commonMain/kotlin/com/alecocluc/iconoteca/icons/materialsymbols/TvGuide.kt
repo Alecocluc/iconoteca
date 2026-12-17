@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.TvGuide: ImageVector
+    get() {
+        if (_TvGuide != null) {
+            return _TvGuide!!
+        }
+        _TvGuide = ImageVector.Builder(
+            name = "TvGuide",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+                moveTo(320f, 640f)
+                lineTo(380f, 640f)
+                lineTo(380f, 390f)
+                lineTo(503f, 390f)
+                lineTo(600f, 640f)
+                lineTo(660f, 640f)
+                lineTo(780f, 330f)
+                lineTo(710f, 330f)
+                lineTo(630f, 539f)
+                lineTo(550f, 330f)
+                lineTo(180f, 330f)
+                lineTo(180f, 390f)
+                lineTo(320f, 390f)
+                lineTo(320f, 640f)
+                close()
+            }
+        }.build()
+        return _TvGuide!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TvGuide: ImageVector? = null

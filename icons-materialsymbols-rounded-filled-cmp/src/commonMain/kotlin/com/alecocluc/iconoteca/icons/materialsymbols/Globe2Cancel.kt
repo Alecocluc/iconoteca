@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Globe2Cancel: ImageVector
+    get() {
+        if (_Globe2Cancel != null) {
+            return _Globe2Cancel!!
+        }
+        _Globe2Cancel = ImageVector.Builder(
+            name = "Globe2Cancel",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(780f, 797f)
+                lineTo(717f, 859f)
+                quadTo(708f, 867f, 696f, 867.5f)
+                quadTo(684f, 868f, 675f, 859f)
+                quadTo(666f, 850f, 666.5f, 838f)
+                quadTo(667f, 826f, 675f, 817f)
+                lineTo(737f, 754f)
+                lineTo(675f, 692f)
+                quadTo(666f, 683f, 666f, 671f)
+                quadTo(666f, 659f, 675f, 650f)
+                quadTo(684f, 641f, 696f, 641.5f)
+                quadTo(708f, 642f, 717f, 650f)
+                lineTo(780f, 712f)
+                lineTo(842f, 650f)
+                quadTo(851f, 641f, 863f, 641f)
+                quadTo(875f, 641f, 884f, 650f)
+                quadTo(893f, 659f, 893f, 671f)
+                quadTo(893f, 683f, 884f, 692f)
+                lineTo(822f, 754f)
+                lineTo(884f, 817f)
+                quadTo(892f, 826f, 892.5f, 838f)
+                quadTo(893f, 850f, 884f, 859f)
+                quadTo(875f, 868f, 863f, 868f)
+                quadTo(851f, 868f, 842f, 859f)
+                lineTo(780f, 797f)
+                close()
+                moveTo(480f, 880f)
+                quadTo(397f, 880f, 324f, 848.5f)
+                quadTo(251f, 817f, 197f, 763f)
+                quadTo(143f, 709f, 111.5f, 636.5f)
+                quadTo(80f, 564f, 80f, 482f)
+                quadTo(80f, 399f, 111.5f, 325.5f)
+                quadTo(143f, 252f, 197f, 197.5f)
+                quadTo(251f, 143f, 324f, 111.5f)
+                quadTo(397f, 80f, 480f, 80f)
+                quadTo(566f, 80f, 640.5f, 113.5f)
+                quadTo(715f, 147f, 769f, 204f)
+                quadTo(823f, 261f, 852.5f, 336f)
+                quadTo(882f, 411f, 880f, 495f)
+                quadTo(880f, 508f, 870f, 517f)
+                quadTo(860f, 526f, 847f, 526f)
+                quadTo(835f, 526f, 827f, 516.5f)
+                quadTo(819f, 507f, 820f, 495f)
+                quadTo(821f, 469f, 818f, 443f)
+                quadTo(815f, 417f, 808f, 391f)
+                lineTo(648f, 391f)
+                quadTo(651f, 417f, 652.5f, 443.5f)
+                quadTo(654f, 470f, 653f, 496f)
+                quadTo(653f, 509f, 644f, 517.5f)
+                quadTo(635f, 526f, 622f, 526f)
+                quadTo(610f, 526f, 602f, 517f)
+                quadTo(594f, 508f, 594f, 496f)
+                quadTo(595f, 470f, 593.5f, 443.5f)
+                quadTo(592f, 417f, 588f, 391f)
+                lineTo(373f, 391f)
+                quadTo(370f, 414f, 368.5f, 436.5f)
+                quadTo(367f, 459f, 367f, 482f)
+                quadTo(367f, 504f, 368.5f, 526f)
+                quadTo(370f, 548f, 373f, 570f)
+                lineTo(540f, 570f)
+                quadTo(553f, 570f, 561.5f, 578.5f)
+                quadTo(570f, 587f, 570f, 600f)
+                quadTo(570f, 613f, 561.5f, 621.5f)
+                quadTo(553f, 630f, 540f, 630f)
+                lineTo(384f, 630f)
+                quadTo(398f, 683f, 418f, 734f)
+                quadTo(438f, 785f, 480f, 820f)
+                quadTo(499f, 820f, 517f, 818f)
+                quadTo(535f, 816f, 554f, 813f)
+                quadTo(566f, 810f, 577f, 816f)
+                quadTo(588f, 822f, 591f, 834f)
+                quadTo(594f, 846f, 588f, 856.5f)
+                quadTo(582f, 867f, 570f, 870f)
+                quadTo(547f, 875f, 525f, 877.5f)
+                quadTo(503f, 880f, 480f, 880f)
+                close()
+                moveTo(152f, 570f)
+                lineTo(312f, 570f)
+                quadTo(309f, 548f, 308f, 526f)
+                quadTo(307f, 504f, 307f, 482f)
+                quadTo(307f, 459f, 308f, 436.5f)
+                quadTo(309f, 414f, 311f, 391f)
+                lineTo(152f, 391f)
+                quadTo(146f, 414f, 143f, 436.5f)
+                quadTo(140f, 459f, 140f, 482f)
+                quadTo(140f, 505f, 143f, 526.5f)
+                quadTo(146f, 548f, 152f, 570f)
+                close()
+                moveTo(172f, 331f)
+                lineTo(322f, 331f)
+                quadTo(333f, 283f, 350.5f, 237.5f)
+                quadTo(368f, 192f, 395f, 150f)
+                quadTo(324f, 174f, 265.5f, 219.5f)
+                quadTo(207f, 265f, 172f, 331f)
+                close()
+                moveTo(394f, 809f)
+                quadTo(368f, 768f, 350.5f, 723f)
+                quadTo(333f, 678f, 323f, 630f)
+                lineTo(172f, 630f)
+                quadTo(205f, 697f, 263f, 744f)
+                quadTo(321f, 791f, 394f, 809f)
+                close()
+                moveTo(384f, 331f)
+                lineTo(577f, 331f)
+                quadTo(564f, 277f, 541f, 227f)
+                quadTo(518f, 177f, 480f, 138f)
+                quadTo(442f, 178f, 419f, 227.5f)
+                quadTo(396f, 277f, 384f, 331f)
+                close()
+                moveTo(639f, 331f)
+                lineTo(788f, 331f)
+                quadTo(753f, 265f, 695f, 219f)
+                quadTo(637f, 173f, 566f, 151f)
+                quadTo(593f, 192f, 610.5f, 237.5f)
+                quadTo(628f, 283f, 639f, 331f)
+                close()
+            }
+        }.build()
+        return _Globe2Cancel!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Globe2Cancel: ImageVector? = null

@@ -1,0 +1,100 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.TaxiAlert: ImageVector
+    get() {
+        if (_TaxiAlert != null) {
+            return _TaxiAlert!!
+        }
+        _TaxiAlert = ImageVector.Builder(
+            name = "TaxiAlert",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(636.76f, 686f)
+                quadTo(660f, 686f, 675.5f, 670.25f)
+                quadTo(691f, 654.5f, 691f, 632f)
+                quadTo(691f, 608.67f, 675.25f, 592.33f)
+                quadTo(659.5f, 576f, 637f, 576f)
+                quadTo(613.67f, 576f, 597.33f, 592.26f)
+                quadTo(581f, 608.53f, 581f, 631.76f)
+                quadTo(581f, 655f, 597.26f, 670.5f)
+                quadTo(613.53f, 686f, 636.76f, 686f)
+                close()
+                moveTo(245.76f, 686f)
+                quadTo(269f, 686f, 284.5f, 670.25f)
+                quadTo(300f, 654.5f, 300f, 632f)
+                quadTo(300f, 608.67f, 284.25f, 592.33f)
+                quadTo(268.5f, 576f, 246f, 576f)
+                quadTo(222.67f, 576f, 206.33f, 592.26f)
+                quadTo(190f, 608.53f, 190f, 631.76f)
+                quadTo(190f, 655f, 206.26f, 670.5f)
+                quadTo(222.53f, 686f, 245.76f, 686f)
+                close()
+                moveTo(689.19f, 462f)
+                quadTo(610f, 462f, 554f, 405.99f)
+                quadTo(498f, 349.98f, 498f, 270.51f)
+                quadTo(498f, 192f, 554f, 136f)
+                quadTo(610f, 80f, 689f, 80f)
+                quadTo(769f, 80f, 824.5f, 135.5f)
+                quadTo(880f, 191f, 880f, 271f)
+                quadTo(880f, 351f, 824.19f, 406.5f)
+                quadTo(768.37f, 462f, 689.19f, 462f)
+                close()
+                moveTo(674f, 301f)
+                lineTo(709f, 301f)
+                lineTo(709f, 158f)
+                lineTo(674f, 158f)
+                lineTo(674f, 301f)
+                close()
+                moveTo(691.5f, 386f)
+                quadTo(701f, 386f, 707.5f, 380f)
+                quadTo(714f, 374f, 714f, 364f)
+                quadTo(714f, 354f, 707.4f, 348f)
+                quadTo(700.8f, 342f, 692f, 342f)
+                quadTo(681f, 343f, 675.5f, 349f)
+                quadTo(670f, 355f, 670f, 364.5f)
+                quadTo(670f, 374f, 676f, 380f)
+                quadTo(682f, 386f, 691.5f, 386f)
+                close()
+                moveTo(80f, 880f)
+                lineTo(80f, 526f)
+                lineTo(175f, 240f)
+                lineTo(333f, 240f)
+                lineTo(333f, 167f)
+                lineTo(456f, 167f)
+                quadTo(445.41f, 191.27f, 439.7f, 217.27f)
+                quadTo(434f, 243.27f, 434f, 271f)
+                quadTo(434f, 278.7f, 434.5f, 285.35f)
+                quadTo(435f, 292f, 436f, 300f)
+                lineTo(218f, 300f)
+                lineTo(163f, 466f)
+                lineTo(525f, 466f)
+                quadTo(561f, 496f, 604.5f, 512.5f)
+                quadTo(648f, 529f, 695f, 529f)
+                quadTo(722.29f, 529f, 748.65f, 523.5f)
+                quadTo(775f, 518f, 800f, 506f)
+                lineTo(800f, 880f)
+                lineTo(720f, 880f)
+                lineTo(720f, 796f)
+                lineTo(160f, 796f)
+                lineTo(160f, 880f)
+                lineTo(80f, 880f)
+                close()
+            }
+        }.build()
+        return _TaxiAlert!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TaxiAlert: ImageVector? = null

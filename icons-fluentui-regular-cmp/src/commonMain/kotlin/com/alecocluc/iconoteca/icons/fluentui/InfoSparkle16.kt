@@ -1,0 +1,90 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.InfoSparkle16: ImageVector
+    get() {
+        if (_InfoSparkle16 != null) {
+            return _InfoSparkle16!!
+        }
+        _InfoSparkle16 = ImageVector.Builder(
+            name = "InfoSparkle16",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveToRelative(10.88f, 0.28f)
+                lineToRelative(0.35f, 1.07f)
+                arcToRelative(2.2f, 2.2f, 0f, false, false, 1.4f, 1.4f)
+                lineToRelative(1.07f, 0.35f)
+                horizontalLineToRelative(0.02f)
+                arcToRelative(0.42f, 0.42f, 0f, false, true, 0f, 0.8f)
+                lineToRelative(-1.07f, 0.35f)
+                arcToRelative(2.2f, 2.2f, 0f, false, false, -1.4f, 1.4f)
+                lineToRelative(-0.35f, 1.07f)
+                arcToRelative(0.42f, 0.42f, 0f, false, true, -0.8f, 0f)
+                lineToRelative(-0.35f, -1.07f)
+                arcToRelative(2.2f, 2.2f, 0f, false, false, -1.4f, -1.4f)
+                lineTo(7.28f, 3.9f)
+                arcToRelative(0.42f, 0.42f, 0f, false, true, 0f, -0.8f)
+                lineToRelative(1.07f, -0.35f)
+                arcToRelative(2.2f, 2.2f, 0f, false, false, 1.38f, -1.4f)
+                lineToRelative(0.35f, -1.07f)
+                arcToRelative(0.42f, 0.42f, 0f, false, true, 0.8f, 0f)
+                close()
+                moveToRelative(4.9f, 7.93f)
+                lineToRelative(-0.76f, -0.25f)
+                arcToRelative(1.58f, 1.58f, 0f, false, true, -1f, -1f)
+                lineToRelative(-0.25f, -0.76f)
+                arcToRelative(0.3f, 0.3f, 0f, false, false, -0.57f, 0f)
+                lineToRelative(-0.25f, 0.77f)
+                arcToRelative(1.58f, 1.58f, 0f, false, true, -0.98f, 1f)
+                lineToRelative(-0.77f, 0.24f)
+                arcToRelative(0.3f, 0.3f, 0f, false, false, 0f, 0.57f)
+                lineToRelative(0.77f, 0.25f)
+                arcToRelative(1.58f, 1.58f, 0f, false, true, 1f, 1f)
+                lineToRelative(0.24f, 0.77f)
+                arcToRelative(0.3f, 0.3f, 0f, false, false, 0.58f, 0f)
+                lineToRelative(0.24f, -0.77f)
+                arcToRelative(1.58f, 1.58f, 0f, false, true, 1f, -1f)
+                lineToRelative(0.77f, -0.24f)
+                arcToRelative(0.3f, 0.3f, 0f, false, false, 0f, -0.57f)
+                horizontalLineToRelative(-0.02f)
+                close()
+                moveToRelative(-3.02f, 3.56f)
+                arcToRelative(1.33f, 1.33f, 0f, false, false, 1f, 0.21f)
+                arcTo(7f, 7f, 0f, true, true, 8.78f, 1.04f)
+                arcToRelative(1.2f, 1.2f, 0f, false, true, -0.29f, 0.47f)
+                curveToRelative(-0.13f, 0.13f, -0.29f, 0.24f, -0.45f, 0.3f)
+                lineToRelative(-0.73f, 0.23f)
+                arcToRelative(6f, 6f, 0f, true, false, 5.4f, 9.69f)
+                lineToRelative(0.05f, 0.04f)
+                close()
+                moveTo(7.44f, 5f)
+                lineToRelative(0.6f, 0.2f)
+                curveToRelative(0.14f, 0.05f, 0.28f, 0.13f, 0.46f, 0.29f)
+                curveToRelative(0.08f, 0.07f, 0.14f, 0.16f, 0.2f, 0.27f)
+                arcTo(0.75f, 0.75f, 0f, true, true, 7.44f, 5f)
+                close()
+                moveTo(8f, 7f)
+                curveToRelative(0.28f, 0f, 0.5f, 0.22f, 0.5f, 0.5f)
+                verticalLineToRelative(3f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -1f, 0f)
+                verticalLineToRelative(-3f)
+                curveToRelative(0f, -0.28f, 0.22f, -0.5f, 0.5f, -0.5f)
+                close()
+            }
+        }.build()
+        return _InfoSparkle16!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _InfoSparkle16: ImageVector? = null

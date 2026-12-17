@@ -1,0 +1,70 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.AssignmentReturned: ImageVector
+    get() {
+        if (_AssignmentReturned != null) {
+            return _AssignmentReturned!!
+        }
+        _AssignmentReturned = ImageVector.Builder(
+            name = "AssignmentReturned",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(483f, 637f)
+                lineTo(634f, 486f)
+                lineTo(591f, 443f)
+                lineTo(510f, 520f)
+                lineTo(510f, 328f)
+                lineTo(450f, 328f)
+                lineTo(450f, 520f)
+                lineTo(373f, 443f)
+                lineTo(330f, 486f)
+                lineTo(483f, 637f)
+                close()
+                moveTo(180f, 840f)
+                quadTo(155f, 840f, 137.5f, 822.5f)
+                quadTo(120f, 805f, 120f, 780f)
+                lineTo(120f, 180f)
+                quadTo(120f, 155f, 137.5f, 137.5f)
+                quadTo(155f, 120f, 180f, 120f)
+                lineTo(385f, 120f)
+                quadTo(390f, 85f, 417f, 62.5f)
+                quadTo(444f, 40f, 480f, 40f)
+                quadTo(516f, 40f, 543f, 62.5f)
+                quadTo(570f, 85f, 575f, 120f)
+                lineTo(780f, 120f)
+                quadTo(805f, 120f, 822.5f, 137.5f)
+                quadTo(840f, 155f, 840f, 180f)
+                lineTo(840f, 780f)
+                quadTo(840f, 805f, 822.5f, 822.5f)
+                quadTo(805f, 840f, 780f, 840f)
+                lineTo(180f, 840f)
+                close()
+                moveTo(504.5f, 152.5f)
+                quadTo(515f, 142f, 515f, 128f)
+                quadTo(515f, 114f, 504.5f, 103.5f)
+                quadTo(494f, 93f, 480f, 93f)
+                quadTo(466f, 93f, 455.5f, 103.5f)
+                quadTo(445f, 114f, 445f, 128f)
+                quadTo(445f, 142f, 455.5f, 152.5f)
+                quadTo(466f, 163f, 480f, 163f)
+                quadTo(494f, 163f, 504.5f, 152.5f)
+                close()
+            }
+        }.build()
+        return _AssignmentReturned!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AssignmentReturned: ImageVector? = null

@@ -1,0 +1,69 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Bold.Camera: ImageVector
+    get() {
+        if (_Camera != null) {
+            return _Camera!!
+        }
+        _Camera = ImageVector.Builder(
+            name = "Camera",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(208f, 52f)
+                horizontalLineTo(182.42f)
+                lineTo(170f, 33.34f)
+                arcTo(12f, 12f, 0f, false, false, 160f, 28f)
+                horizontalLineTo(96f)
+                arcToRelative(12f, 12f, 0f, false, false, -10f, 5.34f)
+                lineTo(73.57f, 52f)
+                horizontalLineTo(48f)
+                arcTo(28f, 28f, 0f, false, false, 20f, 80f)
+                verticalLineTo(192f)
+                arcToRelative(28f, 28f, 0f, false, false, 28f, 28f)
+                horizontalLineTo(208f)
+                arcToRelative(28f, 28f, 0f, false, false, 28f, -28f)
+                verticalLineTo(80f)
+                arcTo(28f, 28f, 0f, false, false, 208f, 52f)
+                close()
+                moveToRelative(4f, 140f)
+                arcToRelative(4f, 4f, 0f, false, true, -4f, 4f)
+                horizontalLineTo(48f)
+                arcToRelative(4f, 4f, 0f, false, true, -4f, -4f)
+                verticalLineTo(80f)
+                arcToRelative(4f, 4f, 0f, false, true, 4f, -4f)
+                horizontalLineTo(80f)
+                arcToRelative(12f, 12f, 0f, false, false, 10f, -5.34f)
+                lineTo(102.42f, 52f)
+                horizontalLineToRelative(51.15f)
+                lineTo(166f, 70.66f)
+                arcTo(12f, 12f, 0f, false, false, 176f, 76f)
+                horizontalLineToRelative(32f)
+                arcToRelative(4f, 4f, 0f, false, true, 4f, 4f)
+                close()
+                moveTo(128f, 84f)
+                arcToRelative(48f, 48f, 0f, true, false, 48f, 48f)
+                arcTo(48.05f, 48.05f, 0f, false, false, 128f, 84f)
+                close()
+                moveToRelative(0f, 72f)
+                arcToRelative(24f, 24f, 0f, true, true, 24f, -24f)
+                arcTo(24f, 24f, 0f, false, true, 128f, 156f)
+                close()
+            }
+        }.build()
+        return _Camera!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Camera: ImageVector? = null

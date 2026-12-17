@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Outlined.Discount: ImageVector
+    get() {
+        if (_Discount != null) {
+            return _Discount!!
+        }
+        _Discount = ImageVector.Builder(
+            name = "Discount",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12.79f, 21f)
+                lineTo(3f, 11.21f)
+                verticalLineToRelative(2f)
+                curveToRelative(0f, 0.53f, 0.21f, 1.04f, 0.59f, 1.41f)
+                lineToRelative(7.79f, 7.79f)
+                curveToRelative(0.78f, 0.78f, 2.05f, 0.78f, 2.83f, 0f)
+                lineToRelative(6.21f, -6.21f)
+                curveToRelative(0.78f, -0.78f, 0.78f, -2.05f, 0f, -2.83f)
+                lineTo(12.79f, 21f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(11.38f, 17.41f)
+                curveToRelative(0.39f, 0.39f, 0.9f, 0.59f, 1.41f, 0.59f)
+                curveToRelative(0.51f, 0f, 1.02f, -0.2f, 1.41f, -0.59f)
+                lineToRelative(6.21f, -6.21f)
+                curveToRelative(0.78f, -0.78f, 0.78f, -2.05f, 0f, -2.83f)
+                lineTo(12.62f, 0.58f)
+                curveTo(12.25f, 0.21f, 11.74f, 0f, 11.21f, 0f)
+                horizontalLineTo(5f)
+                curveTo(3.9f, 0f, 3f, 0.9f, 3f, 2f)
+                verticalLineToRelative(6.21f)
+                curveToRelative(0f, 0.53f, 0.21f, 1.04f, 0.59f, 1.41f)
+                lineToRelative(7.79f, 7.79f)
+                close()
+                moveTo(5f, 2f)
+                horizontalLineToRelative(6.21f)
+                lineTo(19f, 9.79f)
+                lineTo(12.79f, 16f)
+                lineTo(5f, 8.21f)
+                verticalLineTo(2f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(6f, 4.25f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 2.5f, 0f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, -2.5f, 0f)
+                close()
+            }
+        }.build()
+        return _Discount!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Discount: ImageVector? = null

@@ -1,0 +1,49 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.NoSim: ImageVector
+    get() {
+        if (_NoSim != null) {
+            return _NoSim!!
+        }
+        _NoSim = ImageVector.Builder(
+            name = "NoSim",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(800f, 723f)
+                lineTo(278f, 201f)
+                lineTo(399f, 80f)
+                lineTo(800f, 80f)
+                lineTo(800f, 723f)
+                close()
+                moveTo(846f, 938f)
+                lineTo(657f, 749f)
+                lineTo(699f, 707f)
+                lineTo(800f, 808f)
+                lineTo(800f, 880f)
+                lineTo(160f, 880f)
+                lineTo(160f, 325f)
+                lineTo(197f, 289f)
+                lineTo(39f, 131f)
+                lineTo(81f, 89f)
+                lineTo(888f, 896f)
+                lineTo(846f, 938f)
+                close()
+            }
+        }.build()
+        return _NoSim!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _NoSim: ImageVector? = null

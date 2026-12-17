@@ -1,0 +1,65 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled._4k: ImageVector
+    get() {
+        if (__4k != null) {
+            return __4k!!
+        }
+        __4k = ImageVector.Builder(
+            name = "_4k",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(520f, 600f)
+                lineTo(570f, 600f)
+                lineTo(570f, 510f)
+                lineTo(654f, 600f)
+                lineTo(720f, 600f)
+                lineTo(608f, 480f)
+                lineTo(720f, 360f)
+                lineTo(654f, 360f)
+                lineTo(570f, 450f)
+                lineTo(570f, 360f)
+                lineTo(520f, 360f)
+                lineTo(520f, 600f)
+                close()
+                moveTo(370f, 600f)
+                lineTo(420f, 600f)
+                lineTo(420f, 537f)
+                lineTo(460f, 537f)
+                lineTo(460f, 487f)
+                lineTo(420f, 487f)
+                lineTo(420f, 360f)
+                lineTo(370f, 360f)
+                lineTo(370f, 487f)
+                lineTo(306f, 487f)
+                lineTo(306f, 360f)
+                lineTo(256f, 360f)
+                lineTo(256f, 537f)
+                lineTo(370f, 537f)
+                lineTo(370f, 600f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return __4k!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var __4k: ImageVector? = null

@@ -1,0 +1,61 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Nfc: ImageVector
+    get() {
+        if (_Nfc != null) {
+            return _Nfc!!
+        }
+        _Nfc = ImageVector.Builder(
+            name = "Nfc",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(240f, 720f)
+                lineTo(720f, 720f)
+                lineTo(720f, 240f)
+                lineTo(510f, 240f)
+                quadTo(484f, 240f, 467f, 257f)
+                quadTo(450f, 274f, 450f, 300f)
+                lineTo(450f, 428f)
+                quadTo(435f, 437f, 427.5f, 450f)
+                quadTo(420f, 463f, 420f, 480f)
+                quadTo(420f, 506f, 437f, 523f)
+                quadTo(454f, 540f, 480f, 540f)
+                quadTo(506f, 540f, 523f, 523f)
+                quadTo(540f, 506f, 540f, 480f)
+                quadTo(540f, 463f, 532f, 450f)
+                quadTo(524f, 437f, 510f, 428f)
+                lineTo(510f, 300f)
+                lineTo(660f, 300f)
+                lineTo(660f, 660f)
+                lineTo(300f, 660f)
+                lineTo(300f, 300f)
+                lineTo(413f, 300f)
+                lineTo(413f, 240f)
+                lineTo(240f, 240f)
+                lineTo(240f, 720f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _Nfc!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Nfc: ImageVector? = null

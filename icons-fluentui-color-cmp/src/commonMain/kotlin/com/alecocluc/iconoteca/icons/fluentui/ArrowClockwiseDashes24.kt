@@ -1,0 +1,176 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TileMode
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Color.ArrowClockwiseDashes24: ImageVector
+    get() {
+        if (_ArrowClockwiseDashes24 != null) {
+            return _ArrowClockwiseDashes24!!
+        }
+        _ArrowClockwiseDashes24 = ImageVector.Builder(
+            name = "ArrowClockwiseDashes24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = Brush.linearGradient(0f to Color(0xFF0FAFFF), 0.92f to Color(0xFF0067BF), start = Offset(5.54f, 3f), end = Offset(21.03f, 26.63f), tileMode = TileMode.Clamp),
+            ) {
+                moveTo(13.24f, 3.08f)
+                arcTo(0.9f, 0.9f, 0f, false, true, 14f, 4f)
+                curveToRelative(0f, 0.65f, -0.63f, 1.11f, -1.27f, 1.05f)
+                arcToRelative(7.09f, 7.09f, 0f, false, false, -1.46f, 0f)
+                curveToRelative(-0.64f, 0.06f, -1.27f, -0.4f, -1.27f, -1.05f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, 0.76f, -0.9f)
+                arcToRelative(9.08f, 9.08f, 0f, false, true, 2.48f, 0f)
+                close()
+                moveToRelative(-0.5f, 15.88f)
+                curveToRelative(0.63f, -0.06f, 1.26f, 0.4f, 1.26f, 1.05f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, -0.76f, 0.9f)
+                arcToRelative(9.08f, 9.08f, 0f, false, true, -2.48f, 0f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, -0.76f, -0.9f)
+                curveToRelative(0f, -0.65f, 0.63f, -1.11f, 1.27f, -1.05f)
+                arcToRelative(7.1f, 7.1f, 0f, false, false, 1.46f, 0f)
+                close()
+                moveToRelative(2.76f, -0.28f)
+                curveToRelative(0f, 0.77f, 0.78f, 1.28f, 1.42f, 0.86f)
+                arcToRelative(9.05f, 9.05f, 0f, false, false, 2.62f, -2.62f)
+                curveToRelative(0.42f, -0.64f, -0.1f, -1.42f, -0.86f, -1.42f)
+                curveToRelative(-0.38f, 0f, -0.73f, 0.2f, -0.95f, 0.52f)
+                arcToRelative(7.04f, 7.04f, 0f, false, true, -1.71f, 1.71f)
+                curveToRelative(-0.31f, 0.22f, -0.52f, 0.57f, -0.52f, 0.95f)
+                close()
+                moveTo(19f, 6.71f)
+                verticalLineTo(7f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineToRelative(-3f)
+                arcToRelative(1f, 1f, 0f, true, true, 0f, -2f)
+                horizontalLineToRelative(0.74f)
+                curveToRelative(-0.15f, -0.2f, -0.24f, -0.43f, -0.24f, -0.68f)
+                curveToRelative(0f, -0.77f, 0.78f, -1.28f, 1.42f, -0.86f)
+                lineToRelative(0.08f, 0.06f)
+                verticalLineTo(4f)
+                arcToRelative(1f, 1f, 0f, true, true, 2f, 0f)
+                verticalLineToRelative(2.71f)
+                close()
+                moveTo(7.08f, 4.46f)
+                curveToRelative(0.64f, -0.42f, 1.42f, 0.1f, 1.42f, 0.86f)
+                curveToRelative(0f, 0.38f, -0.2f, 0.73f, -0.52f, 0.95f)
+                arcToRelative(7.04f, 7.04f, 0f, false, false, -1.71f, 1.71f)
+                curveToRelative(-0.22f, 0.31f, -0.57f, 0.52f, -0.95f, 0.52f)
+                curveToRelative(-0.77f, 0f, -1.28f, -0.78f, -0.86f, -1.42f)
+                arcToRelative(9.05f, 9.05f, 0f, false, true, 2.62f, -2.62f)
+                close()
+                moveToRelative(-4f, 6.3f)
+                arcToRelative(9.08f, 9.08f, 0f, false, false, 0f, 2.48f)
+                arcTo(0.9f, 0.9f, 0f, false, false, 4f, 14f)
+                curveToRelative(0.65f, 0f, 1.11f, -0.63f, 1.05f, -1.27f)
+                arcToRelative(7.08f, 7.08f, 0f, false, true, 0f, -1.46f)
+                curveToRelative(0.06f, -0.64f, -0.4f, -1.27f, -1.05f, -1.27f)
+                arcToRelative(0.9f, 0.9f, 0f, false, false, -0.9f, 0.76f)
+                close()
+                moveToRelative(4f, 8.78f)
+                curveToRelative(0.64f, 0.42f, 1.42f, -0.1f, 1.42f, -0.86f)
+                curveToRelative(0f, -0.38f, -0.2f, -0.73f, -0.52f, -0.95f)
+                arcToRelative(7.04f, 7.04f, 0f, false, true, -1.71f, -1.71f)
+                arcToRelative(1.17f, 1.17f, 0f, false, false, -0.95f, -0.52f)
+                curveToRelative(-0.77f, 0f, -1.28f, 0.78f, -0.86f, 1.42f)
+                arcToRelative(9.05f, 9.05f, 0f, false, false, 2.62f, 2.62f)
+                close()
+                moveTo(20.95f, 13f)
+                curveToRelative(0.06f, -0.55f, -0.4f, -1f, -0.95f, -1f)
+                horizontalLineToRelative(-0.13f)
+                curveToRelative(-0.48f, 0f, -0.87f, 0.4f, -0.92f, 0.88f)
+                curveToRelative(-0.08f, 0.57f, 0.34f, 1.12f, 0.92f, 1.12f)
+                horizontalLineToRelative(0.14f)
+                arcToRelative(0.9f, 0.9f, 0f, false, false, 0.9f, -0.76f)
+                lineToRelative(0.04f, -0.24f)
+                close()
+            }
+            path(
+                fill = Brush.linearGradient(0f to Color(0x00885EDB), 1f to Color(0xFFE362F8), start = Offset(11.98f, 0.86f), end = Offset(16.04f, 31.29f), tileMode = TileMode.Clamp),
+            ) {
+                moveTo(13.24f, 3.08f)
+                arcTo(0.9f, 0.9f, 0f, false, true, 14f, 4f)
+                curveToRelative(0f, 0.65f, -0.63f, 1.11f, -1.27f, 1.05f)
+                arcToRelative(7.09f, 7.09f, 0f, false, false, -1.46f, 0f)
+                curveToRelative(-0.64f, 0.06f, -1.27f, -0.4f, -1.27f, -1.05f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, 0.76f, -0.9f)
+                arcToRelative(9.08f, 9.08f, 0f, false, true, 2.48f, 0f)
+                close()
+                moveToRelative(-0.5f, 15.88f)
+                curveToRelative(0.63f, -0.06f, 1.26f, 0.4f, 1.26f, 1.05f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, -0.76f, 0.9f)
+                arcToRelative(9.08f, 9.08f, 0f, false, true, -2.48f, 0f)
+                arcToRelative(0.9f, 0.9f, 0f, false, true, -0.76f, -0.9f)
+                curveToRelative(0f, -0.65f, 0.63f, -1.11f, 1.27f, -1.05f)
+                arcToRelative(7.1f, 7.1f, 0f, false, false, 1.46f, 0f)
+                close()
+                moveToRelative(2.76f, -0.28f)
+                curveToRelative(0f, 0.77f, 0.78f, 1.28f, 1.42f, 0.86f)
+                arcToRelative(9.05f, 9.05f, 0f, false, false, 2.62f, -2.62f)
+                curveToRelative(0.42f, -0.64f, -0.1f, -1.42f, -0.86f, -1.42f)
+                curveToRelative(-0.38f, 0f, -0.73f, 0.2f, -0.95f, 0.52f)
+                arcToRelative(7.04f, 7.04f, 0f, false, true, -1.71f, 1.71f)
+                curveToRelative(-0.31f, 0.22f, -0.52f, 0.57f, -0.52f, 0.95f)
+                close()
+                moveTo(19f, 6.71f)
+                verticalLineTo(7f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineToRelative(-3f)
+                arcToRelative(1f, 1f, 0f, true, true, 0f, -2f)
+                horizontalLineToRelative(0.74f)
+                curveToRelative(-0.15f, -0.2f, -0.24f, -0.43f, -0.24f, -0.68f)
+                curveToRelative(0f, -0.77f, 0.78f, -1.28f, 1.42f, -0.86f)
+                lineToRelative(0.08f, 0.06f)
+                verticalLineTo(4f)
+                arcToRelative(1f, 1f, 0f, true, true, 2f, 0f)
+                verticalLineToRelative(2.71f)
+                close()
+                moveTo(7.08f, 4.46f)
+                curveToRelative(0.64f, -0.42f, 1.42f, 0.1f, 1.42f, 0.86f)
+                curveToRelative(0f, 0.38f, -0.2f, 0.73f, -0.52f, 0.95f)
+                arcToRelative(7.04f, 7.04f, 0f, false, false, -1.71f, 1.71f)
+                curveToRelative(-0.22f, 0.31f, -0.57f, 0.52f, -0.95f, 0.52f)
+                curveToRelative(-0.77f, 0f, -1.28f, -0.78f, -0.86f, -1.42f)
+                arcToRelative(9.05f, 9.05f, 0f, false, true, 2.62f, -2.62f)
+                close()
+                moveToRelative(-4f, 6.3f)
+                arcToRelative(9.08f, 9.08f, 0f, false, false, 0f, 2.48f)
+                arcTo(0.9f, 0.9f, 0f, false, false, 4f, 14f)
+                curveToRelative(0.65f, 0f, 1.11f, -0.63f, 1.05f, -1.27f)
+                arcToRelative(7.08f, 7.08f, 0f, false, true, 0f, -1.46f)
+                curveToRelative(0.06f, -0.64f, -0.4f, -1.27f, -1.05f, -1.27f)
+                arcToRelative(0.9f, 0.9f, 0f, false, false, -0.9f, 0.76f)
+                close()
+                moveToRelative(4f, 8.78f)
+                curveToRelative(0.64f, 0.42f, 1.42f, -0.1f, 1.42f, -0.86f)
+                curveToRelative(0f, -0.38f, -0.2f, -0.73f, -0.52f, -0.95f)
+                arcToRelative(7.04f, 7.04f, 0f, false, true, -1.71f, -1.71f)
+                arcToRelative(1.17f, 1.17f, 0f, false, false, -0.95f, -0.52f)
+                curveToRelative(-0.77f, 0f, -1.28f, 0.78f, -0.86f, 1.42f)
+                arcToRelative(9.05f, 9.05f, 0f, false, false, 2.62f, 2.62f)
+                close()
+                moveTo(20.95f, 13f)
+                curveToRelative(0.06f, -0.55f, -0.4f, -1f, -0.95f, -1f)
+                horizontalLineToRelative(-0.13f)
+                curveToRelative(-0.48f, 0f, -0.87f, 0.4f, -0.92f, 0.88f)
+                curveToRelative(-0.08f, 0.57f, 0.34f, 1.12f, 0.92f, 1.12f)
+                horizontalLineToRelative(0.14f)
+                arcToRelative(0.9f, 0.9f, 0f, false, false, 0.9f, -0.76f)
+                lineToRelative(0.04f, -0.24f)
+                close()
+            }
+        }.build()
+        return _ArrowClockwiseDashes24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ArrowClockwiseDashes24: ImageVector? = null

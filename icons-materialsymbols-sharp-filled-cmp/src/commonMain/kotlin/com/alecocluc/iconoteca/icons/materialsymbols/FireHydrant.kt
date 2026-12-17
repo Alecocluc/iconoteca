@@ -1,0 +1,77 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.FireHydrant: ImageVector
+    get() {
+        if (_FireHydrant != null) {
+            return _FireHydrant!!
+        }
+        _FireHydrant = ImageVector.Builder(
+            name = "FireHydrant",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(160f, 880f)
+                lineTo(160f, 820f)
+                lineTo(240f, 820f)
+                lineTo(240f, 690f)
+                lineTo(120f, 690f)
+                lineTo(120f, 450f)
+                lineTo(240f, 450f)
+                lineTo(240f, 320f)
+                lineTo(160f, 320f)
+                lineTo(160f, 260f)
+                lineTo(248f, 260f)
+                quadTo(268f, 182f, 331.5f, 131f)
+                quadTo(395f, 80f, 480f, 80f)
+                quadTo(565f, 80f, 628.5f, 131f)
+                quadTo(692f, 182f, 712f, 260f)
+                lineTo(800f, 260f)
+                lineTo(800f, 320f)
+                lineTo(720f, 320f)
+                lineTo(720f, 450f)
+                lineTo(840f, 450f)
+                lineTo(840f, 690f)
+                lineTo(720f, 690f)
+                lineTo(720f, 820f)
+                lineTo(800f, 820f)
+                lineTo(800f, 880f)
+                lineTo(160f, 880f)
+                close()
+                moveTo(579f, 669f)
+                quadTo(620f, 628f, 620f, 570f)
+                quadTo(620f, 512f, 579f, 471f)
+                quadTo(538f, 430f, 480f, 430f)
+                quadTo(422f, 430f, 381f, 471f)
+                quadTo(340f, 512f, 340f, 570f)
+                quadTo(340f, 628f, 381f, 669f)
+                quadTo(422f, 710f, 480f, 710f)
+                quadTo(538f, 710f, 579f, 669f)
+                close()
+                moveTo(423.5f, 626.74f)
+                quadTo(400f, 603.47f, 400f, 570.24f)
+                quadTo(400f, 537f, 423.26f, 513.5f)
+                quadTo(446.53f, 490f, 479.76f, 490f)
+                quadTo(513f, 490f, 536.5f, 513.26f)
+                quadTo(560f, 536.53f, 560f, 569.76f)
+                quadTo(560f, 603f, 536.74f, 626.5f)
+                quadTo(513.47f, 650f, 480.24f, 650f)
+                quadTo(447f, 650f, 423.5f, 626.74f)
+                close()
+            }
+        }.build()
+        return _FireHydrant!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FireHydrant: ImageVector? = null

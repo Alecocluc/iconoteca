@@ -1,0 +1,48 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Quickreply: ImageVector
+    get() {
+        if (_Quickreply != null) {
+            return _Quickreply!!
+        }
+        _Quickreply = ImageVector.Builder(
+            name = "Quickreply",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(766f, 920f)
+                lineTo(766f, 720f)
+                lineTo(706f, 720f)
+                lineTo(706f, 480f)
+                lineTo(851f, 480f)
+                lineTo(793f, 650f)
+                lineTo(880f, 650f)
+                lineTo(766f, 920f)
+                close()
+                moveTo(80f, 880f)
+                lineTo(80f, 80f)
+                lineTo(880f, 80f)
+                lineTo(880f, 420f)
+                lineTo(646f, 420f)
+                lineTo(646f, 720f)
+                lineTo(240f, 720f)
+                lineTo(80f, 880f)
+                close()
+            }
+        }.build()
+        return _Quickreply!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Quickreply: ImageVector? = null

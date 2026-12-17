@@ -1,0 +1,49 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.TreeEvergreen: ImageVector
+    get() {
+        if (_TreeEvergreen != null) {
+            return _TreeEvergreen!!
+        }
+        _TreeEvergreen = ImageVector.Builder(
+            name = "TreeEvergreen",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(231.19f, 195.51f)
+                arcTo(8f, 8f, 0f, false, true, 224f, 200f)
+                horizontalLineTo(136f)
+                verticalLineToRelative(40f)
+                arcToRelative(8f, 8f, 0f, false, true, -16f, 0f)
+                verticalLineTo(200f)
+                horizontalLineTo(32f)
+                arcToRelative(8f, 8f, 0f, false, true, -6.31f, -12.91f)
+                lineToRelative(46f, -59.09f)
+                horizontalLineTo(48f)
+                arcToRelative(8f, 8f, 0f, false, true, -6.34f, -12.88f)
+                lineToRelative(80f, -104f)
+                arcToRelative(8f, 8f, 0f, false, true, 12.68f, 0f)
+                lineToRelative(80f, 104f)
+                arcTo(8f, 8f, 0f, false, true, 208f, 128f)
+                horizontalLineTo(184.36f)
+                lineToRelative(45.95f, 59.09f)
+                arcTo(8f, 8f, 0f, false, true, 231.19f, 195.51f)
+                close()
+            }
+        }.build()
+        return _TreeEvergreen!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TreeEvergreen: ImageVector? = null

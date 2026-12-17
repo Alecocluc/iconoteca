@@ -1,0 +1,92 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Outlined.PersonalBagOff: ImageVector
+    get() {
+        if (_PersonalBagOff != null) {
+            return _PersonalBagOff!!
+        }
+        _PersonalBagOff = ImageVector.Builder(
+            name = "PersonalBagOff",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(479.56f, 80f)
+                quadTo(524f, 80f, 554.5f, 113f)
+                quadTo(585f, 146f, 585f, 190.01f)
+                lineTo(585f, 209f)
+                quadTo(661f, 239f, 710.5f, 310.5f)
+                quadTo(760f, 382f, 760f, 470f)
+                lineTo(760f, 670f)
+                lineTo(700f, 610f)
+                lineTo(700f, 470f)
+                quadTo(700f, 378.7f, 635.65f, 314.35f)
+                quadTo(571.3f, 250f, 480f, 250f)
+                quadTo(447.64f, 250f, 419.32f, 258.5f)
+                quadTo(391f, 267f, 370f, 280f)
+                lineTo(375f, 285f)
+                lineTo(375f, 190f)
+                quadTo(375f, 146f, 405.5f, 113f)
+                quadTo(435.99f, 80f, 479.56f, 80f)
+                close()
+                moveTo(447.5f, 155f)
+                quadTo(435f, 170f, 435f, 190f)
+                lineTo(435f, 192f)
+                quadTo(441f, 191f, 456.5f, 190.5f)
+                quadTo(472f, 190f, 480.5f, 190f)
+                quadTo(489f, 190f, 504.5f, 190.5f)
+                quadTo(520f, 191f, 525f, 192f)
+                lineTo(525f, 190f)
+                quadTo(525f, 170f, 512.5f, 155f)
+                quadTo(500f, 140f, 480f, 140f)
+                quadTo(460f, 140f, 447.5f, 155f)
+                close()
+                moveTo(820f, 901f)
+                lineTo(460f, 540f)
+                lineTo(290f, 540f)
+                lineTo(290f, 480f)
+                lineTo(400f, 480f)
+                lineTo(287f, 367f)
+                quadTo(273f, 389f, 266.5f, 416.5f)
+                quadTo(260f, 444f, 260f, 470f)
+                lineTo(260f, 820f)
+                lineTo(700f, 820f)
+                lineTo(700f, 695f)
+                lineTo(760f, 755f)
+                lineTo(760f, 820f)
+                quadTo(760f, 844f, 742f, 862f)
+                quadTo(724f, 880f, 700f, 880f)
+                lineTo(260f, 880f)
+                quadTo(236f, 880f, 218f, 862f)
+                quadTo(200f, 844f, 200f, 820f)
+                lineTo(200f, 470f)
+                quadTo(200f, 432f, 210.5f, 393.5f)
+                quadTo(221f, 355f, 242f, 323f)
+                lineTo(75f, 156f)
+                lineTo(118f, 113f)
+                lineTo(863f, 858f)
+                lineTo(820f, 901f)
+                close()
+                moveTo(535f, 430f)
+                close()
+                moveTo(460f, 540f)
+                close()
+                moveTo(480f, 593f)
+                close()
+            }
+        }.build()
+        return _PersonalBagOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PersonalBagOff: ImageVector? = null

@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled._2k: ImageVector
+    get() {
+        if (__2k != null) {
+            return __2k!!
+        }
+        __2k = ImageVector.Builder(
+            name = "_2k",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(520f, 600f)
+                lineTo(570f, 600f)
+                lineTo(570f, 510f)
+                lineTo(654f, 600f)
+                lineTo(720f, 600f)
+                lineTo(608f, 480f)
+                lineTo(720f, 360f)
+                lineTo(654f, 360f)
+                lineTo(570f, 450f)
+                lineTo(570f, 360f)
+                lineTo(520f, 360f)
+                lineTo(520f, 600f)
+                close()
+                moveTo(270f, 600f)
+                lineTo(440f, 600f)
+                lineTo(440f, 550f)
+                lineTo(320f, 550f)
+                lineTo(320f, 497f)
+                lineTo(440f, 497f)
+                lineTo(440f, 360f)
+                lineTo(270f, 360f)
+                lineTo(270f, 410f)
+                lineTo(390f, 410f)
+                lineTo(390f, 464f)
+                lineTo(270f, 464f)
+                lineTo(270f, 600f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return __2k!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var __2k: ImageVector? = null

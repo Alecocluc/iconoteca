@@ -1,0 +1,79 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.GaugeAdd20: ImageVector
+    get() {
+        if (_GaugeAdd20 != null) {
+            return _GaugeAdd20!!
+        }
+        _GaugeAdd20 = ImageVector.Builder(
+            name = "GaugeAdd20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10f, 18f)
+                arcToRelative(8f, 8f, 0f, true, false, -8f, -7.75f)
+                curveToRelative(0.6f, -0.48f, 1.3f, -0.85f, 2.05f, -1.06f)
+                arcToRelative(6f, 6f, 0f, false, true, 8.13f, -4.78f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.36f, 0.93f)
+                arcTo(5f, 5f, 0f, false, false, 5.1f, 9.01f)
+                arcToRelative(5.58f, 5.58f, 0f, false, true, 3.57f, 1f)
+                curveToRelative(0.06f, -0.17f, 0.15f, -0.34f, 0.28f, -0.48f)
+                curveToRelative(0.07f, -0.09f, 0.2f, -0.2f, 0.34f, -0.33f)
+                lineToRelative(0.56f, -0.48f)
+                arcToRelative(125.12f, 125.12f, 0f, false, true, 2.96f, -2.4f)
+                lineToRelative(0.27f, -0.22f)
+                lineToRelative(0.37f, -0.3f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.75f, 0.64f)
+                lineToRelative(-0.11f, 0.2f)
+                arcToRelative(323.59f, 323.59f, 0f, false, true, -0.69f, 1.2f)
+                lineToRelative(-0.23f, 0.4f)
+                lineToRelative(-0.3f, 0.53f)
+                arcToRelative(184.46f, 184.46f, 0f, false, true, -1.48f, 2.48f)
+                arcToRelative(4.28f, 4.28f, 0f, false, true, -0.16f, 0.23f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, -0.84f, 0.5f)
+                arcTo(5.48f, 5.48f, 0f, false, true, 9.75f, 18f)
+                horizontalLineTo(10f)
+                close()
+                moveToRelative(5.6f, -10.18f)
+                arcToRelative(6f, 6f, 0f, false, true, -1.36f, 6.42f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, -0.7f, -0.7f)
+                arcToRelative(5f, 5f, 0f, false, false, 1.12f, -5.36f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.93f, -0.36f)
+                close()
+                moveTo(8f, 18.24f)
+                arcToRelative(4.5f, 4.5f, 0f, true, true, -5f, -7.48f)
+                arcToRelative(4.5f, 4.5f, 0f, false, true, 5f, 7.48f)
+                close()
+                moveToRelative(-2.15f, -6.1f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.85f, 0.36f)
+                verticalLineTo(14f)
+                horizontalLineTo(3.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 1f)
+                horizontalLineTo(5f)
+                verticalLineToRelative(1.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 1f, 0f)
+                verticalLineTo(15f)
+                horizontalLineToRelative(1.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, -1f)
+                horizontalLineTo(6f)
+                verticalLineToRelative(-1.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.15f, -0.35f)
+                close()
+            }
+        }.build()
+        return _GaugeAdd20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _GaugeAdd20: ImageVector? = null

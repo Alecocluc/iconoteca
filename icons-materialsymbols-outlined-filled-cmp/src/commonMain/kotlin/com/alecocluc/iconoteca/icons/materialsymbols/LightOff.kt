@@ -1,0 +1,64 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.LightOff: ImageVector
+    get() {
+        if (_LightOff != null) {
+            return _LightOff!!
+        }
+        _LightOff = ImageVector.Builder(
+            name = "LightOff",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(423.5f, 857f)
+                quadTo(401f, 834f, 399f, 799f)
+                lineTo(561f, 799f)
+                quadTo(559f, 834f, 536.5f, 857f)
+                quadTo(514f, 880f, 480f, 880f)
+                quadTo(446f, 880f, 423.5f, 857f)
+                close()
+                moveTo(670f, 592f)
+                lineTo(250f, 173f)
+                quadTo(291f, 125f, 350.5f, 94f)
+                quadTo(410f, 63f, 480f, 63f)
+                quadTo(602f, 63f, 691f, 152f)
+                quadTo(780f, 241f, 780f, 363f)
+                quadTo(780f, 435f, 750.5f, 493f)
+                quadTo(721f, 551f, 670f, 592f)
+                close()
+                moveTo(853f, 861f)
+                lineTo(810f, 904f)
+                lineTo(522f, 616f)
+                lineTo(323f, 616f)
+                quadTo(255f, 571f, 217.5f, 507.5f)
+                quadTo(180f, 444f, 180f, 363f)
+                quadTo(180f, 342f, 183f, 322f)
+                quadTo(186f, 302f, 191f, 285f)
+                lineTo(57f, 151f)
+                lineTo(100f, 108f)
+                lineTo(853f, 861f)
+                close()
+                moveTo(642f, 677f)
+                lineTo(642f, 737f)
+                lineTo(318f, 737f)
+                lineTo(318f, 677f)
+                lineTo(642f, 677f)
+                close()
+            }
+        }.build()
+        return _LightOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LightOff: ImageVector? = null

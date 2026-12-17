@@ -1,0 +1,87 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Cast: ImageVector
+    get() {
+        if (_Cast != null) {
+            return _Cast!!
+        }
+        _Cast = ImageVector.Builder(
+            name = "Cast",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(881f, 740f)
+                quadTo(881f, 764.75f, 863.38f, 782.37f)
+                quadTo(845.75f, 800f, 821f, 800f)
+                lineTo(626f, 800f)
+                quadTo(615.29f, 800f, 608.03f, 791.9f)
+                quadTo(600.76f, 783.8f, 600f, 773f)
+                quadTo(596f, 677f, 559f, 592f)
+                quadTo(522f, 507f, 460.43f, 440.87f)
+                quadTo(398.85f, 374.73f, 316.93f, 332.37f)
+                quadTo(235f, 290f, 140f, 280f)
+                quadTo(115f, 277f, 98f, 260.1f)
+                quadTo(81f, 243.21f, 81f, 218.1f)
+                quadTo(81f, 193f, 98.62f, 176.5f)
+                quadTo(116.24f, 160f, 141f, 160f)
+                lineTo(821f, 160f)
+                quadTo(845.75f, 160f, 863.38f, 177.62f)
+                quadTo(881f, 195.25f, 881f, 220f)
+                lineTo(881f, 740f)
+                close()
+                moveTo(310.53f, 800f)
+                quadTo(298.8f, 800f, 290f, 792.67f)
+                quadTo(281.2f, 785.34f, 279f, 773f)
+                quadTo(270f, 704f, 222.5f, 655.5f)
+                quadTo(175f, 607f, 107f, 598f)
+                quadTo(96f, 596f, 88.5f, 586.95f)
+                quadTo(81f, 577.9f, 81f, 566.31f)
+                quadTo(81f, 554f, 88.5f, 545f)
+                quadTo(96f, 536f, 107f, 537f)
+                quadTo(200f, 546f, 265f, 612.5f)
+                quadTo(330f, 679f, 340f, 772f)
+                quadTo(342f, 783.79f, 332.5f, 791.89f)
+                quadTo(323f, 800f, 310.53f, 800f)
+                close()
+                moveTo(471f, 800f)
+                quadTo(459f, 800f, 450f, 792f)
+                quadTo(441f, 784f, 440f, 772f)
+                quadTo(429f, 638f, 336.5f, 543f)
+                quadTo(244f, 448f, 111f, 437f)
+                quadTo(98f, 436f, 89.5f, 426.95f)
+                quadTo(81f, 417.89f, 81f, 405.82f)
+                quadTo(81f, 393f, 91.5f, 384.5f)
+                quadTo(102f, 376f, 116f, 377f)
+                quadTo(270.76f, 389.84f, 379.38f, 500.42f)
+                quadTo(488f, 611f, 500f, 767f)
+                quadTo(501f, 781f, 492.38f, 790.5f)
+                quadTo(483.75f, 800f, 471f, 800f)
+                close()
+                moveTo(118.86f, 800f)
+                quadTo(102f, 800f, 90.5f, 788.36f)
+                quadTo(79f, 776.72f, 79f, 759.86f)
+                quadTo(79f, 743f, 90.64f, 731.5f)
+                quadTo(102.28f, 720f, 119.14f, 720f)
+                quadTo(136f, 720f, 147.5f, 731.64f)
+                quadTo(159f, 743.28f, 159f, 760.14f)
+                quadTo(159f, 777f, 147.36f, 788.5f)
+                quadTo(135.72f, 800f, 118.86f, 800f)
+                close()
+            }
+        }.build()
+        return _Cast!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Cast: ImageVector? = null

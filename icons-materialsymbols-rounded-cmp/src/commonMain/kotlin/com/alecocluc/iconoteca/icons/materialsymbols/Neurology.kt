@@ -1,0 +1,148 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.Neurology: ImageVector
+    get() {
+        if (_Neurology != null) {
+            return _Neurology!!
+        }
+        _Neurology = ImageVector.Builder(
+            name = "Neurology",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(385f, 840f)
+                quadTo(334f, 840f, 298.5f, 802f)
+                quadTo(263f, 764f, 258f, 716f)
+                quadTo(199f, 711f, 159.5f, 666.5f)
+                quadTo(120f, 622f, 120f, 558f)
+                quadTo(120f, 536f, 125.5f, 515.5f)
+                quadTo(131f, 495f, 142f, 476f)
+                quadTo(131f, 458f, 125.5f, 438f)
+                quadTo(120f, 418f, 120f, 395f)
+                quadTo(120f, 335f, 161.5f, 292f)
+                quadTo(203f, 249f, 260f, 242f)
+                quadTo(262f, 191f, 298.5f, 155.5f)
+                quadTo(335f, 120f, 386f, 120f)
+                quadTo(415f, 120f, 437.5f, 130.5f)
+                quadTo(460f, 141f, 480f, 161f)
+                quadTo(500f, 141f, 522f, 130.5f)
+                quadTo(544f, 120f, 573f, 120f)
+                quadTo(623f, 120f, 659f, 155.5f)
+                quadTo(695f, 191f, 698f, 242f)
+                quadTo(756f, 247f, 798f, 290.5f)
+                quadTo(840f, 334f, 840f, 395f)
+                quadTo(840f, 418f, 834f, 438.5f)
+                quadTo(828f, 459f, 817f, 477f)
+                quadTo(828f, 497f, 834f, 519f)
+                quadTo(840f, 541f, 840f, 562f)
+                quadTo(840f, 626f, 800.5f, 668.5f)
+                quadTo(761f, 711f, 702f, 716f)
+                quadTo(697f, 764f, 661f, 802f)
+                quadTo(625f, 840f, 575f, 840f)
+                quadTo(545f, 840f, 523f, 830f)
+                quadTo(501f, 820f, 480f, 800f)
+                quadTo(459f, 820f, 437f, 830f)
+                quadTo(415f, 840f, 385f, 840f)
+                close()
+                moveTo(510f, 240f)
+                lineTo(510f, 720f)
+                quadTo(510f, 745f, 529.5f, 762.5f)
+                quadTo(549f, 780f, 576f, 780f)
+                quadTo(602f, 780f, 621f, 757f)
+                quadTo(640f, 734f, 642f, 710f)
+                quadTo(619f, 702f, 599f, 688.5f)
+                quadTo(579f, 675f, 565f, 655f)
+                quadTo(557f, 644f, 559f, 632.5f)
+                quadTo(561f, 621f, 572f, 613f)
+                quadTo(583f, 605f, 594.5f, 607f)
+                quadTo(606f, 609f, 614f, 620f)
+                quadTo(627f, 638f, 646f, 647.5f)
+                quadTo(665f, 657f, 688f, 657f)
+                quadTo(726f, 657f, 753f, 631f)
+                quadTo(780f, 605f, 780f, 562f)
+                quadTo(780f, 553f, 778f, 543.5f)
+                quadTo(776f, 534f, 774f, 524f)
+                quadTo(756f, 537f, 734.5f, 543.5f)
+                quadTo(713f, 550f, 690f, 550f)
+                quadTo(677f, 550f, 668.5f, 541.5f)
+                quadTo(660f, 533f, 660f, 520f)
+                quadTo(660f, 507f, 668.5f, 498.5f)
+                quadTo(677f, 490f, 690f, 490f)
+                quadTo(728f, 490f, 754f, 462f)
+                quadTo(780f, 434f, 780f, 395f)
+                quadTo(780f, 357f, 752f, 330f)
+                quadTo(724f, 303f, 688f, 301f)
+                quadTo(678f, 325f, 659.5f, 343.5f)
+                quadTo(641f, 362f, 617f, 371f)
+                quadTo(605f, 376f, 594f, 370.5f)
+                quadTo(583f, 365f, 579f, 353f)
+                quadTo(575f, 341f, 580f, 329.5f)
+                quadTo(585f, 318f, 597f, 314f)
+                quadTo(615f, 308f, 626.5f, 290f)
+                quadTo(638f, 272f, 638f, 249f)
+                quadTo(638f, 220f, 619f, 200f)
+                quadTo(600f, 180f, 574f, 180f)
+                quadTo(548f, 180f, 529f, 197.5f)
+                quadTo(510f, 215f, 510f, 240f)
+                close()
+                moveTo(450f, 720f)
+                lineTo(450f, 240f)
+                quadTo(450f, 215f, 431.5f, 197.5f)
+                quadTo(413f, 180f, 386f, 180f)
+                quadTo(360f, 180f, 340.5f, 200f)
+                quadTo(321f, 220f, 321f, 249f)
+                quadTo(321f, 272f, 332f, 289.5f)
+                quadTo(343f, 307f, 361f, 313f)
+                quadTo(373f, 317f, 378.5f, 328.5f)
+                quadTo(384f, 340f, 380f, 351f)
+                quadTo(375f, 363f, 363.5f, 369f)
+                quadTo(352f, 375f, 340f, 370f)
+                quadTo(316f, 362f, 298f, 343.5f)
+                quadTo(280f, 325f, 270f, 301f)
+                quadTo(235f, 304f, 207.5f, 330.5f)
+                quadTo(180f, 357f, 180f, 395f)
+                quadTo(180f, 434f, 206f, 462f)
+                quadTo(232f, 490f, 270f, 490f)
+                quadTo(283f, 490f, 291.5f, 498.5f)
+                quadTo(300f, 507f, 300f, 520f)
+                quadTo(300f, 533f, 291.5f, 541.5f)
+                quadTo(283f, 550f, 270f, 550f)
+                quadTo(247f, 550f, 225.5f, 543f)
+                quadTo(204f, 536f, 186f, 524f)
+                quadTo(183f, 532f, 181.5f, 541f)
+                quadTo(180f, 550f, 180f, 559f)
+                quadTo(180f, 602f, 206.5f, 629.5f)
+                quadTo(233f, 657f, 271f, 657f)
+                quadTo(293f, 657f, 312.5f, 647f)
+                quadTo(332f, 637f, 345f, 620f)
+                quadTo(353f, 610f, 365f, 607.5f)
+                quadTo(377f, 605f, 387f, 613f)
+                quadTo(397f, 621f, 399.5f, 633f)
+                quadTo(402f, 645f, 394f, 655f)
+                quadTo(380f, 675f, 360.5f, 688.5f)
+                quadTo(341f, 702f, 318f, 710f)
+                quadTo(320f, 734f, 339f, 757f)
+                quadTo(358f, 780f, 385f, 780f)
+                quadTo(412f, 780f, 431f, 762.5f)
+                quadTo(450f, 745f, 450f, 720f)
+                close()
+                moveTo(480f, 480f)
+                close()
+            }
+        }.build()
+        return _Neurology!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Neurology: ImageVector? = null

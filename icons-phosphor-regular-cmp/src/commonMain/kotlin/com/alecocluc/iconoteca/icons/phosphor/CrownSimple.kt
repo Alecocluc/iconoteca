@@ -1,0 +1,57 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.CrownSimple: ImageVector
+    get() {
+        if (_CrownSimple != null) {
+            return _CrownSimple!!
+        }
+        _CrownSimple = ImageVector.Builder(
+            name = "CrownSimple",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(243.84f, 76.19f)
+                arcToRelative(12.08f, 12.08f, 0f, false, false, -13.34f, -1.7f)
+                lineToRelative(-50.21f, 25f)
+                lineTo(138.37f, 29.86f)
+                arcToRelative(12.11f, 12.11f, 0f, false, false, -20.74f, 0f)
+                lineTo(75.71f, 99.52f)
+                lineToRelative(-50.19f, -25f)
+                arcTo(12.11f, 12.11f, 0f, false, false, 8.62f, 89.12f)
+                lineToRelative(37f, 113.36f)
+                arcToRelative(8f, 8f, 0f, false, false, 11.68f, 4.4f)
+                curveTo(57.55f, 206.73f, 83.12f, 192f, 128f, 192f)
+                reflectiveCurveToRelative(70.45f, 14.73f, 70.68f, 14.87f)
+                arcToRelative(8f, 8f, 0f, false, false, 11.71f, -4.39f)
+                lineToRelative(37f, -113.33f)
+                arcTo(12.06f, 12.06f, 0f, false, false, 243.84f, 76.19f)
+                close()
+                moveTo(198f, 188.83f)
+                curveTo(186f, 183.74f, 162.08f, 176f, 128f, 176f)
+                reflectiveCurveToRelative(-58f, 7.74f, -70f, 12.83f)
+                lineTo(26.71f, 93f)
+                lineToRelative(45.07f, 22.47f)
+                arcToRelative(12.17f, 12.17f, 0f, false, false, 15.78f, -4.59f)
+                lineTo(128f, 43.66f)
+                lineToRelative(40.44f, 67.2f)
+                arcToRelative(12.17f, 12.17f, 0f, false, false, 15.77f, 4.59f)
+                lineTo(229.29f, 93f)
+                close()
+            }
+        }.build()
+        return _CrownSimple!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CrownSimple: ImageVector? = null

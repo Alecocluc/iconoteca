@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.MapPinHeart: ImageVector
+    get() {
+        if (_MapPinHeart != null) {
+            return _MapPinHeart!!
+        }
+        _MapPinHeart = ImageVector.Builder(
+            name = "MapPinHeart",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(480f, 572f)
+                quadTo(534f, 522f, 564f, 492f)
+                quadTo(594f, 462f, 611f, 442f)
+                quadTo(627f, 422f, 633.5f, 405f)
+                quadTo(640f, 388f, 640f, 368f)
+                quadTo(640f, 332f, 614f, 306f)
+                quadTo(588f, 280f, 552f, 280f)
+                quadTo(531f, 280f, 511.5f, 288.5f)
+                quadTo(492f, 297f, 480f, 312f)
+                quadTo(468f, 297f, 449f, 288.5f)
+                quadTo(430f, 280f, 408f, 280f)
+                quadTo(372f, 280f, 346f, 306f)
+                quadTo(320f, 332f, 320f, 368f)
+                quadTo(320f, 389f, 326f, 405f)
+                quadTo(332f, 421f, 348f, 441f)
+                quadTo(365f, 461f, 394f, 491f)
+                quadTo(423f, 521f, 480f, 572f)
+                close()
+                moveTo(480f, 880f)
+                quadTo(319f, 743f, 239.5f, 625.5f)
+                quadTo(160f, 508f, 160f, 408f)
+                quadTo(160f, 258f, 256.5f, 169f)
+                quadTo(353f, 80f, 480f, 80f)
+                quadTo(607f, 80f, 703.5f, 169f)
+                quadTo(800f, 258f, 800f, 408f)
+                quadTo(800f, 508f, 720.5f, 625.5f)
+                quadTo(641f, 743f, 480f, 880f)
+                close()
+            }
+        }.build()
+        return _MapPinHeart!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MapPinHeart: ImageVector? = null

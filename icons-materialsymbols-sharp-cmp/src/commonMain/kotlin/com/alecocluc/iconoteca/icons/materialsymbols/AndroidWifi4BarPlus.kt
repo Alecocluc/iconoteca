@@ -1,0 +1,94 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.AndroidWifi4BarPlus: ImageVector
+    get() {
+        if (_AndroidWifi4BarPlus != null) {
+            return _AndroidWifi4BarPlus!!
+        }
+        _AndroidWifi4BarPlus = ImageVector.Builder(
+            name = "AndroidWifi4BarPlus",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(57f, 406f)
+                lineTo(0f, 349f)
+                quadTo(98f, 257f, 222f, 208.5f)
+                quadTo(346f, 160f, 480f, 160f)
+                quadTo(614f, 160f, 738f, 208.5f)
+                quadTo(862f, 257f, 960f, 349f)
+                lineTo(903f, 406f)
+                quadTo(816f, 325f, 707f, 282.5f)
+                quadTo(598f, 240f, 480f, 240f)
+                quadTo(362f, 240f, 253f, 282.5f)
+                quadTo(144f, 325f, 57f, 406f)
+                close()
+                moveTo(292f, 641f)
+                lineTo(235f, 584f)
+                quadTo(286f, 539f, 349f, 515f)
+                quadTo(412f, 491f, 480f, 491f)
+                quadTo(531f, 491f, 578f, 504f)
+                quadTo(625f, 517f, 668f, 542f)
+                quadTo(652f, 555f, 639f, 571f)
+                quadTo(626f, 587f, 616f, 605f)
+                quadTo(584f, 588f, 550f, 580f)
+                quadTo(516f, 572f, 480f, 572f)
+                quadTo(428f, 572f, 379.5f, 589.5f)
+                quadTo(331f, 607f, 292f, 641f)
+                close()
+                moveTo(175f, 524f)
+                lineTo(118f, 467f)
+                quadTo(193f, 398f, 286f, 361.5f)
+                quadTo(379f, 325f, 481f, 325f)
+                quadTo(582f, 325f, 675f, 361f)
+                quadTo(768f, 397f, 843f, 466f)
+                lineTo(813f, 496f)
+                lineTo(800f, 496f)
+                quadTo(789f, 496f, 779f, 497f)
+                quadTo(769f, 498f, 758f, 500f)
+                quadTo(698f, 455f, 627.5f, 430.5f)
+                quadTo(557f, 406f, 481f, 406f)
+                quadTo(396f, 406f, 317f, 436.5f)
+                quadTo(238f, 467f, 175f, 524f)
+                close()
+                moveTo(770f, 816f)
+                lineTo(770f, 736f)
+                lineTo(690f, 736f)
+                lineTo(690f, 676f)
+                lineTo(770f, 676f)
+                lineTo(770f, 596f)
+                lineTo(830f, 596f)
+                lineTo(830f, 676f)
+                lineTo(910f, 676f)
+                lineTo(910f, 736f)
+                lineTo(830f, 736f)
+                lineTo(830f, 816f)
+                lineTo(770f, 816f)
+                close()
+                moveTo(480f, 830f)
+                lineTo(590f, 720f)
+                quadTo(589f, 712f, 589.5f, 703f)
+                quadTo(590f, 694f, 591f, 686f)
+                quadTo(567f, 671f, 539f, 663f)
+                quadTo(511f, 655f, 481f, 655f)
+                quadTo(444f, 655f, 410.5f, 667f)
+                quadTo(377f, 679f, 350f, 700f)
+                lineTo(480f, 830f)
+                close()
+            }
+        }.build()
+        return _AndroidWifi4BarPlus!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AndroidWifi4BarPlus: ImageVector? = null

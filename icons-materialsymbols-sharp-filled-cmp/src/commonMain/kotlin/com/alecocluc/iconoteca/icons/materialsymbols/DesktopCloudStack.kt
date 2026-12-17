@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.DesktopCloudStack: ImageVector
+    get() {
+        if (_DesktopCloudStack != null) {
+            return _DesktopCloudStack!!
+        }
+        _DesktopCloudStack = ImageVector.Builder(
+            name = "DesktopCloudStack",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(280f, 628f)
+                lineTo(540f, 628f)
+                quadTo(577.8f, 628f, 603.9f, 601.39f)
+                quadTo(630f, 574.78f, 630f, 536.89f)
+                quadTo(630f, 499f, 602.94f, 473f)
+                quadTo(575.88f, 447f, 538f, 447f)
+                lineTo(529f, 447f)
+                lineTo(528f, 438f)
+                quadTo(521f, 390f, 484.74f, 359f)
+                quadTo(448.47f, 328f, 400.12f, 328f)
+                quadTo(362f, 328f, 331f, 348.5f)
+                quadTo(300f, 369f, 283f, 403f)
+                lineTo(280f, 408f)
+                lineTo(274f, 409f)
+                quadTo(230.21f, 410.83f, 200.11f, 442.48f)
+                quadTo(170f, 474.12f, 170f, 518.14f)
+                quadTo(170f, 564f, 202.08f, 596f)
+                quadTo(234.17f, 628f, 280f, 628f)
+                close()
+                moveTo(400f, 478f)
+                close()
+                moveTo(288f, 920f)
+                lineTo(288f, 860f)
+                lineTo(350f, 860f)
+                lineTo(350f, 756f)
+                lineTo(40f, 756f)
+                lineTo(40f, 200f)
+                lineTo(760f, 200f)
+                lineTo(760f, 756f)
+                lineTo(450f, 756f)
+                lineTo(450f, 860f)
+                lineTo(511f, 860f)
+                lineTo(511f, 920f)
+                lineTo(288f, 920f)
+                close()
+                moveTo(860f, 551f)
+                lineTo(860f, 100f)
+                lineTo(204f, 100f)
+                lineTo(204f, 40f)
+                lineTo(920f, 40f)
+                lineTo(920f, 551f)
+                lineTo(860f, 551f)
+                close()
+            }
+        }.build()
+        return _DesktopCloudStack!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _DesktopCloudStack: ImageVector? = null

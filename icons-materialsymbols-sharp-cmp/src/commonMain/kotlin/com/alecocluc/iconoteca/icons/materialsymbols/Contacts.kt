@@ -1,0 +1,88 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.Contacts: ImageVector
+    get() {
+        if (_Contacts != null) {
+            return _Contacts!!
+        }
+        _Contacts = ImageVector.Builder(
+            name = "Contacts",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(144f, 920f)
+                lineTo(144f, 860f)
+                lineTo(816f, 860f)
+                lineTo(816f, 920f)
+                lineTo(144f, 920f)
+                close()
+                moveTo(144f, 100f)
+                lineTo(144f, 40f)
+                lineTo(816f, 40f)
+                lineTo(816f, 100f)
+                lineTo(144f, 100f)
+                close()
+                moveTo(480f, 516f)
+                quadTo(530f, 516f, 564f, 482f)
+                quadTo(598f, 448f, 598f, 398f)
+                quadTo(598f, 348f, 564f, 314f)
+                quadTo(530f, 280f, 480f, 280f)
+                quadTo(430f, 280f, 396f, 314f)
+                quadTo(362f, 348f, 362f, 398f)
+                quadTo(362f, 448f, 396f, 482f)
+                quadTo(430f, 516f, 480f, 516f)
+                close()
+                moveTo(72f, 800f)
+                lineTo(72f, 160f)
+                lineTo(888f, 160f)
+                lineTo(888f, 800f)
+                lineTo(72f, 800f)
+                close()
+                moveTo(220f, 740f)
+                quadTo(271f, 677f, 341f, 645.5f)
+                quadTo(411f, 614f, 480f, 614f)
+                quadTo(548f, 614f, 619.5f, 645.5f)
+                quadTo(691f, 677f, 740f, 740f)
+                lineTo(828f, 740f)
+                lineTo(828f, 220f)
+                lineTo(132f, 220f)
+                lineTo(132f, 740f)
+                lineTo(220f, 740f)
+                close()
+                moveTo(314f, 740f)
+                lineTo(648f, 740f)
+                quadTo(617f, 710f, 575.5f, 692f)
+                quadTo(534f, 674f, 480f, 674f)
+                quadTo(426f, 674f, 385.5f, 692f)
+                quadTo(345f, 710f, 314f, 740f)
+                close()
+                moveTo(439.5f, 439f)
+                quadTo(423f, 422f, 423f, 398f)
+                quadTo(423f, 374f, 439.5f, 357f)
+                quadTo(456f, 340f, 480f, 340f)
+                quadTo(504f, 340f, 520.5f, 357f)
+                quadTo(537f, 374f, 537f, 398f)
+                quadTo(537f, 422f, 520.5f, 439f)
+                quadTo(504f, 456f, 480f, 456f)
+                quadTo(456f, 456f, 439.5f, 439f)
+                close()
+                moveTo(480f, 480f)
+                close()
+            }
+        }.build()
+        return _Contacts!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Contacts: ImageVector? = null

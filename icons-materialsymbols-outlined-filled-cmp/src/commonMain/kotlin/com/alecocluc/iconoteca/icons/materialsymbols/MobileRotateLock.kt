@@ -1,0 +1,108 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.MobileRotateLock: ImageVector
+    get() {
+        if (_MobileRotateLock != null) {
+            return _MobileRotateLock!!
+        }
+        _MobileRotateLock = ImageVector.Builder(
+            name = "MobileRotateLock",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(723f, 362f)
+                quadTo(708f, 362f, 695.5f, 349.5f)
+                quadTo(683f, 337f, 683f, 322f)
+                lineTo(683f, 202f)
+                quadTo(683f, 187f, 695.5f, 174.5f)
+                quadTo(708f, 162f, 723f, 162f)
+                lineTo(724f, 162f)
+                lineTo(724f, 120f)
+                quadTo(724f, 87f, 746.5f, 64.5f)
+                quadTo(769f, 42f, 802f, 42f)
+                quadTo(835f, 42f, 857.5f, 64.5f)
+                quadTo(880f, 87f, 880f, 120f)
+                lineTo(880f, 162f)
+                lineTo(882f, 162f)
+                quadTo(897f, 162f, 909.5f, 174.5f)
+                quadTo(922f, 187f, 922f, 202f)
+                lineTo(922f, 322f)
+                quadTo(922f, 337f, 909.5f, 349.5f)
+                quadTo(897f, 362f, 882f, 362f)
+                lineTo(723f, 362f)
+                close()
+                moveTo(762f, 162f)
+                lineTo(842f, 162f)
+                lineTo(842f, 120f)
+                quadTo(842f, 102f, 831f, 91f)
+                quadTo(820f, 80f, 802f, 80f)
+                quadTo(784f, 80f, 773f, 91f)
+                quadTo(762f, 102f, 762f, 120f)
+                lineTo(762f, 162f)
+                close()
+                moveTo(478f, 961f)
+                quadTo(379f, 961f, 292f, 923.5f)
+                quadTo(205f, 886f, 140f, 820.5f)
+                quadTo(75f, 755f, 37.5f, 668f)
+                quadTo(0f, 581f, 0f, 482f)
+                lineTo(60f, 482f)
+                quadTo(60f, 562f, 88.5f, 633.5f)
+                quadTo(117f, 705f, 167f, 760.5f)
+                quadTo(217f, 816f, 285.5f, 851f)
+                quadTo(354f, 886f, 433f, 894f)
+                lineTo(303f, 764f)
+                lineTo(346f, 721f)
+                lineTo(574f, 949f)
+                quadTo(551f, 956f, 526.5f, 958.5f)
+                quadTo(502f, 961f, 478f, 961f)
+                close()
+                moveTo(379f, 410f)
+                quadTo(391f, 410f, 400f, 401f)
+                quadTo(409f, 392f, 409f, 380f)
+                quadTo(409f, 368f, 400f, 359f)
+                quadTo(391f, 350f, 379f, 350f)
+                quadTo(367f, 350f, 358f, 359f)
+                quadTo(349f, 368f, 349f, 380f)
+                quadTo(349f, 392f, 358f, 401f)
+                quadTo(367f, 410f, 379f, 410f)
+                close()
+                moveTo(516f, 769f)
+                lineTo(191f, 444f)
+                quadTo(182f, 434f, 177f, 422.5f)
+                quadTo(172f, 411f, 172f, 398f)
+                quadTo(172f, 385f, 177f, 373f)
+                quadTo(182f, 361f, 191f, 352f)
+                lineTo(357f, 187f)
+                quadTo(367f, 177f, 378.5f, 172.5f)
+                quadTo(390f, 168f, 403f, 168f)
+                quadTo(416f, 168f, 428f, 172.5f)
+                quadTo(440f, 177f, 449f, 187f)
+                lineTo(774f, 512f)
+                quadTo(784f, 521f, 788.5f, 533f)
+                quadTo(793f, 545f, 793f, 558f)
+                quadTo(793f, 571f, 788.5f, 582.5f)
+                quadTo(784f, 594f, 774f, 604f)
+                lineTo(608f, 769f)
+                quadTo(599f, 778f, 587f, 783f)
+                quadTo(575f, 788f, 562f, 788f)
+                quadTo(549f, 788f, 537.5f, 783f)
+                quadTo(526f, 778f, 516f, 769f)
+                close()
+            }
+        }.build()
+        return _MobileRotateLock!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MobileRotateLock: ImageVector? = null

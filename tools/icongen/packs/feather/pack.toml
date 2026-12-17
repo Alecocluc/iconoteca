@@ -1,0 +1,17 @@
+# Feather - single-variant, stroke-based, 24x24, stroke-width 2, round caps/joins.
+[pack]
+name        = "feather"
+receiver    = "Feather"
+package     = "com.alecocluc.iconoteca.icons.feather"
+license     = "MIT"
+license_url = "https://github.com/feathericons/feather/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/feathericons/feather.git"
+ref  = "v4.29.2"
+
+[[variant]]
+id            = ""
+glob          = "icons/*.svg"
+default_color = "#000000"

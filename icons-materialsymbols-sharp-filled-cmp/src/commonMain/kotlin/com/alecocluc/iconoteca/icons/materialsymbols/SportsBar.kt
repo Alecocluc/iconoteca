@@ -1,0 +1,80 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.SportsBar: ImageVector
+    get() {
+        if (_SportsBar != null) {
+            return _SportsBar!!
+        }
+        _SportsBar = ImageVector.Builder(
+            name = "SportsBar",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(250f, 840f)
+                lineTo(250f, 488f)
+                quadTo(198f, 474f, 159f, 435f)
+                quadTo(120f, 396f, 120f, 340f)
+                quadTo(120f, 287f, 150.5f, 245.5f)
+                quadTo(181f, 204f, 229f, 188f)
+                quadTo(252f, 140f, 297.5f, 110f)
+                quadTo(343f, 80f, 400f, 80f)
+                quadTo(435f, 80f, 465.5f, 92f)
+                quadTo(496f, 104f, 521f, 125f)
+                quadTo(531f, 123f, 540f, 121.5f)
+                quadTo(549f, 120f, 560f, 120f)
+                quadTo(626f, 120f, 673f, 167f)
+                quadTo(720f, 214f, 720f, 280f)
+                quadTo(720f, 302f, 711f, 324f)
+                quadTo(702f, 346f, 688f, 360f)
+                lineTo(840f, 360f)
+                lineTo(840f, 760f)
+                lineTo(670f, 760f)
+                lineTo(670f, 840f)
+                lineTo(250f, 840f)
+                close()
+                moveTo(180f, 340f)
+                quadTo(180f, 378f, 211f, 404f)
+                quadTo(242f, 430f, 280f, 430f)
+                quadTo(312f, 430f, 338f, 412.5f)
+                quadTo(364f, 395f, 391f, 362f)
+                quadTo(414f, 334f, 446f, 312f)
+                quadTo(478f, 290f, 520f, 290f)
+                lineTo(660f, 290f)
+                quadTo(660f, 245f, 633.5f, 212.5f)
+                quadTo(607f, 180f, 560f, 180f)
+                quadTo(542f, 180f, 524.5f, 185.5f)
+                lineTo(507f, 191f)
+                lineTo(488f, 175f)
+                quadTo(470f, 159f, 447f, 149.5f)
+                quadTo(424f, 140f, 400f, 140f)
+                quadTo(365f, 140f, 333f, 158f)
+                quadTo(301f, 176f, 286f, 208f)
+                lineTo(272f, 238f)
+                lineTo(240f, 249f)
+                quadTo(214f, 258f, 197f, 285f)
+                quadTo(180f, 312f, 180f, 340f)
+                close()
+                moveTo(670f, 700f)
+                lineTo(780f, 700f)
+                lineTo(780f, 420f)
+                lineTo(670f, 420f)
+                lineTo(670f, 700f)
+                close()
+            }
+        }.build()
+        return _SportsBar!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SportsBar: ImageVector? = null

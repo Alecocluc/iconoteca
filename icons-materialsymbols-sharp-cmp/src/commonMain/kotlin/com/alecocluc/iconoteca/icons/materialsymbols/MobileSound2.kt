@@ -1,0 +1,104 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.MobileSound2: ImageVector
+    get() {
+        if (_MobileSound2 != null) {
+            return _MobileSound2!!
+        }
+        _MobileSound2 = ImageVector.Builder(
+            name = "MobileSound2",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(479f, 350f)
+                quadTo(491f, 350f, 500f, 341f)
+                quadTo(509f, 332f, 509f, 320f)
+                quadTo(509f, 308f, 500f, 299f)
+                quadTo(491f, 290f, 479f, 290f)
+                quadTo(467f, 290f, 458f, 299f)
+                quadTo(449f, 308f, 449f, 320f)
+                quadTo(449f, 332f, 458f, 341f)
+                quadTo(467f, 350f, 479f, 350f)
+                close()
+                moveTo(189f, 612f)
+                quadTo(168f, 585f, 155.5f, 551.5f)
+                quadTo(143f, 518f, 143f, 480f)
+                quadTo(143f, 443f, 155f, 409.5f)
+                quadTo(167f, 376f, 188f, 349f)
+                lineTo(235f, 390f)
+                quadTo(221f, 409f, 212.5f, 431.5f)
+                quadTo(204f, 454f, 204f, 480f)
+                quadTo(204f, 506f, 212.5f, 529f)
+                quadTo(221f, 552f, 236f, 571f)
+                lineTo(189f, 612f)
+                close()
+                moveTo(75f, 700f)
+                quadTo(40f, 654f, 19.5f, 598.5f)
+                quadTo(-1f, 543f, -1f, 480f)
+                quadTo(-1f, 417f, 19.5f, 361.5f)
+                quadTo(40f, 306f, 75f, 260f)
+                lineTo(122f, 297f)
+                quadTo(93f, 335f, 76.5f, 381f)
+                quadTo(60f, 427f, 60f, 479f)
+                quadTo(60f, 531f, 77f, 578.5f)
+                quadTo(94f, 626f, 123f, 664f)
+                lineTo(75f, 700f)
+                close()
+                moveTo(285f, 800f)
+                lineTo(285f, 160f)
+                lineTo(673f, 160f)
+                lineTo(673f, 800f)
+                lineTo(285f, 800f)
+                close()
+                moveTo(345f, 740f)
+                lineTo(613f, 740f)
+                lineTo(613f, 220f)
+                lineTo(345f, 220f)
+                lineTo(345f, 740f)
+                close()
+                moveTo(771f, 612f)
+                lineTo(724f, 571f)
+                quadTo(739f, 552f, 747.5f, 529f)
+                quadTo(756f, 506f, 756f, 480f)
+                quadTo(756f, 454f, 747.5f, 431.5f)
+                quadTo(739f, 409f, 725f, 390f)
+                lineTo(772f, 349f)
+                quadTo(793f, 376f, 805f, 410f)
+                quadTo(817f, 444f, 817f, 481f)
+                quadTo(817f, 519f, 804.5f, 552f)
+                quadTo(792f, 585f, 771f, 612f)
+                close()
+                moveTo(885f, 700f)
+                lineTo(837f, 664f)
+                quadTo(866f, 626f, 883f, 578.5f)
+                quadTo(900f, 531f, 900f, 479f)
+                quadTo(900f, 427f, 883.5f, 381f)
+                quadTo(867f, 335f, 838f, 297f)
+                lineTo(885f, 260f)
+                quadTo(920f, 306f, 940.5f, 361.5f)
+                quadTo(961f, 417f, 961f, 480f)
+                quadTo(961f, 543f, 940.5f, 598.5f)
+                quadTo(920f, 654f, 885f, 700f)
+                close()
+                moveTo(345f, 740f)
+                lineTo(345f, 220f)
+                lineTo(345f, 740f)
+                close()
+            }
+        }.build()
+        return _MobileSound2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MobileSound2: ImageVector? = null

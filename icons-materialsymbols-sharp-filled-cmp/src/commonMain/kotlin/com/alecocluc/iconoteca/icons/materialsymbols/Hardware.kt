@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Hardware: ImageVector
+    get() {
+        if (_Hardware != null) {
+            return _Hardware!!
+        }
+        _Hardware = ImageVector.Builder(
+            name = "Hardware",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(360f, 483f)
+                lineTo(360f, 320f)
+                lineTo(160f, 320f)
+                quadTo(160f, 237f, 218.5f, 178.5f)
+                quadTo(277f, 120f, 360f, 120f)
+                lineTo(600f, 120f)
+                lineTo(600f, 262f)
+                lineTo(740f, 120f)
+                lineTo(800f, 120f)
+                lineTo(800f, 464f)
+                lineTo(740f, 464f)
+                lineTo(600f, 322f)
+                lineTo(600f, 483f)
+                lineTo(360f, 483f)
+                close()
+                moveTo(360f, 840f)
+                lineTo(360f, 543f)
+                lineTo(600f, 543f)
+                lineTo(600f, 840f)
+                lineTo(360f, 840f)
+                close()
+            }
+        }.build()
+        return _Hardware!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Hardware: ImageVector? = null

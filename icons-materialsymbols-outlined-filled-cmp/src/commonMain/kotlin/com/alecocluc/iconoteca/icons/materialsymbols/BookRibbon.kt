@@ -1,0 +1,70 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.BookRibbon: ImageVector
+    get() {
+        if (_BookRibbon != null) {
+            return _BookRibbon!!
+        }
+        _BookRibbon = ImageVector.Builder(
+            name = "BookRibbon",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(482f, 800f)
+                quadTo(431f, 762f, 371f, 741.5f)
+                quadTo(311f, 721f, 248f, 721f)
+                quadTo(211f, 721f, 176f, 730f)
+                quadTo(141f, 739f, 106f, 752f)
+                quadTo(83f, 763f, 61.5f, 749f)
+                quadTo(40f, 735f, 40f, 709f)
+                lineTo(40f, 246f)
+                quadTo(40f, 231f, 47f, 218.5f)
+                quadTo(54f, 206f, 68f, 199f)
+                quadTo(110f, 179f, 155.5f, 169.5f)
+                quadTo(201f, 160f, 248f, 160f)
+                quadTo(323f, 160f, 378.5f, 179.5f)
+                quadTo(434f, 199f, 494f, 237f)
+                quadTo(502f, 242f, 507f, 250.5f)
+                quadTo(512f, 259f, 512f, 270f)
+                lineTo(512f, 710f)
+                quadTo(562f, 685f, 610f, 672.5f)
+                quadTo(658f, 660f, 712f, 660f)
+                quadTo(750f, 660f, 790.5f, 666f)
+                quadTo(831f, 672f, 860f, 682f)
+                lineTo(860f, 186f)
+                quadTo(868f, 189f, 875.5f, 192f)
+                quadTo(883f, 195f, 891f, 199f)
+                quadTo(905f, 206f, 912.5f, 218.5f)
+                quadTo(920f, 231f, 920f, 246f)
+                lineTo(920f, 709f)
+                quadTo(920f, 737f, 897.5f, 751.5f)
+                quadTo(875f, 766f, 853f, 752f)
+                quadTo(819f, 738f, 784f, 729.5f)
+                quadTo(749f, 721f, 712f, 721f)
+                quadTo(649f, 721f, 591f, 742f)
+                quadTo(533f, 763f, 482f, 800f)
+                close()
+                moveTo(612f, 573f)
+                lineTo(612f, 130f)
+                lineTo(760f, 80f)
+                lineTo(760f, 525f)
+                lineTo(612f, 573f)
+                close()
+            }
+        }.build()
+        return _BookRibbon!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BookRibbon: ImageVector? = null

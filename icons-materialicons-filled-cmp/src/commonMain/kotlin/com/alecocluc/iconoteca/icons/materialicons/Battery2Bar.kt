@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Filled.Battery2Bar: ImageVector
+    get() {
+        if (_Battery2Bar != null) {
+            return _Battery2Bar!!
+        }
+        _Battery2Bar = ImageVector.Builder(
+            name = "Battery2Bar",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(17f, 5f)
+                verticalLineToRelative(16f)
+                curveToRelative(0f, 0.55f, -0.45f, 1f, -1f, 1f)
+                horizontalLineTo(8f)
+                curveToRelative(-0.55f, 0f, -1f, -0.45f, -1f, -1f)
+                verticalLineTo(5f)
+                curveToRelative(0f, -0.55f, 0.45f, -1f, 1f, -1f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(2f)
+                horizontalLineToRelative(4f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0.55f, 0f, 1f, 0.45f, 1f, 1f)
+                close()
+                moveToRelative(-2f, 1f)
+                horizontalLineTo(9f)
+                verticalLineToRelative(10f)
+                horizontalLineToRelative(6f)
+                verticalLineTo(6f)
+                close()
+            }
+        }.build()
+        return _Battery2Bar!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Battery2Bar: ImageVector? = null

@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.BookmarkAdd24: ImageVector
+    get() {
+        if (_BookmarkAdd24 != null) {
+            return _BookmarkAdd24!!
+        }
+        _BookmarkAdd24 = ImageVector.Builder(
+            name = "BookmarkAdd24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(23f, 6.5f)
+                arcToRelative(5.5f, 5.5f, 0f, true, false, -11f, 0f)
+                arcToRelative(5.5f, 5.5f, 0f, false, false, 11f, 0f)
+                close()
+                moveTo(18f, 7f)
+                verticalLineToRelative(2.5f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, -1f, 0f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(-2.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, -1f)
+                horizontalLineTo(17f)
+                verticalLineTo(3.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 1f, 0f)
+                verticalLineTo(6f)
+                horizontalLineToRelative(2.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, 1f)
+                horizontalLineTo(18f)
+                close()
+                moveToRelative(-0.5f, 12.78f)
+                verticalLineTo(13f)
+                curveToRelative(0.52f, 0f, 1.02f, -0.06f, 1.5f, -0.17f)
+                verticalLineToRelative(8.42f)
+                curveToRelative(0f, 0.6f, -0.7f, 0.96f, -1.19f, 0.6f)
+                lineToRelative(-5.8f, -4.18f)
+                lineToRelative(-5.82f, 4.18f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -1.19f, -0.6f)
+                verticalLineToRelative(-15f)
+                curveTo(5f, 4.45f, 6.46f, 3f, 8.25f, 3f)
+                horizontalLineToRelative(3.77f)
+                curveToRelative(-0.3f, 0.46f, -0.53f, 0.97f, -0.7f, 1.5f)
+                horizontalLineTo(8.24f)
+                curveToRelative(-0.96f, 0f, -1.75f, 0.78f, -1.75f, 1.75f)
+                verticalLineToRelative(13.53f)
+                lineToRelative(5.06f, -3.64f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0.88f, 0f)
+                lineToRelative(5.06f, 3.64f)
+                close()
+            }
+        }.build()
+        return _BookmarkAdd24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BookmarkAdd24: ImageVector? = null

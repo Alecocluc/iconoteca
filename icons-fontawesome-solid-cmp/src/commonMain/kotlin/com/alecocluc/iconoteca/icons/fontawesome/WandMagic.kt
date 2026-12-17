@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.WandMagic: ImageVector
+    get() {
+        if (_WandMagic != null) {
+            return _WandMagic!!
+        }
+        _WandMagic = ImageVector.Builder(
+            name = "WandMagic",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(398.5f, 12.2f)
+                lineToRelative(-88.2f, 88.2f)
+                lineToRelative(101.3f, 101.3f)
+                lineToRelative(88.2f, -88.2f)
+                curveTo(507.6f, 105.6f, 512f, 95f, 512f, 84f)
+                reflectiveCurveToRelative(-4.4f, -21.6f, -12.2f, -29.5f)
+                lineTo(457.5f, 12.2f)
+                curveTo(449.6f, 4.4f, 439f, 0f, 428f, 0f)
+                reflectiveCurveToRelative(-21.6f, 4.4f, -29.5f, 12.2f)
+                close()
+                moveTo(276.4f, 134.3f)
+                lineTo(12.2f, 398.5f)
+                curveTo(4.4f, 406.4f, 0f, 417f, 0f, 428f)
+                reflectiveCurveToRelative(4.4f, 21.6f, 12.2f, 29.5f)
+                lineToRelative(42.3f, 42.3f)
+                curveTo(62.4f, 507.6f, 73f, 512f, 84f, 512f)
+                reflectiveCurveToRelative(21.6f, -4.4f, 29.5f, -12.2f)
+                lineTo(377.7f, 235.6f)
+                lineTo(276.4f, 134.3f)
+                close()
+            }
+        }.build()
+        return _WandMagic!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _WandMagic: ImageVector? = null

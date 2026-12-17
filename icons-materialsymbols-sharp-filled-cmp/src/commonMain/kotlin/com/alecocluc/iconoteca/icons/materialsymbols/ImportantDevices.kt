@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.ImportantDevices: ImageVector
+    get() {
+        if (_ImportantDevices != null) {
+            return _ImportantDevices!!
+        }
+        _ImportantDevices = ImageVector.Builder(
+            name = "ImportantDevices",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(640f, 840f)
+                lineTo(640f, 426f)
+                lineTo(880f, 426f)
+                lineTo(880f, 840f)
+                lineTo(640f, 840f)
+                close()
+                moveTo(680f, 780f)
+                lineTo(840f, 780f)
+                lineTo(840f, 486f)
+                lineTo(680f, 486f)
+                lineTo(680f, 780f)
+                close()
+                moveTo(800f, 120f)
+                lineTo(800f, 366f)
+                lineTo(473f, 366f)
+                lineTo(440f, 262f)
+                lineTo(407f, 366f)
+                lineTo(300f, 366f)
+                lineTo(386f, 435f)
+                lineTo(355f, 541f)
+                lineTo(440f, 476f)
+                lineTo(525f, 541f)
+                lineTo(494f, 435f)
+                lineTo(580f, 366f)
+                lineTo(580f, 680f)
+                lineTo(470f, 680f)
+                lineTo(470f, 780f)
+                lineTo(560f, 780f)
+                lineTo(560f, 840f)
+                lineTo(320f, 840f)
+                lineTo(320f, 780f)
+                lineTo(410f, 780f)
+                lineTo(410f, 680f)
+                lineTo(80f, 680f)
+                lineTo(80f, 120f)
+                lineTo(800f, 120f)
+                close()
+            }
+        }.build()
+        return _ImportantDevices!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ImportantDevices: ImageVector? = null

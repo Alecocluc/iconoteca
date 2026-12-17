@@ -1,0 +1,48 @@
+# Material Icons (classic) — Google's five styles: filled, outlined, rounded,
+# sharp, two-tone. 24x24, default black fill (two-tone uses opacity layers).
+# Sourced from the npm repackage so we only pull SVGs (the upstream
+# google/material-design-icons repo nests each icon as `<name>/materialicons*/
+# 24px.svg`, which loses the icon name); `repo` records the canonical source for
+# attribution. Variant ids are normalized (round -> rounded, two-tone ->
+# twotone) to match the documented Material naming.
+[pack]
+name        = "materialicons"
+receiver    = "MaterialIcons"
+package     = "com.alecocluc.iconoteca.icons.materialicons"
+license     = "Apache-2.0"
+license_url = "https://github.com/google/material-design-icons/blob/master/LICENSE"
+# Material keeps a deprecated no-underscore `addchart` alongside the canonical
+# `add_chart` (distinct artwork). Their PascalCase (Addchart vs AddChart) clashes
+# case-insensitively, so the legacy one is renamed to keep both.
+name_overrides = { addchart = "AddchartLegacy" }
+
+[source]
+kind    = "npm"
+package = "@material-design-icons/svg"
+repo    = "https://github.com/google/material-design-icons"
+ref     = "0.14.15"
+
+[[variant]]
+id            = "filled"
+glob          = "filled/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "outlined"
+glob          = "outlined/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "rounded"
+glob          = "round/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "sharp"
+glob          = "sharp/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "twotone"
+glob          = "two-tone/*.svg"
+default_color = "#000000"

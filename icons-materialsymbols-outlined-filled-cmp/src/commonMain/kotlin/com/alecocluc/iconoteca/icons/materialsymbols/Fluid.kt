@@ -1,0 +1,71 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.Fluid: ImageVector
+    get() {
+        if (_Fluid != null) {
+            return _Fluid!!
+        }
+        _Fluid = ImageVector.Builder(
+            name = "Fluid",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(520f, 920f)
+                quadTo(491.13f, 920f, 470.56f, 899.44f)
+                quadTo(450f, 878.87f, 450f, 850f)
+                lineTo(450f, 758f)
+                quadTo(344f, 747f, 272f, 668f)
+                quadTo(200f, 589f, 200f, 480f)
+                lineTo(200f, 100f)
+                quadTo(200f, 75.25f, 217.63f, 57.62f)
+                quadTo(235.25f, 40f, 260f, 40f)
+                lineTo(700f, 40f)
+                quadTo(724.75f, 40f, 742.38f, 57.62f)
+                quadTo(760f, 75.25f, 760f, 100f)
+                lineTo(760f, 480f)
+                quadTo(760f, 589f, 688f, 668f)
+                quadTo(616f, 747f, 510f, 758f)
+                lineTo(510f, 860f)
+                lineTo(760f, 860f)
+                lineTo(760f, 920f)
+                lineTo(520f, 920f)
+                close()
+                moveTo(560f, 530f)
+                lineTo(694f, 530f)
+                quadTo(697f, 518f, 698.5f, 505.5f)
+                quadTo(700f, 493f, 700f, 480f)
+                lineTo(700f, 430f)
+                lineTo(520f, 430f)
+                lineTo(520f, 370f)
+                lineTo(700f, 370f)
+                lineTo(700f, 270f)
+                lineTo(480f, 270f)
+                lineTo(480f, 210f)
+                lineTo(700f, 210f)
+                lineTo(700f, 100f)
+                lineTo(260f, 100f)
+                lineTo(260f, 450f)
+                lineTo(370f, 450f)
+                quadTo(402f, 450f, 429.5f, 460f)
+                quadTo(457f, 470f, 477f, 489f)
+                quadTo(499f, 510f, 519.5f, 520f)
+                quadTo(540f, 530f, 560f, 530f)
+                close()
+            }
+        }.build()
+        return _Fluid!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Fluid: ImageVector? = null

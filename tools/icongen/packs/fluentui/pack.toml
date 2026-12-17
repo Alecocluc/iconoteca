@@ -1,0 +1,51 @@
+# Fluent UI System Icons — Microsoft’s regular, filled, light, and color SVG
+# styles. Sized upstream assets retain their size in the generated property name
+# (for example `access_time_24_regular.svg` -> `FluentIcons.Regular.AccessTime24`).
+[pack]
+name        = "fluentui"
+receiver    = "FluentIcons"
+display_name = "Fluent UI System Icons"
+package     = "com.alecocluc.iconoteca.icons.fluentui"
+license     = "MIT"
+license_url = "https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE"
+# Preserve compact-spelling legacy assets that otherwise collide
+# case-insensitively with the canonical segmented names.
+
+[pack.name_overrides]
+reorder_20          = "Reorder20Legacy"
+textbox_settings_20 = "TextboxSettings20Legacy"
+textbox_settings_24 = "TextboxSettings24Legacy"
+
+[source]
+kind    = "npm"
+package = "@fluentui/svg-icons"
+repo    = "https://github.com/microsoft/fluentui-system-icons"
+ref     = "1.1.333"
+
+[[variant]]
+id                = "filled"
+glob              = "icons/*_filled.svg"
+default_color     = "#000000"
+name_strip_suffix = "_filled"
+
+[[variant]]
+id                = "regular"
+glob              = "icons/*_regular.svg"
+default_color     = "#000000"
+name_strip_suffix = "_regular"
+
+[[variant]]
+id                = "light"
+glob              = "icons/*_light.svg"
+default_color     = "#000000"
+name_strip_suffix = "_light"
+
+[[variant]]
+id                = "color"
+glob              = "icons/*_color.svg"
+default_color     = "#000000"
+name_strip_suffix = "_color"
+# VectorDrawable/ImageVector cannot represent SVG blur/drop-shadow filters.
+# Ten upstream calendar assets use them only as decoration around otherwise
+# complete vector geometry, so retain that geometry and omit the shadow effect.
+ignore_filters    = true

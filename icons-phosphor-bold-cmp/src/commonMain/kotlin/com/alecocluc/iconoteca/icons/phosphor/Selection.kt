@@ -1,0 +1,94 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Bold.Selection: ImageVector
+    get() {
+        if (_Selection != null) {
+            return _Selection!!
+        }
+        _Selection = ImageVector.Builder(
+            name = "Selection",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(156f, 40f)
+                arcToRelative(12f, 12f, 0f, false, true, -12f, 12f)
+                horizontalLineTo(112f)
+                arcToRelative(12f, 12f, 0f, false, true, 0f, -24f)
+                horizontalLineToRelative(32f)
+                arcTo(12f, 12f, 0f, false, true, 156f, 40f)
+                close()
+                moveTo(144f, 204f)
+                horizontalLineTo(112f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, 24f)
+                horizontalLineToRelative(32f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, -24f)
+                close()
+                moveTo(208f, 28f)
+                horizontalLineTo(184f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, 24f)
+                horizontalLineToRelative(20f)
+                verticalLineTo(72f)
+                arcToRelative(12f, 12f, 0f, false, false, 24f, 0f)
+                verticalLineTo(48f)
+                arcTo(20f, 20f, 0f, false, false, 208f, 28f)
+                close()
+                moveToRelative(8f, 72f)
+                arcToRelative(12f, 12f, 0f, false, false, -12f, 12f)
+                verticalLineToRelative(32f)
+                arcToRelative(12f, 12f, 0f, false, false, 24f, 0f)
+                verticalLineTo(112f)
+                arcTo(12f, 12f, 0f, false, false, 216f, 100f)
+                close()
+                moveToRelative(0f, 72f)
+                arcToRelative(12f, 12f, 0f, false, false, -12f, 12f)
+                verticalLineToRelative(20f)
+                horizontalLineTo(184f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, 24f)
+                horizontalLineToRelative(24f)
+                arcToRelative(20f, 20f, 0f, false, false, 20f, -20f)
+                verticalLineTo(184f)
+                arcTo(12f, 12f, 0f, false, false, 216f, 172f)
+                close()
+                moveTo(40f, 156f)
+                arcToRelative(12f, 12f, 0f, false, false, 12f, -12f)
+                verticalLineTo(112f)
+                arcToRelative(12f, 12f, 0f, false, false, -24f, 0f)
+                verticalLineToRelative(32f)
+                arcTo(12f, 12f, 0f, false, false, 40f, 156f)
+                close()
+                moveToRelative(32f, 48f)
+                horizontalLineTo(52f)
+                verticalLineTo(184f)
+                arcToRelative(12f, 12f, 0f, false, false, -24f, 0f)
+                verticalLineToRelative(24f)
+                arcToRelative(20f, 20f, 0f, false, false, 20f, 20f)
+                horizontalLineTo(72f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, -24f)
+                close()
+                moveTo(72f, 28f)
+                horizontalLineTo(48f)
+                arcTo(20f, 20f, 0f, false, false, 28f, 48f)
+                verticalLineTo(72f)
+                arcToRelative(12f, 12f, 0f, false, false, 24f, 0f)
+                verticalLineTo(52f)
+                horizontalLineTo(72f)
+                arcToRelative(12f, 12f, 0f, false, false, 0f, -24f)
+                close()
+            }
+        }.build()
+        return _Selection!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Selection: ImageVector? = null

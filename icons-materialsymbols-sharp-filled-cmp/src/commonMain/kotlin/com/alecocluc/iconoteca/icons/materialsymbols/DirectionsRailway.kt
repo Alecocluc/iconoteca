@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.DirectionsRailway: ImageVector
+    get() {
+        if (_DirectionsRailway != null) {
+            return _DirectionsRailway!!
+        }
+        _DirectionsRailway = ImageVector.Builder(
+            name = "DirectionsRailway",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(240f, 840f)
+                lineTo(240f, 800f)
+                lineTo(300f, 760f)
+                quadTo(241f, 760f, 200.5f, 719.5f)
+                quadTo(160f, 679f, 160f, 620f)
+                lineTo(160f, 240f)
+                quadTo(160f, 157f, 237f, 118.5f)
+                quadTo(314f, 80f, 480f, 80f)
+                quadTo(652f, 80f, 726f, 117f)
+                quadTo(800f, 154f, 800f, 240f)
+                lineTo(800f, 620f)
+                quadTo(800f, 679f, 759.5f, 719.5f)
+                quadTo(719f, 760f, 660f, 760f)
+                lineTo(720f, 800f)
+                lineTo(720f, 840f)
+                lineTo(240f, 840f)
+                close()
+                moveTo(220f, 415f)
+                lineTo(740f, 415f)
+                lineTo(740f, 260f)
+                lineTo(220f, 260f)
+                lineTo(220f, 415f)
+                close()
+                moveTo(519f, 628.94f)
+                quadTo(535f, 612.88f, 535f, 589.94f)
+                quadTo(535f, 567f, 518.94f, 551f)
+                quadTo(502.88f, 535f, 479.94f, 535f)
+                quadTo(457f, 535f, 441f, 551.06f)
+                quadTo(425f, 567.12f, 425f, 590.06f)
+                quadTo(425f, 613f, 441.06f, 629f)
+                quadTo(457.12f, 645f, 480.06f, 645f)
+                quadTo(503f, 645f, 519f, 628.94f)
+                close()
+            }
+        }.build()
+        return _DirectionsRailway!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _DirectionsRailway: ImageVector? = null

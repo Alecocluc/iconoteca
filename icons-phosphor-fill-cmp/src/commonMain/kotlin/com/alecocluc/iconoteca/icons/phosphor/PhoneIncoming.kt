@@ -1,0 +1,60 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.PhoneIncoming: ImageVector
+    get() {
+        if (_PhoneIncoming != null) {
+            return _PhoneIncoming!!
+        }
+        _PhoneIncoming = ImageVector.Builder(
+            name = "PhoneIncoming",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(231.88f, 175.08f)
+                arcTo(56.26f, 56.26f, 0f, false, true, 176f, 224f)
+                curveTo(96.6f, 224f, 32f, 159.4f, 32f, 80f)
+                arcTo(56.26f, 56.26f, 0f, false, true, 80.92f, 24.12f)
+                arcToRelative(16f, 16f, 0f, false, true, 16.62f, 9.52f)
+                lineToRelative(21.12f, 47.15f)
+                lineToRelative(0f, 0.12f)
+                arcTo(16f, 16f, 0f, false, true, 117.39f, 96f)
+                curveToRelative(-0.18f, 0.27f, -0.37f, 0.52f, -0.57f, 0.77f)
+                lineTo(96f, 121.45f)
+                curveToRelative(7.49f, 15.22f, 23.41f, 31f, 38.83f, 38.51f)
+                lineToRelative(24.34f, -20.71f)
+                arcToRelative(8.12f, 8.12f, 0f, false, true, 0.75f, -0.56f)
+                arcToRelative(16f, 16f, 0f, false, true, 15.17f, -1.4f)
+                lineToRelative(0.13f, 0.06f)
+                lineToRelative(47.11f, 21.11f)
+                arcTo(16f, 16f, 0f, false, true, 231.88f, 175.08f)
+                close()
+                moveTo(160f, 104f)
+                horizontalLineToRelative(40f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, -16f)
+                horizontalLineTo(179.32f)
+                lineToRelative(34.34f, -34.34f)
+                arcToRelative(8f, 8f, 0f, false, false, -11.32f, -11.32f)
+                lineTo(168f, 76.69f)
+                verticalLineTo(56f)
+                arcToRelative(8f, 8f, 0f, false, false, -16f, 0f)
+                verticalLineTo(96f)
+                arcTo(8f, 8f, 0f, false, false, 160f, 104f)
+                close()
+            }
+        }.build()
+        return _PhoneIncoming!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PhoneIncoming: ImageVector? = null

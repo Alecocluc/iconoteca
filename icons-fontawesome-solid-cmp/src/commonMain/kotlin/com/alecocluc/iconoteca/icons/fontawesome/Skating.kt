@@ -1,0 +1,82 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.Skating: ImageVector
+    get() {
+        if (_Skating != null) {
+            return _Skating!!
+        }
+        _Skating = ImageVector.Builder(
+            name = "Skating",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(368f, 56f)
+                arcToRelative(56f, 56f, 0f, true, true, 112f, 0f)
+                arcToRelative(56f, 56f, 0f, true, true, -112f, 0f)
+                close()
+                moveTo(128f, 128f)
+                curveToRelative(0f, -17.7f, 14.3f, -32f, 32f, -32f)
+                lineToRelative(150.1f, 0f)
+                curveToRelative(49.9f, 0f, 74.9f, 60.3f, 39.6f, 95.6f)
+                lineToRelative(-63.9f, 63.9f)
+                lineToRelative(69.8f, 31f)
+                curveToRelative(17.3f, 7.7f, 28.5f, 24.9f, 28.5f, 43.9f)
+                lineToRelative(0f, 85.6f)
+                curveToRelative(0f, 17.7f, -14.3f, 32f, -32f, 32f)
+                reflectiveCurveToRelative(-32f, -14.3f, -32f, -32f)
+                lineToRelative(0f, -75.2f)
+                lineToRelative(-82.4f, -36.6f)
+                curveToRelative(-41f, -18.2f, -51f, -72f, -19.3f, -103.7f)
+                lineToRelative(40.4f, -40.4f)
+                lineToRelative(-98.7f, 0f)
+                curveToRelative(-17.7f, 0f, -32f, -14.3f, -32f, -32f)
+                close()
+                moveTo(89.4f, 361.4f)
+                lineToRelative(75.9f, -75.9f)
+                curveToRelative(7.7f, 19.7f, 21.6f, 37.3f, 41f, 49.6f)
+                lineToRelative(-71.6f, 71.6f)
+                curveToRelative(-12.5f, 12.5f, -32.8f, 12.5f, -45.3f, 0f)
+                reflectiveCurveToRelative(-12.5f, -32.8f, 0f, -45.3f)
+                close()
+                moveToRelative(346.5f, 87.1f)
+                curveToRelative(8.6f, 2.1f, 13.8f, 10.8f, 11.6f, 19.4f)
+                lineToRelative(-0.4f, 1.7f)
+                curveToRelative(-6.2f, 24.9f, -28.6f, 42.4f, -54.3f, 42.4f)
+                lineTo(304f, 512f)
+                curveToRelative(-8.8f, 0f, -16f, -7.2f, -16f, -16f)
+                reflectiveCurveToRelative(7.2f, -16f, 16f, -16f)
+                lineToRelative(88.8f, 0f)
+                curveToRelative(11f, 0f, 20.6f, -7.5f, 23.3f, -18.2f)
+                lineToRelative(0.4f, -1.7f)
+                curveToRelative(2.1f, -8.6f, 10.8f, -13.8f, 19.4f, -11.6f)
+                close()
+                moveTo(143.2f, 486.3f)
+                lineToRelative(-6.2f, 3.1f)
+                curveToRelative(-21.6f, 10.8f, -47.6f, 6.6f, -64.6f, -10.5f)
+                lineTo(12.7f, 419.3f)
+                curveToRelative(-6.2f, -6.2f, -6.2f, -16.4f, 0f, -22.6f)
+                reflectiveCurveToRelative(16.4f, -6.2f, 22.6f, 0f)
+                lineToRelative(59.6f, 59.6f)
+                curveToRelative(7.3f, 7.3f, 18.5f, 9.1f, 27.7f, 4.5f)
+                lineToRelative(6.2f, -3.1f)
+                curveToRelative(7.9f, -4f, 17.5f, -0.7f, 21.5f, 7.2f)
+                reflectiveCurveToRelative(0.7f, 17.5f, -7.2f, 21.5f)
+                close()
+            }
+        }.build()
+        return _Skating!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Skating: ImageVector? = null

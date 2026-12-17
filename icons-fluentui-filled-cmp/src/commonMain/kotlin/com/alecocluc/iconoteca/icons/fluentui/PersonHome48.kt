@@ -1,0 +1,64 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PersonHome48: ImageVector
+    get() {
+        if (_PersonHome48 != null) {
+            return _PersonHome48!!
+        }
+        _PersonHome48 = ImageVector.Builder(
+            name = "PersonHome48",
+            defaultWidth = 48.dp,
+            defaultHeight = 48.dp,
+            viewportWidth = 48f,
+            viewportHeight = 48f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(33.05f, 24.72f)
+                arcToRelative(3f, 3f, 0f, false, true, 3.9f, 0f)
+                lineToRelative(8f, 6.85f)
+                arcTo(3f, 3f, 0f, false, true, 46f, 33.85f)
+                verticalLineTo(44f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineToRelative(-3f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineToRelative(-6f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                horizontalLineToRelative(-4f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(6f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineToRelative(-3f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineTo(33.85f)
+                arcToRelative(3f, 3f, 0f, false, true, 1.05f, -2.28f)
+                lineToRelative(8f, -6.85f)
+                close()
+                moveToRelative(-9.3f, 5.34f)
+                arcToRelative(5f, 5f, 0f, false, false, -1.75f, 3.8f)
+                verticalLineToRelative(10.07f)
+                curveToRelative(-3.45f, -0.22f, -6.62f, -1.05f, -9.08f, -2.55f)
+                curveTo(9.94f, 39.57f, 8f, 36.76f, 8f, 33f)
+                verticalLineToRelative(-0.75f)
+                curveTo(8f, 29.9f, 9.9f, 28f, 12.25f, 28f)
+                horizontalLineToRelative(13.9f)
+                lineToRelative(-2.4f, 2.06f)
+                close()
+                moveTo(24f, 4f)
+                arcToRelative(10f, 10f, 0f, true, true, 0f, 20f)
+                arcToRelative(10f, 10f, 0f, false, true, 0f, -20f)
+                close()
+            }
+        }.build()
+        return _PersonHome48!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PersonHome48: ImageVector? = null

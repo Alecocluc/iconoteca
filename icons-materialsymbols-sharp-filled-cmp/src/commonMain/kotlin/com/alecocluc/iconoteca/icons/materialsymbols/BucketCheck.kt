@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.BucketCheck: ImageVector
+    get() {
+        if (_BucketCheck != null) {
+            return _BucketCheck!!
+        }
+        _BucketCheck = ImageVector.Builder(
+            name = "BucketCheck",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(200f, 840f)
+                lineTo(120f, 285f)
+                lineTo(243f, 285f)
+                lineTo(243f, 120f)
+                lineTo(718f, 120f)
+                lineTo(718f, 285f)
+                lineTo(841f, 285f)
+                lineTo(761f, 840f)
+                lineTo(200f, 840f)
+                close()
+                moveTo(437f, 670f)
+                lineTo(626f, 482f)
+                lineTo(583f, 439f)
+                lineTo(437f, 585f)
+                lineTo(378f, 527f)
+                lineTo(336f, 569f)
+                lineTo(437f, 670f)
+                close()
+                moveTo(303f, 285f)
+                lineTo(658f, 285f)
+                lineTo(658f, 180f)
+                lineTo(303f, 180f)
+                lineTo(303f, 285f)
+                close()
+            }
+        }.build()
+        return _BucketCheck!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BucketCheck: ImageVector? = null

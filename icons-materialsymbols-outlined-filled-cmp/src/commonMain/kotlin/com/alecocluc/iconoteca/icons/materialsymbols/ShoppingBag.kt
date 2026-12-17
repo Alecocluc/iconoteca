@@ -1,0 +1,78 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.ShoppingBag: ImageVector
+    get() {
+        if (_ShoppingBag != null) {
+            return _ShoppingBag!!
+        }
+        _ShoppingBag = ImageVector.Builder(
+            name = "ShoppingBag",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(220f, 880f)
+                quadTo(196f, 880f, 178f, 862f)
+                quadTo(160f, 844f, 160f, 820f)
+                lineTo(160f, 300f)
+                quadTo(160f, 276f, 178f, 258f)
+                quadTo(196f, 240f, 220f, 240f)
+                lineTo(330f, 240f)
+                lineTo(330f, 230f)
+                quadTo(330f, 167f, 373.5f, 123.5f)
+                quadTo(417f, 80f, 480f, 80f)
+                quadTo(543f, 80f, 586.5f, 123.5f)
+                quadTo(630f, 167f, 630f, 230f)
+                lineTo(630f, 240f)
+                lineTo(740f, 240f)
+                quadTo(764f, 240f, 782f, 258f)
+                quadTo(800f, 276f, 800f, 300f)
+                lineTo(800f, 820f)
+                quadTo(800f, 844f, 782f, 862f)
+                quadTo(764f, 880f, 740f, 880f)
+                lineTo(220f, 880f)
+                close()
+                moveTo(390f, 240f)
+                lineTo(570f, 240f)
+                lineTo(570f, 230f)
+                quadTo(570f, 192f, 544f, 166f)
+                quadTo(518f, 140f, 480f, 140f)
+                quadTo(442f, 140f, 416f, 166f)
+                quadTo(390f, 192f, 390f, 230f)
+                lineTo(390f, 240f)
+                close()
+                moveTo(621.5f, 411.5f)
+                quadTo(630f, 403f, 630f, 390f)
+                lineTo(630f, 300f)
+                lineTo(570f, 300f)
+                lineTo(570f, 390f)
+                quadTo(570f, 403f, 578.5f, 411.5f)
+                quadTo(587f, 420f, 600f, 420f)
+                quadTo(613f, 420f, 621.5f, 411.5f)
+                close()
+                moveTo(381.5f, 411.5f)
+                quadTo(390f, 403f, 390f, 390f)
+                lineTo(390f, 300f)
+                lineTo(330f, 300f)
+                lineTo(330f, 390f)
+                quadTo(330f, 403f, 338.5f, 411.5f)
+                quadTo(347f, 420f, 360f, 420f)
+                quadTo(373f, 420f, 381.5f, 411.5f)
+                close()
+            }
+        }.build()
+        return _ShoppingBag!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ShoppingBag: ImageVector? = null

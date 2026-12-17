@@ -1,0 +1,75 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.LocalShipping: ImageVector
+    get() {
+        if (_LocalShipping != null) {
+            return _LocalShipping!!
+        }
+        _LocalShipping = ImageVector.Builder(
+            name = "LocalShipping",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(140.5f, 764.5f)
+                quadTo(106f, 730f, 106f, 681f)
+                lineTo(40f, 681f)
+                lineTo(40f, 160f)
+                lineTo(679f, 160f)
+                lineTo(679f, 327f)
+                lineTo(784f, 327f)
+                lineTo(920f, 508f)
+                lineTo(920f, 681f)
+                lineTo(849f, 681f)
+                quadTo(849f, 730f, 814.5f, 764.5f)
+                quadTo(780f, 799f, 731f, 799f)
+                quadTo(682f, 799f, 647.5f, 764.5f)
+                quadTo(613f, 730f, 613f, 681f)
+                lineTo(342f, 681f)
+                quadTo(342f, 730f, 307.5f, 764.5f)
+                quadTo(273f, 799f, 224f, 799f)
+                quadTo(175f, 799f, 140.5f, 764.5f)
+                close()
+                moveTo(265f, 722f)
+                quadTo(282f, 705f, 282f, 681f)
+                quadTo(282f, 657f, 265f, 640f)
+                quadTo(248f, 623f, 224f, 623f)
+                quadTo(200f, 623f, 183f, 640f)
+                quadTo(166f, 657f, 166f, 681f)
+                quadTo(166f, 705f, 183f, 722f)
+                quadTo(200f, 739f, 224f, 739f)
+                quadTo(248f, 739f, 265f, 722f)
+                close()
+                moveTo(772f, 722f)
+                quadTo(789f, 705f, 789f, 681f)
+                quadTo(789f, 657f, 772f, 640f)
+                quadTo(755f, 623f, 731f, 623f)
+                quadTo(707f, 623f, 690f, 640f)
+                quadTo(673f, 657f, 673f, 681f)
+                quadTo(673f, 705f, 690f, 722f)
+                quadTo(707f, 739f, 731f, 739f)
+                quadTo(755f, 739f, 772f, 722f)
+                close()
+                moveTo(679f, 535f)
+                lineTo(865f, 535f)
+                lineTo(754f, 387f)
+                lineTo(679f, 387f)
+                lineTo(679f, 535f)
+                close()
+            }
+        }.build()
+        return _LocalShipping!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LocalShipping: ImageVector? = null

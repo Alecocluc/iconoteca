@@ -1,0 +1,47 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Manga: ImageVector
+    get() {
+        if (_Manga != null) {
+            return _Manga!!
+        }
+        _Manga = ImageVector.Builder(
+            name = "Manga",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 800f)
+                lineTo(80f, 160f)
+                lineTo(880f, 160f)
+                lineTo(880f, 800f)
+                lineTo(80f, 800f)
+                close()
+                moveTo(351f, 740f)
+                lineTo(820f, 740f)
+                lineTo(820f, 284f)
+                lineTo(680f, 331f)
+                lineTo(561f, 292f)
+                lineTo(487f, 394f)
+                lineTo(367f, 432f)
+                lineTo(367f, 558.13f)
+                lineTo(293f, 660f)
+                lineTo(351f, 740f)
+                close()
+            }
+        }.build()
+        return _Manga!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Manga: ImageVector? = null

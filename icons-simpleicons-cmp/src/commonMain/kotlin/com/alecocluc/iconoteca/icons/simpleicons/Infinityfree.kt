@@ -1,0 +1,145 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Infinityfree: ImageVector
+    get() {
+        if (_Infinityfree != null) {
+            return _Infinityfree!!
+        }
+        _Infinityfree = ImageVector.Builder(
+            name = "Infinityfree",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(16.4323f, 6.3262f)
+                arcToRelative(5.2924f, 5.2924f, 0f, false, false, -0.7638f, 0.0611f)
+                lineToRelative(1.5511f, 0.6818f)
+                close()
+                moveToRelative(0.5736f, 0.2641f)
+                lineToRelative(0.8686f, 0.7408f)
+                lineToRelative(0.9765f, -0.4535f)
+                curveToRelative(-0.597f, -0.2081f, -1.2097f, -0.3026f, -1.8451f, -0.2873f)
+                close()
+                moveToRelative(-12.8836f, 0.1375f)
+                curveToRelative(-0.973f, 0.2083f, -1.868f, 0.691f, -2.59f, 1.4111f)
+                curveTo(0.8304f, 8.841f, 0.3538f, 9.707f, 0.1358f, 10.65f)
+                lineToRelative(0.0961f, -0.0098f)
+                arcTo(5.2331f, 5.2331f, 0f, false, false, 0f, 12.1842f)
+                curveToRelative(0f, 0.2688f, 0.0204f, 0.534f, 0.06f, 0.7947f)
+                lineToRelative(0.1845f, -0.1218f)
+                curveToRelative(0.174f, 1.0753f, 0.677f, 2.0659f, 1.4625f, 2.8497f)
+                curveToRelative(0.5708f, 0.5713f, 1.2509f, 0.993f, 1.9928f, 1.2478f)
+                lineToRelative(0.1536f, -2.6135f)
+                arcToRelative(2.6386f, 2.6386f, 0f, false, true, -0.4318f, -0.3498f)
+                curveToRelative(-0.5306f, -0.529f, -0.8229f, -1.2337f, -0.8229f, -1.984f)
+                curveToRelative(0f, -0.3508f, 0.0655f, -0.6925f, 0.1894f, -1.0118f)
+                lineToRelative(-0.133f, 0.0755f)
+                arcToRelative(2.8303f, 2.8303f, 0f, false, true, 0.5255f, -0.8029f)
+                lineToRelative(-0.2406f, -0.053f)
+                arcToRelative(2.8635f, 2.8635f, 0f, false, true, 0.3053f, -0.3643f)
+                curveToRelative(0.244f, -0.244f, 0.5383f, -0.4367f, 0.8614f, -0.572f)
+                lineToRelative(0.049f, 0.4955f)
+                arcToRelative(2.8008f, 2.8008f, 0f, false, true, 0.3786f, -0.179f)
+                arcToRelative(2.88f, 2.88f, 0f, false, true, 1.2338f, -0.1855f)
+                lineToRelative(0.0009f, -0.0006f)
+                curveToRelative(0.4876f, 0.0325f, 0.9545f, 0.1862f, 1.3494f, 0.4398f)
+                curveToRelative(0.1567f, 0.1006f, 0.302f, 0.2169f, 0.4328f, 0.348f)
+                lineToRelative(5.9407f, 5.706f)
+                curveToRelative(0.7683f, 0.7702f, 1.7452f, 1.2648f, 2.8114f, 1.4383f)
+                lineToRelative(0.0957f, 0.2778f)
+                curveToRelative(0.2508f, 0.0363f, 0.5062f, 0.0547f, 0.7649f, 0.0547f)
+                curveToRelative(0.763f, 0f, 1.5001f, -0.1635f, 2.173f, -0.4717f)
+                lineToRelative(-2.352f, -1.9831f)
+                curveToRelative(-0.4203f, -0.0257f, -0.8256f, -0.1412f, -1.183f, -0.3334f)
+                lineToRelative(-0.1142f, -0.3266f)
+                arcToRelative(2.5998f, 2.5998f, 0f, false, true, -0.4996f, -0.3886f)
+                curveToRelative(-1.9797f, -1.9018f, -3.9604f, -3.8026f, -5.94f, -5.7045f)
+                arcToRelative(5.1265f, 5.1265f, 0f, false, false, -1.7668f, -1.1515f)
+                curveToRelative(-0.0042f, -0.0017f, -0.0087f, -0.0032f, -0.0128f, -0.005f)
+                arcTo(5.2593f, 5.2593f, 0f, false, false, 5.574f, 6.959f)
+                curveToRelative(-0.495f, 0f, -0.9793f, 0.07f, -1.4428f, 0.203f)
+                close()
+                moveToRelative(12.4437f, 0.2664f)
+                curveToRelative(-1.1716f, 0.1327f, -2.2569f, 0.6533f, -3.1032f, 1.5011f)
+                curveToRelative(-0.497f, 0.4768f, -0.9935f, 0.9541f, -1.4902f, 1.4313f)
+                lineToRelative(1.745f, 1.685f)
+                lineToRelative(1.4418f, -1.3868f)
+                curveToRelative(0.538f, -0.5357f, 1.2382f, -0.8339f, 1.974f, -0.8419f)
+                curveToRelative(0.0223f, -0.0013f, 0.0444f, 0.0002f, 0.0666f, 0.0002f)
+                curveToRelative(0.7354f, 0.0095f, 1.4236f, 0.2994f, 1.9416f, 0.8202f)
+                curveToRelative(0.5311f, 0.5303f, 0.8237f, 1.2344f, 0.8237f, 1.9826f)
+                arcToRelative(2.7884f, 2.7884f, 0f, false, true, -0.2303f, 1.1135f)
+                lineToRelative(0.2154f, -0.0136f)
+                arcToRelative(2.7871f, 2.7871f, 0f, false, true, -0.6317f, 0.9667f)
+                curveToRelative(-0.5076f, 0.5073f, -1.2296f, 0.7981f, -1.981f, 0.7981f)
+                curveToRelative(-0.067f, 0f, -0.1336f, -0.003f, -0.2f, -0.0076f)
+                lineToRelative(2.3687f, 1.987f)
+                arcToRelative(5.2153f, 5.2153f, 0f, false, false, 1.5261f, -1.0618f)
+                curveToRelative(0.8132f, -0.8128f, 1.3246f, -1.8457f, 1.4804f, -2.9637f)
+                lineToRelative(-0.1905f, 0.011f)
+                curveToRelative(0.0895f, -0.5608f, 0.0716f, -0.9823f, 0.0477f, -1.27f)
+                lineToRelative(-4.4595f, -4.041f)
+                lineToRelative(0.0178f, -0.0143f)
+                lineToRelative(-0.0321f, 0.0064f)
+                close()
+                moveToRelative(2.4011f, 0.196f)
+                lineToRelative(-0.7966f, 0.513f)
+                lineToRelative(4.4659f, 4.1044f)
+                curveToRelative(-0.0895f, -1.2528f, -0.6196f, -2.4193f, -1.518f, -3.3172f)
+                curveToRelative(-0.6117f, -0.612f, -1.348f, -1.053f, -2.1513f, -1.3002f)
+                close()
+                moveToRelative(-15.1346f, 3.12f)
+                curveToRelative(0.0303f, 0.2306f, 0.0754f, 0.4573f, 0.1352f, 0.6799f)
+                lineToRelative(0.5484f, -0.1038f)
+                close()
+                moveToRelative(19.1478f, 1.9606f)
+                lineToRelative(0.1158f, 0.9891f)
+                arcToRelative(8.4392f, 8.4392f, 0f, false, false, 0.399f, -0.7838f)
+                close()
+                moveToRelative(-13.9673f, 0.4945f)
+                lineToRelative(-1.4333f, 1.3783f)
+                arcToRelative(2.8112f, 2.8112f, 0f, false, true, -1.4736f, 0.7766f)
+                arcToRelative(2.91f, 2.91f, 0f, false, true, -0.5372f, 0.0504f)
+                curveToRelative(-0.5624f, 0f, -1.1102f, -0.1676f, -1.564f, -0.4699f)
+                lineToRelative(-0.1639f, 2.6176f)
+                arcToRelative(5.2243f, 5.2243f, 0f, false, false, 2.4253f, 0.2472f)
+                lineToRelative(0.514f, -0.6115f)
+                lineToRelative(2.5787f, -0.9576f)
+                lineToRelative(1.401f, -1.3442f)
+                close()
+                moveTo(24f, 13.126f)
+                lineToRelative(-1.0916f, 0.857f)
+                lineToRelative(0.8438f, -0.2816f)
+                curveToRelative(0.0973f, -0.1872f, 0.18f, -0.3794f, 0.2478f, -0.5754f)
+                close()
+                moveToRelative(-7.4458f, 1.0525f)
+                lineToRelative(0.0042f, 0.5581f)
+                lineToRelative(0.689f, -0.5694f)
+                arcToRelative(5.3413f, 5.3413f, 0f, false, false, -0.693f, 0.0113f)
+                close()
+                moveToRelative(-6.487f, 1.6948f)
+                lineToRelative(-2.6192f, 0.9825f)
+                lineToRelative(0.5685f, 0.399f)
+                curveToRelative(0.6917f, -0.2594f, 1.327f, -0.6654f, 1.8661f, -1.2044f)
+                close()
+                moveTo(6.8415f, 16.943f)
+                lineToRelative(-0.575f, 0.6844f)
+                arcToRelative(5.189f, 5.189f, 0f, false, false, 0.6794f, -0.1362f)
+                close()
+            }
+        }.build()
+        return _Infinityfree!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Infinityfree: ImageVector? = null

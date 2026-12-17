@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.TouchDouble: ImageVector
+    get() {
+        if (_TouchDouble != null) {
+            return _TouchDouble!!
+        }
+        _TouchDouble = ImageVector.Builder(
+            name = "TouchDouble",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(574f, 114f)
+                lineTo(604f, 62f)
+                quadTo(644f, 85f, 667f, 124.5f)
+                quadTo(690f, 164f, 690f, 210f)
+                quadTo(690f, 233f, 684f, 254.5f)
+                quadTo(678f, 276f, 667f, 295f)
+                lineTo(615f, 265f)
+                quadTo(622f, 253f, 626f, 239f)
+                quadTo(630f, 225f, 630f, 210f)
+                quadTo(630f, 180f, 615f, 154f)
+                quadTo(600f, 128f, 574f, 114f)
+                close()
+                moveTo(800f, 880f)
+                lineTo(381f, 880f)
+                lineTo(127f, 557f)
+                lineTo(179f, 500f)
+                lineTo(320f, 575f)
+                lineTo(320f, 180f)
+                lineTo(380f, 180f)
+                lineTo(380f, 440f)
+                lineTo(800f, 440f)
+                lineTo(800f, 880f)
+                close()
+                moveTo(203f, 295f)
+                quadTo(192f, 276f, 186f, 254.5f)
+                quadTo(180f, 233f, 180f, 210f)
+                quadTo(180f, 139f, 229.5f, 89.5f)
+                quadTo(279f, 40f, 350f, 40f)
+                quadTo(421f, 40f, 470.5f, 89.5f)
+                quadTo(520f, 139f, 520f, 210f)
+                quadTo(520f, 233f, 514f, 254.5f)
+                quadTo(508f, 276f, 497f, 295f)
+                lineTo(445f, 265f)
+                quadTo(452f, 253f, 456f, 239f)
+                quadTo(460f, 225f, 460f, 210f)
+                quadTo(460f, 164f, 428f, 132f)
+                quadTo(396f, 100f, 350f, 100f)
+                quadTo(304f, 100f, 272f, 132f)
+                quadTo(240f, 164f, 240f, 210f)
+                quadTo(240f, 225f, 244f, 239f)
+                quadTo(248f, 253f, 255f, 265f)
+                lineTo(203f, 295f)
+                close()
+            }
+        }.build()
+        return _TouchDouble!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TouchDouble: ImageVector? = null

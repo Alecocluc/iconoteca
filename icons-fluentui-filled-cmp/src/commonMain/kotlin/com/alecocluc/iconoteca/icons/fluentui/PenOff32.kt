@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PenOff32: ImageVector
+    get() {
+        if (_PenOff32 != null) {
+            return _PenOff32!!
+        }
+        _PenOff32 = ImageVector.Builder(
+            name = "PenOff32",
+            defaultWidth = 32.dp,
+            defaultHeight = 32.dp,
+            viewportWidth = 32f,
+            viewportHeight = 32f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveToRelative(18.75f, 20.16f)
+                lineToRelative(9.54f, 9.55f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.42f, -1.42f)
+                lineToRelative(-26f, -26f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.42f, 1.42f)
+                lineToRelative(9.55f, 9.54f)
+                lineToRelative(-7.48f, 7.48f)
+                arcToRelative(3.7f, 3.7f, 0f, false, false, -1f, 1.84f)
+                lineToRelative(-1.34f, 6.22f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.19f, 1.19f)
+                lineToRelative(6.22f, -1.34f)
+                arcToRelative(3.7f, 3.7f, 0f, false, false, 1.84f, -1f)
+                lineToRelative(7.48f, -7.48f)
+                close()
+                moveToRelative(7.5f, -7.5f)
+                lineToRelative(-5.02f, 5.03f)
+                lineToRelative(-6.92f, -6.92f)
+                lineToRelative(7.34f, -7.34f)
+                arcToRelative(4.89f, 4.89f, 0f, true, true, 6.91f, 6.92f)
+                lineToRelative(-0.9f, 0.9f)
+                lineToRelative(0.28f, 0.27f)
+                arcToRelative(3.5f, 3.5f, 0f, false, true, 0f, 4.95f)
+                lineToRelative(-2.23f, 2.24f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.42f, -1.42f)
+                lineToRelative(2.23f, -2.23f)
+                arcToRelative(1.5f, 1.5f, 0f, false, false, 0f, -2.12f)
+                lineToRelative(-0.27f, -0.28f)
+                close()
+            }
+        }.build()
+        return _PenOff32!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PenOff32: ImageVector? = null

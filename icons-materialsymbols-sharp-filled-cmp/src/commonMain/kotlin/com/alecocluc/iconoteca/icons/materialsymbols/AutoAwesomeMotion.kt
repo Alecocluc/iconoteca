@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.AutoAwesomeMotion: ImageVector
+    get() {
+        if (_AutoAwesomeMotion != null) {
+            return _AutoAwesomeMotion!!
+        }
+        _AutoAwesomeMotion = ImageVector.Builder(
+            name = "AutoAwesomeMotion",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(320f, 880f)
+                lineTo(320f, 320f)
+                lineTo(880f, 320f)
+                lineTo(880f, 880f)
+                lineTo(320f, 880f)
+                close()
+                moveTo(200f, 774f)
+                lineTo(200f, 200f)
+                lineTo(774f, 200f)
+                lineTo(774f, 260f)
+                lineTo(260f, 260f)
+                lineTo(260f, 774f)
+                lineTo(200f, 774f)
+                close()
+                moveTo(80f, 654f)
+                lineTo(80f, 80f)
+                lineTo(654f, 80f)
+                lineTo(654f, 140f)
+                lineTo(140f, 140f)
+                lineTo(140f, 654f)
+                lineTo(80f, 654f)
+                close()
+            }
+        }.build()
+        return _AutoAwesomeMotion!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AutoAwesomeMotion: ImageVector? = null

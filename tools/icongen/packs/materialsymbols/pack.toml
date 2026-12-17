@@ -1,0 +1,51 @@
+# Material Symbols at Google's regular weight (400): outlined, rounded, and
+# sharp, each with the FILL axis at 0 and 1. The npm package provides optimized
+# static SVGs sourced from Google's Material Symbols artwork.
+[pack]
+name        = "materialsymbols"
+receiver    = "MaterialSymbols"
+package     = "com.alecocluc.iconoteca.icons.materialsymbols"
+license     = "Apache-2.0"
+license_url = "https://github.com/google/material-design-icons/blob/master/LICENSE"
+
+[source]
+kind    = "npm"
+package = "@material-symbols/svg-400"
+repo    = "https://github.com/google/material-design-icons"
+ref     = "0.45.8"
+
+[[variant]]
+id            = "outlined"
+glob          = "outlined/*.svg"
+exclude_glob  = "outlined/*-fill.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "rounded"
+glob          = "rounded/*.svg"
+exclude_glob  = "rounded/*-fill.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "sharp"
+glob          = "sharp/*.svg"
+exclude_glob  = "sharp/*-fill.svg"
+default_color = "#000000"
+
+[[variant]]
+id                = "outlined-filled"
+glob              = "outlined/*-fill.svg"
+default_color     = "#000000"
+name_strip_suffix = "-fill"
+
+[[variant]]
+id                = "rounded-filled"
+glob              = "rounded/*-fill.svg"
+default_color     = "#000000"
+name_strip_suffix = "-fill"
+
+[[variant]]
+id                = "sharp-filled"
+glob              = "sharp/*-fill.svg"
+default_color     = "#000000"
+name_strip_suffix = "-fill"

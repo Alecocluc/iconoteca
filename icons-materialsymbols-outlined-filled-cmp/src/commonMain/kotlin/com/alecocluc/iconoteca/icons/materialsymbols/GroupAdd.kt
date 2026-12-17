@@ -1,0 +1,86 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.GroupAdd: ImageVector
+    get() {
+        if (_GroupAdd != null) {
+            return _GroupAdd!!
+        }
+        _GroupAdd = ImageVector.Builder(
+            name = "GroupAdd",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(474f, 474f)
+                quadTo(500f, 442f, 512.5f, 408f)
+                quadTo(525f, 374f, 525f, 329f)
+                quadTo(525f, 284f, 512.5f, 250f)
+                quadTo(500f, 216f, 474f, 184f)
+                quadTo(550f, 167f, 607.5f, 207f)
+                quadTo(665f, 247f, 665f, 329f)
+                quadTo(665f, 411f, 607.5f, 451f)
+                quadTo(550f, 491f, 474f, 474f)
+                close()
+                moveTo(690f, 800f)
+                lineTo(690f, 706f)
+                quadTo(690f, 655f, 664f, 611f)
+                quadTo(638f, 567f, 574f, 537f)
+                quadTo(747f, 559f, 810.5f, 601f)
+                quadTo(874f, 643f, 874f, 706f)
+                lineTo(874f, 800f)
+                lineTo(690f, 800f)
+                close()
+                moveTo(800f, 511f)
+                lineTo(800f, 411f)
+                lineTo(700f, 411f)
+                lineTo(700f, 351f)
+                lineTo(800f, 351f)
+                lineTo(800f, 251f)
+                lineTo(860f, 251f)
+                lineTo(860f, 351f)
+                lineTo(960f, 351f)
+                lineTo(960f, 411f)
+                lineTo(860f, 411f)
+                lineTo(860f, 511f)
+                lineTo(800f, 511f)
+                close()
+                moveTo(207f, 437f)
+                quadTo(165f, 395f, 165f, 329f)
+                quadTo(165f, 263f, 207f, 221f)
+                quadTo(249f, 179f, 315f, 179f)
+                quadTo(381f, 179f, 423f, 221f)
+                quadTo(465f, 263f, 465f, 329f)
+                quadTo(465f, 395f, 423f, 437f)
+                quadTo(381f, 479f, 315f, 479f)
+                quadTo(249f, 479f, 207f, 437f)
+                close()
+                moveTo(0f, 800f)
+                lineTo(0f, 706f)
+                quadTo(0f, 671f, 18.5f, 642.5f)
+                quadTo(37f, 614f, 68f, 600f)
+                quadTo(140f, 568f, 196.5f, 554f)
+                quadTo(253f, 540f, 315f, 540f)
+                quadTo(377f, 540f, 433f, 554f)
+                quadTo(489f, 568f, 561f, 600f)
+                quadTo(592f, 614f, 611f, 642.5f)
+                quadTo(630f, 671f, 630f, 706f)
+                lineTo(630f, 800f)
+                lineTo(0f, 800f)
+                close()
+            }
+        }.build()
+        return _GroupAdd!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _GroupAdd: ImageVector? = null

@@ -1,0 +1,77 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.Ram16: ImageVector
+    get() {
+        if (_Ram16 != null) {
+            return _Ram16!!
+        }
+        _Ram16 = ImageVector.Builder(
+            name = "Ram16",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10f, 8f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(6f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(2f)
+                close()
+                moveTo(7f, 8f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(6f)
+                horizontalLineTo(7f)
+                verticalLineToRelative(2f)
+                close()
+                moveTo(4f, 8f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(6f)
+                horizontalLineTo(4f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(9f, -5f)
+                horizontalLineTo(3f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(4f)
+                arcToRelative(2f, 2f, 0f, false, false, 1f, 1.73f)
+                verticalLineToRelative(1.02f)
+                curveToRelative(0f, 0.69f, 0.56f, 1.25f, 1.25f, 1.25f)
+                horizontalLineTo(6.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.35f, -0.15f)
+                lineTo(8f, 11.71f)
+                lineToRelative(1.15f, 1.14f)
+                curveToRelative(0.09f, 0.1f, 0.22f, 0.15f, 0.35f, 0.15f)
+                horizontalLineToRelative(3.25f)
+                curveToRelative(0.69f, 0f, 1.25f, -0.56f, 1.25f, -1.25f)
+                verticalLineToRelative(-1.02f)
+                arcTo(2f, 2f, 0f, false, false, 15f, 9f)
+                verticalLineTo(5f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                close()
+                moveToRelative(0f, 5.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.5f, 0.5f)
+                horizontalLineToRelative(-9f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.5f, -0.5f)
+                verticalLineToRelative(-3f)
+                curveToRelative(0f, -0.28f, 0.22f, -0.5f, 0.5f, -0.5f)
+                horizontalLineToRelative(9f)
+                curveToRelative(0.28f, 0f, 0.5f, 0.22f, 0.5f, 0.5f)
+                verticalLineToRelative(3f)
+                close()
+            }
+        }.build()
+        return _Ram16!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Ram16: ImageVector? = null

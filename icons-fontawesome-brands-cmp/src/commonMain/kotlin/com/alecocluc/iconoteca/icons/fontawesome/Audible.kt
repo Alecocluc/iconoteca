@@ -1,0 +1,61 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Audible: ImageVector
+    get() {
+        if (_Audible != null) {
+            return _Audible!!
+        }
+        _Audible = ImageVector.Builder(
+            name = "Audible",
+            defaultWidth = 640.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 640f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(640f, 199.9f)
+                lineToRelative(0f, 54f)
+                lineToRelative(-320f, 200f)
+                lineToRelative(-320f, -199.9f)
+                lineToRelative(0f, -54f)
+                lineToRelative(320f, 200f)
+                lineToRelative(320f, -200.1f)
+                close()
+                moveToRelative(-194.5f, 72f)
+                lineToRelative(47.1f, -29.4f)
+                curveToRelative(-37.2f, -55.8f, -100.7f, -92.6f, -172.7f, -92.6f)
+                reflectiveCurveToRelative(-135.5f, 36.7f, -172.6f, 92.4f)
+                lineToRelative(0.3f, 0f)
+                curveToRelative(2.5f, -2.3f, 5.1f, -4.5f, 7.7f, -6.7f)
+                curveToRelative(89.7f, -74.4f, 219.4f, -58.1f, 290.2f, 36.3f)
+                close()
+                moveTo(225.4f, 290.7f)
+                curveToRelative(16.9f, -11.9f, 36.5f, -18.7f, 57.4f, -18.7f)
+                curveToRelative(34.4f, 0f, 65.2f, 18.4f, 86.4f, 47.6f)
+                lineToRelative(45.4f, -28.4f)
+                curveToRelative(-20.9f, -29.9f, -55.6f, -49.5f, -94.8f, -49.5f)
+                curveToRelative(-38.9f, 0f, -73.4f, 19.4f, -94.4f, 49f)
+                close()
+                moveTo(103.6f, 161.1f)
+                curveTo(235.4f, 56.8f, 421.8f, 84.7f, 521.1f, 223.2f)
+                lineToRelative(0.7f, 1f)
+                lineToRelative(48.8f, -30.4f)
+                curveToRelative(-53.5f, -81.7f, -145.8f, -135.7f, -250.7f, -135.7f)
+                curveToRelative(-103.5f, 0f, -196.6f, 53.5f, -250.5f, 135.6f)
+                curveToRelative(9.9f, -10.5f, 22.7f, -23.5f, 34.2f, -32.6f)
+                close()
+            }
+        }.build()
+        return _Audible!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Audible: ImageVector? = null

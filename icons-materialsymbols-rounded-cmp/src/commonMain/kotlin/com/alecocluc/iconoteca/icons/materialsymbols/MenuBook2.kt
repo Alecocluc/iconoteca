@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.MenuBook2: ImageVector
+    get() {
+        if (_MenuBook2 != null) {
+            return _MenuBook2!!
+        }
+        _MenuBook2 = ImageVector.Builder(
+            name = "MenuBook2",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(220f, 880f)
+                quadTo(195.25f, 880f, 177.63f, 862.37f)
+                quadTo(160f, 844.75f, 160f, 820f)
+                lineTo(160f, 716f)
+                lineTo(150f, 716f)
+                quadTo(137.25f, 716f, 128.63f, 707.32f)
+                quadTo(120f, 698.65f, 120f, 685.82f)
+                quadTo(120f, 673f, 128.63f, 664.5f)
+                quadTo(137.25f, 656f, 150f, 656f)
+                lineTo(160f, 656f)
+                lineTo(160f, 510f)
+                lineTo(150f, 510f)
+                quadTo(137.25f, 510f, 128.63f, 501.32f)
+                quadTo(120f, 492.65f, 120f, 479.82f)
+                quadTo(120f, 467f, 128.63f, 458.5f)
+                quadTo(137.25f, 450f, 150f, 450f)
+                lineTo(160f, 450f)
+                lineTo(160f, 304f)
+                lineTo(150f, 304f)
+                quadTo(137.25f, 304f, 128.63f, 295.32f)
+                quadTo(120f, 286.65f, 120f, 273.82f)
+                quadTo(120f, 261f, 128.63f, 252.5f)
+                quadTo(137.25f, 244f, 150f, 244f)
+                lineTo(160f, 244f)
+                lineTo(160f, 140f)
+                quadTo(160f, 115.25f, 177.63f, 97.62f)
+                quadTo(195.25f, 80f, 220f, 80f)
+                lineTo(740f, 80f)
+                quadTo(764.75f, 80f, 782.38f, 97.62f)
+                quadTo(800f, 115.25f, 800f, 140f)
+                lineTo(800f, 820f)
+                quadTo(800f, 844.75f, 782.38f, 862.37f)
+                quadTo(764.75f, 880f, 740f, 880f)
+                lineTo(220f, 880f)
+                close()
+                moveTo(220f, 820f)
+                lineTo(740f, 820f)
+                lineTo(740f, 140f)
+                lineTo(220f, 140f)
+                lineTo(220f, 244f)
+                lineTo(230f, 244f)
+                quadTo(242.75f, 244f, 251.38f, 252.68f)
+                quadTo(260f, 261.35f, 260f, 274.18f)
+                quadTo(260f, 287f, 251.38f, 295.5f)
+                quadTo(242.75f, 304f, 230f, 304f)
+                lineTo(220f, 304f)
+                lineTo(220f, 450f)
+                lineTo(230f, 450f)
+                quadTo(242.75f, 450f, 251.38f, 458.68f)
+                quadTo(260f, 467.35f, 260f, 480.18f)
+                quadTo(260f, 493f, 251.38f, 501.5f)
+                quadTo(242.75f, 510f, 230f, 510f)
+                lineTo(220f, 510f)
+                lineTo(220f, 656f)
+                lineTo(230f, 656f)
+                quadTo(242.75f, 656f, 251.38f, 664.68f)
+                quadTo(260f, 673.35f, 260f, 686.18f)
+                quadTo(260f, 699f, 251.38f, 707.5f)
+                quadTo(242.75f, 716f, 230f, 716f)
+                lineTo(220f, 716f)
+                lineTo(220f, 820f)
+                close()
+                moveTo(385f, 520f)
+                lineTo(385f, 655f)
+                quadTo(385f, 665.83f, 392.12f, 672.92f)
+                quadTo(399.23f, 680f, 410.12f, 680f)
+                quadTo(421f, 680f, 428f, 672.92f)
+                quadTo(435f, 665.83f, 435f, 655f)
+                lineTo(435f, 520.26f)
+                quadTo(463f, 513f, 481.5f, 492f)
+                quadTo(500f, 471f, 500f, 443f)
+                lineTo(500f, 300f)
+                quadTo(500f, 292f, 494f, 286f)
+                quadTo(488f, 280f, 480f, 280f)
+                quadTo(472f, 280f, 466f, 286f)
+                quadTo(460f, 292f, 460f, 300f)
+                lineTo(460f, 431f)
+                lineTo(430f, 431f)
+                lineTo(430f, 300f)
+                quadTo(430f, 292f, 424f, 286f)
+                quadTo(418f, 280f, 410f, 280f)
+                quadTo(402f, 280f, 396f, 286f)
+                quadTo(390f, 292f, 390f, 300f)
+                lineTo(390f, 431f)
+                lineTo(360f, 431f)
+                lineTo(360f, 300f)
+                quadTo(360f, 292f, 354f, 286f)
+                quadTo(348f, 280f, 340f, 280f)
+                quadTo(332f, 280f, 326f, 286f)
+                quadTo(320f, 292f, 320f, 300f)
+                lineTo(320f, 443f)
+                quadTo(320f, 471f, 338.42f, 492.07f)
+                quadTo(356.83f, 513.14f, 385f, 520f)
+                close()
+                moveTo(610f, 520f)
+                lineTo(610f, 655f)
+                quadTo(610f, 665.83f, 617.12f, 672.92f)
+                quadTo(624.23f, 680f, 635.12f, 680f)
+                quadTo(646f, 680f, 653f, 672.92f)
+                quadTo(660f, 665.83f, 660f, 655f)
+                lineTo(660f, 299f)
+                quadTo(660f, 289f, 654.5f, 284.5f)
+                quadTo(649f, 280f, 639f, 280f)
+                quadTo(627f, 280f, 611.5f, 287.25f)
+                quadTo(596f, 294.5f, 582f, 309f)
+                quadTo(567f, 324f, 558.5f, 343.6f)
+                quadTo(550f, 363.21f, 550f, 386f)
+                lineTo(550f, 490f)
+                quadTo(550f, 502.75f, 558.63f, 511.37f)
+                quadTo(567.25f, 520f, 580f, 520f)
+                lineTo(610f, 520f)
+                close()
+                moveTo(220f, 820f)
+                lineTo(220f, 140f)
+                lineTo(220f, 820f)
+                close()
+            }
+        }.build()
+        return _MenuBook2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MenuBook2: ImageVector? = null

@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.ResponsiveLayout: ImageVector
+    get() {
+        if (_ResponsiveLayout != null) {
+            return _ResponsiveLayout!!
+        }
+        _ResponsiveLayout = ImageVector.Builder(
+            name = "ResponsiveLayout",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(625f, 840f)
+                lineTo(625f, 335f)
+                lineTo(373f, 335f)
+                lineTo(373f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(625f, 840f)
+                close()
+                moveTo(373f, 840f)
+                lineTo(373f, 395f)
+                lineTo(565f, 395f)
+                lineTo(565f, 840f)
+                lineTo(373f, 840f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 395f)
+                lineTo(313f, 395f)
+                lineTo(313f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _ResponsiveLayout!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ResponsiveLayout: ImageVector? = null

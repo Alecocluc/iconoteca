@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Laravel: ImageVector
+    get() {
+        if (_Laravel != null) {
+            return _Laravel!!
+        }
+        _Laravel = ImageVector.Builder(
+            name = "Laravel",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(504.6f, 115.8f)
+                curveToRelative(-0.1f, -0.2f, -0.2f, -0.5f, -0.3f, -0.7f)
+                curveToRelative(-0.1f, -0.4f, -0.3f, -0.8f, -0.5f, -1.2f)
+                curveToRelative(-0.2f, -0.2f, -0.3f, -0.5f, -0.5f, -0.7f)
+                curveToRelative(-0.2f, -0.3f, -0.5f, -0.6f, -0.7f, -0.9f)
+                curveToRelative(-0.2f, -0.2f, -0.5f, -0.4f, -0.8f, -0.6f)
+                curveToRelative(-0.3f, -0.2f, -0.6f, -0.5f, -0.9f, -0.7f)
+                lineTo(404.6f, 55.5f)
+                curveToRelative(-1.2f, -0.7f, -2.6f, -1.1f, -4f, -1.1f)
+                reflectiveCurveToRelative(-2.8f, 0.4f, -4f, 1.1f)
+                lineTo(300.3f, 111f)
+                curveToRelative(-0.3f, 0.2f, -0.6f, 0.4f, -0.9f, 0.7f)
+                curveToRelative(-0.3f, 0.2f, -0.5f, 0.4f, -0.8f, 0.6f)
+                curveToRelative(-0.3f, 0.3f, -0.5f, 0.6f, -0.7f, 0.9f)
+                curveToRelative(-0.2f, 0.2f, -0.4f, 0.4f, -0.5f, 0.7f)
+                curveToRelative(-0.2f, 0.4f, -0.4f, 0.8f, -0.5f, 1.2f)
+                curveToRelative(-0.1f, 0.2f, -0.2f, 0.4f, -0.3f, 0.7f)
+                curveToRelative(-0.2f, 0.7f, -0.3f, 1.4f, -0.3f, 2.1f)
+                lineToRelative(0f, 105.2f)
+                lineToRelative(-80.2f, 46.2f)
+                lineToRelative(0f, -205.9f)
+                curveToRelative(0f, -0.7f, -0.1f, -1.4f, -0.3f, -2.1f)
+                curveToRelative(-0.1f, -0.2f, -0.2f, -0.4f, -0.3f, -0.7f)
+                curveToRelative(-0.1f, -0.4f, -0.3f, -0.8f, -0.5f, -1.2f)
+                curveToRelative(-0.1f, -0.3f, -0.4f, -0.5f, -0.5f, -0.7f)
+                curveToRelative(-0.2f, -0.3f, -0.5f, -0.6f, -0.7f, -0.9f)
+                curveToRelative(-0.2f, -0.2f, -0.5f, -0.4f, -0.8f, -0.6f)
+                curveToRelative(-0.3f, -0.2f, -0.6f, -0.5f, -0.9f, -0.7f)
+                lineTo(115.8f, 1.1f)
+                curveToRelative(-1.2f, -0.7f, -2.6f, -1.1f, -4f, -1.1f)
+                reflectiveCurveToRelative(-2.8f, 0.4f, -4f, 1.1f)
+                lineTo(11.5f, 56.5f)
+                curveToRelative(-0.3f, 0.2f, -0.6f, 0.4f, -0.9f, 0.7f)
+                curveToRelative(-0.3f, 0.2f, -0.5f, 0.4f, -0.8f, 0.6f)
+                curveToRelative(-0.3f, 0.3f, -0.5f, 0.6f, -0.7f, 0.9f)
+                curveToRelative(-0.2f, 0.3f, -0.4f, 0.5f, -0.6f, 0.7f)
+                curveToRelative(-0.2f, 0.4f, -0.4f, 0.8f, -0.5f, 1.2f)
+                curveToRelative(-0.1f, 0.2f, -0.2f, 0.4f, -0.3f, 0.7f)
+                curveToRelative(-0.2f, 0.7f, -0.3f, 1.4f, -0.3f, 2.1f)
+                lineToRelative(0f, 329.7f)
+                curveToRelative(0f, 1.4f, 0.4f, 2.8f, 1.1f, 4f)
+                reflectiveCurveToRelative(1.7f, 2.2f, 2.9f, 2.9f)
+                lineTo(204f, 510.9f)
+                curveToRelative(0.4f, 0.2f, 0.9f, 0.4f, 1.3f, 0.5f)
+                curveToRelative(0.2f, 0.1f, 0.4f, 0.2f, 0.6f, 0.3f)
+                curveToRelative(1.3f, 0.4f, 2.8f, 0.4f, 4.1f, 0f)
+                curveToRelative(0.2f, -0.1f, 0.4f, -0.2f, 0.6f, -0.2f)
+                curveToRelative(0.5f, -0.2f, 1f, -0.3f, 1.4f, -0.6f)
+                lineTo(404.6f, 400.1f)
+                curveToRelative(1.2f, -0.7f, 2.2f, -1.7f, 2.9f, -2.9f)
+                reflectiveCurveToRelative(1.1f, -2.6f, 1.1f, -4f)
+                lineToRelative(0f, -105.3f)
+                lineToRelative(92.2f, -53.1f)
+                curveToRelative(1.2f, -0.7f, 2.2f, -1.7f, 2.9f, -3f)
+                reflectiveCurveToRelative(1.1f, -2.6f, 1.1f, -4f)
+                lineToRelative(0f, -109.8f)
+                curveToRelative(0f, -0.7f, -0.1f, -1.4f, -0.2f, -2.1f)
+                close()
+                moveTo(111.8f, 17.3f)
+                lineToRelative(80.2f, 46.1f)
+                lineToRelative(-80.2f, 46.2f)
+                lineToRelative(-80.2f, -46.2f)
+                lineToRelative(80.2f, -46.2f)
+                close()
+                moveToRelative(88.2f, 60f)
+                lineToRelative(0f, 201.3f)
+                curveToRelative(-33.2f, 19.1f, -59.9f, 34.5f, -80.2f, 46.2f)
+                lineToRelative(0f, -201.3f)
+                curveTo(153f, 104.4f, 179.7f, 89f, 200f, 77.3f)
+                close()
+                moveToRelative(0f, 412.8f)
+                lineTo(23.5f, 388.5f)
+                lineTo(23.5f, 77.3f)
+                curveToRelative(20.3f, 11.7f, 47.1f, 27.1f, 80.2f, 46.2f)
+                lineToRelative(0f, 215.2f)
+                curveToRelative(0f, 0.3f, 0.1f, 0.6f, 0.1f, 0.9f)
+                curveToRelative(0f, 0.4f, 0.1f, 0.8f, 0.2f, 1.2f)
+                curveToRelative(0.1f, 0.3f, 0.2f, 0.6f, 0.4f, 0.9f)
+                curveToRelative(0.1f, 0.3f, 0.3f, 0.7f, 0.4f, 1f)
+                curveToRelative(0.2f, 0.3f, 0.4f, 0.5f, 0.6f, 0.8f)
+                curveToRelative(0.2f, 0.3f, 0.4f, 0.6f, 0.7f, 0.8f)
+                curveToRelative(0.2f, 0.2f, 0.5f, 0.4f, 0.8f, 0.6f)
+                curveToRelative(0.3f, 0.2f, 0.6f, 0.5f, 0.9f, 0.7f)
+                lineToRelative(92.2f, 52.2f)
+                lineToRelative(0.1f, 92.4f)
+                close()
+                moveToRelative(8f, -106.2f)
+                lineTo(128f, 338.6f)
+                curveToRelative(54.7f, -31.5f, 113.5f, -65.3f, 176.3f, -101.5f)
+                lineToRelative(80.1f, 46.1f)
+                curveTo(355f, 300f, 296.2f, 333.5f, 208f, 383.9f)
+                close()
+                moveToRelative(184.5f, 4.6f)
+                lineToRelative(-176.5f, 101.6f)
+                lineToRelative(0f, -92.3f)
+                curveTo(317.4f, 340f, 376.2f, 306.4f, 392.5f, 297f)
+                lineToRelative(0f, 91.4f)
+                close()
+                moveToRelative(0f, -119.1f)
+                curveToRelative(-20.3f, -11.6f, -47.1f, -27f, -80.2f, -46.1f)
+                lineToRelative(0f, -91.4f)
+                curveToRelative(20.3f, 11.7f, 47.1f, 27.1f, 80.2f, 46.2f)
+                lineToRelative(0f, 91.3f)
+                close()
+                moveToRelative(8f, -105.3f)
+                lineToRelative(-80.2f, -46.2f)
+                lineToRelative(80.2f, -46.2f)
+                lineToRelative(80.2f, 46.1f)
+                lineToRelative(-80.2f, 46.2f)
+                close()
+                moveToRelative(8f, 105.3f)
+                lineToRelative(0f, -91.3f)
+                curveToRelative(33.2f, -19.1f, 60f, -34.5f, 80.3f, -46.2f)
+                lineToRelative(0f, 91.4f)
+                lineToRelative(-80.3f, 46.2f)
+                close()
+            }
+        }.build()
+        return _Laravel!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Laravel: ImageVector? = null

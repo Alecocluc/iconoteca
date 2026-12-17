@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.StickyNote2: ImageVector
+    get() {
+        if (_StickyNote2 != null) {
+            return _StickyNote2!!
+        }
+        _StickyNote2 = ImageVector.Builder(
+            name = "StickyNote2",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(780f, 580f)
+                lineTo(580f, 580f)
+                lineTo(580f, 780f)
+                lineTo(780f, 580f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 600f)
+                lineTo(600f, 840f)
+                lineTo(120f, 840f)
+                close()
+                moveTo(300f, 540f)
+                lineTo(470f, 540f)
+                lineTo(470f, 480f)
+                lineTo(300f, 480f)
+                lineTo(300f, 540f)
+                close()
+                moveTo(300f, 380f)
+                lineTo(660f, 380f)
+                lineTo(660f, 320f)
+                lineTo(300f, 320f)
+                lineTo(300f, 380f)
+                close()
+            }
+        }.build()
+        return _StickyNote2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _StickyNote2: ImageVector? = null

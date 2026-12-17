@@ -1,0 +1,48 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.FormatImageBreakLeft: ImageVector
+    get() {
+        if (_FormatImageBreakLeft != null) {
+            return _FormatImageBreakLeft!!
+        }
+        _FormatImageBreakLeft = ImageVector.Builder(
+            name = "FormatImageBreakLeft",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(120f, 840f)
+                lineTo(120f, 780f)
+                lineTo(840f, 780f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+                moveTo(120f, 675f)
+                lineTo(120f, 285f)
+                lineTo(510f, 285f)
+                lineTo(510f, 675f)
+                lineTo(120f, 675f)
+                close()
+                moveTo(120f, 180f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 180f)
+                lineTo(120f, 180f)
+                close()
+            }
+        }.build()
+        return _FormatImageBreakLeft!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FormatImageBreakLeft: ImageVector? = null

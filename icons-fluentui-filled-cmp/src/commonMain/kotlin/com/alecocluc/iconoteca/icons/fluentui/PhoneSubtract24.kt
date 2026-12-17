@@ -1,0 +1,60 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PhoneSubtract24: ImageVector
+    get() {
+        if (_PhoneSubtract24 != null) {
+            return _PhoneSubtract24!!
+        }
+        _PhoneSubtract24 = ImageVector.Builder(
+            name = "PhoneSubtract24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13.75f, 2f)
+                curveTo(14.99f, 2f, 16f, 3f, 16f, 4.25f)
+                verticalLineToRelative(6.92f)
+                arcToRelative(6.5f, 6.5f, 0f, false, false, -5f, 6.33f)
+                horizontalLineTo(8.75f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 0f, 1.5f)
+                horizontalLineToRelative(2.42f)
+                arcToRelative(6.49f, 6.49f, 0f, false, false, 1.64f, 3f)
+                horizontalLineTo(6.25f)
+                curveTo(5.01f, 22f, 4f, 21f, 4f, 19.75f)
+                verticalLineTo(4.25f)
+                curveTo(4f, 3.01f, 5f, 2f, 6.25f, 2f)
+                horizontalLineToRelative(7.5f)
+                close()
+                moveToRelative(3.75f, 10f)
+                arcToRelative(5.5f, 5.5f, 0f, true, true, 0f, 11f)
+                arcToRelative(5.5f, 5.5f, 0f, false, true, 0f, -11f)
+                close()
+                moveToRelative(-3.1f, 5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.4f, 0.41f)
+                verticalLineToRelative(0.18f)
+                curveToRelative(0.04f, 0.2f, 0.2f, 0.36f, 0.4f, 0.4f)
+                lineToRelative(0.1f, 0.01f)
+                horizontalLineToRelative(6.1f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.4f, -0.41f)
+                verticalLineToRelative(-0.18f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.4f, -0.4f)
+                lineToRelative(-0.1f, -0.01f)
+                horizontalLineToRelative(-6.1f)
+                close()
+            }
+        }.build()
+        return _PhoneSubtract24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PhoneSubtract24: ImageVector? = null

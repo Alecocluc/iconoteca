@@ -1,0 +1,46 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.Battery6Bar: ImageVector
+    get() {
+        if (_Battery6Bar != null) {
+            return _Battery6Bar!!
+        }
+        _Battery6Bar = ImageVector.Builder(
+            name = "Battery6Bar",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(17f, 4f)
+                verticalLineToRelative(18f)
+                horizontalLineTo(7f)
+                verticalLineTo(4f)
+                horizontalLineToRelative(3f)
+                verticalLineTo(2f)
+                horizontalLineToRelative(4f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(3f)
+                close()
+                moveToRelative(-2f, 2f)
+                horizontalLineTo(9f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(6f)
+                verticalLineTo(6f)
+                close()
+            }
+        }.build()
+        return _Battery6Bar!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Battery6Bar: ImageVector? = null

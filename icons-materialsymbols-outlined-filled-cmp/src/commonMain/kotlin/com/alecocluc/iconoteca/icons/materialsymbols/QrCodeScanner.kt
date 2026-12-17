@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.QrCodeScanner: ImageVector
+    get() {
+        if (_QrCodeScanner != null) {
+            return _QrCodeScanner!!
+        }
+        _QrCodeScanner = ImageVector.Builder(
+            name = "QrCodeScanner",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 253f)
+                lineTo(80f, 80f)
+                lineTo(253f, 80f)
+                lineTo(253f, 140f)
+                lineTo(140f, 140f)
+                lineTo(140f, 253f)
+                lineTo(80f, 253f)
+                close()
+                moveTo(80f, 880f)
+                lineTo(80f, 707f)
+                lineTo(140f, 707f)
+                lineTo(140f, 820f)
+                lineTo(253f, 820f)
+                lineTo(253f, 880f)
+                lineTo(80f, 880f)
+                close()
+                moveTo(707f, 880f)
+                lineTo(707f, 820f)
+                lineTo(820f, 820f)
+                lineTo(820f, 707f)
+                lineTo(880f, 707f)
+                lineTo(880f, 880f)
+                lineTo(707f, 880f)
+                close()
+                moveTo(820f, 253f)
+                lineTo(820f, 140f)
+                lineTo(707f, 140f)
+                lineTo(707f, 80f)
+                lineTo(880f, 80f)
+                lineTo(880f, 253f)
+                lineTo(820f, 253f)
+                close()
+                moveTo(708f, 709f)
+                lineTo(771f, 709f)
+                lineTo(771f, 772f)
+                lineTo(708f, 772f)
+                lineTo(708f, 709f)
+                close()
+                moveTo(708f, 583f)
+                lineTo(771f, 583f)
+                lineTo(771f, 646f)
+                lineTo(708f, 646f)
+                lineTo(708f, 583f)
+                close()
+                moveTo(645f, 646f)
+                lineTo(708f, 646f)
+                lineTo(708f, 709f)
+                lineTo(645f, 709f)
+                lineTo(645f, 646f)
+                close()
+                moveTo(582f, 709f)
+                lineTo(645f, 709f)
+                lineTo(645f, 772f)
+                lineTo(582f, 772f)
+                lineTo(582f, 709f)
+                close()
+                moveTo(519f, 646f)
+                lineTo(582f, 646f)
+                lineTo(582f, 709f)
+                lineTo(519f, 709f)
+                lineTo(519f, 646f)
+                close()
+                moveTo(645f, 520f)
+                lineTo(708f, 520f)
+                lineTo(708f, 583f)
+                lineTo(645f, 583f)
+                lineTo(645f, 520f)
+                close()
+                moveTo(582f, 583f)
+                lineTo(645f, 583f)
+                lineTo(645f, 646f)
+                lineTo(582f, 646f)
+                lineTo(582f, 583f)
+                close()
+                moveTo(519f, 520f)
+                lineTo(582f, 520f)
+                lineTo(582f, 583f)
+                lineTo(519f, 583f)
+                lineTo(519f, 520f)
+                close()
+                moveTo(771f, 188f)
+                lineTo(771f, 440f)
+                lineTo(519f, 440f)
+                lineTo(519f, 188f)
+                lineTo(771f, 188f)
+                close()
+                moveTo(440f, 520f)
+                lineTo(440f, 772f)
+                lineTo(188f, 772f)
+                lineTo(188f, 520f)
+                lineTo(440f, 520f)
+                close()
+                moveTo(440f, 188f)
+                lineTo(440f, 440f)
+                lineTo(188f, 440f)
+                lineTo(188f, 188f)
+                lineTo(440f, 188f)
+                close()
+                moveTo(390f, 722f)
+                lineTo(390f, 570f)
+                lineTo(238f, 570f)
+                lineTo(238f, 722f)
+                lineTo(390f, 722f)
+                close()
+                moveTo(390f, 390f)
+                lineTo(390f, 238f)
+                lineTo(238f, 238f)
+                lineTo(238f, 390f)
+                lineTo(390f, 390f)
+                close()
+                moveTo(721f, 390f)
+                lineTo(721f, 238f)
+                lineTo(569f, 238f)
+                lineTo(569f, 390f)
+                lineTo(721f, 390f)
+                close()
+            }
+        }.build()
+        return _QrCodeScanner!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _QrCodeScanner: ImageVector? = null

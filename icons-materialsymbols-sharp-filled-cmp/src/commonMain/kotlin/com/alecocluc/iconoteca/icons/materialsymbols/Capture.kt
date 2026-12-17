@@ -1,0 +1,42 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Capture: ImageVector
+    get() {
+        if (_Capture != null) {
+            return _Capture!!
+        }
+        _Capture = ImageVector.Builder(
+            name = "Capture",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(230f, 650f)
+                lineTo(730f, 650f)
+                lineTo(730f, 310f)
+                lineTo(230f, 310f)
+                lineTo(230f, 650f)
+                close()
+                moveTo(80f, 800f)
+                lineTo(80f, 160f)
+                lineTo(880f, 160f)
+                lineTo(880f, 800f)
+                lineTo(80f, 800f)
+                close()
+            }
+        }.build()
+        return _Capture!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Capture: ImageVector? = null

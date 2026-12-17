@@ -1,0 +1,95 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.MediaOutput: ImageVector
+    get() {
+        if (_MediaOutput != null) {
+            return _MediaOutput!!
+        }
+        _MediaOutput = ImageVector.Builder(
+            name = "MediaOutput",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(382.5f, 322.5f)
+                quadTo(400f, 305f, 400f, 280f)
+                quadTo(400f, 255f, 382.5f, 237.5f)
+                quadTo(365f, 220f, 340f, 220f)
+                quadTo(315f, 220f, 297.5f, 237.5f)
+                quadTo(280f, 255f, 280f, 280f)
+                quadTo(280f, 305f, 297.5f, 322.5f)
+                quadTo(315f, 340f, 340f, 340f)
+                quadTo(365f, 340f, 382.5f, 322.5f)
+                close()
+                moveTo(540f, 880f)
+                lineTo(470f, 880f)
+                quadTo(441f, 880f, 420.5f, 859.5f)
+                quadTo(400f, 839f, 400f, 810f)
+                lineTo(400f, 640f)
+                quadTo(400f, 540f, 470f, 470f)
+                quadTo(540f, 400f, 640f, 400f)
+                quadTo(740f, 400f, 810f, 470f)
+                quadTo(880f, 540f, 880f, 640f)
+                lineTo(880f, 810f)
+                quadTo(880f, 839f, 859.5f, 859.5f)
+                quadTo(839f, 880f, 810f, 880f)
+                lineTo(740f, 880f)
+                lineTo(740f, 700f)
+                lineTo(840f, 700f)
+                lineTo(840f, 640f)
+                quadTo(840f, 557f, 781.5f, 498.5f)
+                quadTo(723f, 440f, 640f, 440f)
+                quadTo(557f, 440f, 498.5f, 498.5f)
+                quadTo(440f, 557f, 440f, 640f)
+                lineTo(440f, 700f)
+                lineTo(540f, 700f)
+                lineTo(540f, 880f)
+                close()
+                moveTo(340f, 800f)
+                lineTo(139f, 800f)
+                quadTo(114f, 800f, 97f, 782.5f)
+                quadTo(80f, 765f, 80f, 740f)
+                lineTo(80f, 140f)
+                quadTo(80f, 115f, 97f, 97.5f)
+                quadTo(114f, 80f, 139f, 80f)
+                lineTo(540f, 80f)
+                quadTo(565f, 80f, 582.5f, 97.5f)
+                quadTo(600f, 115f, 600f, 140f)
+                lineTo(600f, 343f)
+                quadTo(549f, 350f, 504.5f, 372.5f)
+                quadTo(460f, 395f, 425f, 430f)
+                quadTo(407f, 416f, 385.5f, 408f)
+                quadTo(364f, 400f, 339f, 400f)
+                quadTo(281f, 400f, 240f, 441f)
+                quadTo(199f, 482f, 199f, 540f)
+                quadTo(199f, 598f, 240.5f, 639f)
+                quadTo(282f, 680f, 340f, 680f)
+                lineTo(340f, 800f)
+                close()
+                moveTo(339f, 460f)
+                quadTo(353f, 460f, 365f, 464.5f)
+                quadTo(377f, 469f, 388f, 477f)
+                quadTo(368f, 509f, 355.5f, 544.5f)
+                quadTo(343f, 580f, 341f, 620f)
+                quadTo(308f, 620f, 283.5f, 596.5f)
+                quadTo(259f, 573f, 259f, 540f)
+                quadTo(259f, 507f, 282.5f, 483.5f)
+                quadTo(306f, 460f, 339f, 460f)
+                close()
+            }
+        }.build()
+        return _MediaOutput!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MediaOutput: ImageVector? = null

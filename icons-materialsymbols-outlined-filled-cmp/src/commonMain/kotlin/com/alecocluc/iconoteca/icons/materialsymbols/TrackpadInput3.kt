@@ -1,0 +1,83 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.TrackpadInput3: ImageVector
+    get() {
+        if (_TrackpadInput3 != null) {
+            return _TrackpadInput3!!
+        }
+        _TrackpadInput3 = ImageVector.Builder(
+            name = "TrackpadInput3",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(553f, 880f)
+                quadTo(531.12f, 880f, 511.06f, 872f)
+                quadTo(491f, 864f, 475f, 848f)
+                lineTo(278f, 650f)
+                lineTo(304f, 623f)
+                quadTo(317f, 610f, 334f, 606f)
+                quadTo(351f, 602f, 368f, 607f)
+                lineTo(450f, 630f)
+                lineTo(450f, 310f)
+                quadTo(450f, 297.25f, 459f, 288.62f)
+                quadTo(468f, 280f, 480.5f, 280f)
+                quadTo(493f, 280f, 501.5f, 288.62f)
+                quadTo(510f, 297.25f, 510f, 310f)
+                lineTo(510f, 560f)
+                lineTo(577f, 560f)
+                lineTo(577f, 280f)
+                quadTo(577f, 267.25f, 586f, 258.62f)
+                quadTo(595f, 250f, 607.5f, 250f)
+                quadTo(620f, 250f, 628.5f, 258.62f)
+                quadTo(637f, 267.25f, 637f, 280f)
+                lineTo(637f, 560f)
+                lineTo(703f, 560f)
+                lineTo(703f, 340f)
+                quadTo(703f, 327.25f, 712f, 318.62f)
+                quadTo(721f, 310f, 733.5f, 310f)
+                quadTo(746f, 310f, 754.5f, 318.62f)
+                quadTo(763f, 327.25f, 763f, 340f)
+                lineTo(763f, 560f)
+                lineTo(830f, 560f)
+                quadTo(830f, 547.25f, 839f, 538.62f)
+                quadTo(848f, 530f, 860.5f, 530f)
+                quadTo(873f, 530f, 881.5f, 538.62f)
+                quadTo(890f, 547.25f, 890f, 560f)
+                lineTo(890f, 730f)
+                quadTo(890f, 793f, 846.5f, 836.5f)
+                quadTo(803f, 880f, 740f, 880f)
+                lineTo(553f, 880f)
+                close()
+                moveTo(140f, 760f)
+                quadTo(116f, 760f, 98f, 742f)
+                quadTo(80f, 724f, 80f, 700f)
+                lineTo(80f, 180f)
+                quadTo(80f, 156f, 98f, 138f)
+                quadTo(116f, 120f, 140f, 120f)
+                lineTo(780f, 120f)
+                quadTo(804f, 120f, 822f, 138f)
+                quadTo(840f, 156f, 840f, 180f)
+                lineTo(140f, 180f)
+                lineTo(140f, 700f)
+                lineTo(243f, 700f)
+                lineTo(302f, 760f)
+                lineTo(140f, 760f)
+                close()
+            }
+        }.build()
+        return _TrackpadInput3!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TrackpadInput3: ImageVector? = null

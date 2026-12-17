@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Mindfulness: ImageVector
+    get() {
+        if (_Mindfulness != null) {
+            return _Mindfulness!!
+        }
+        _Mindfulness = ImageVector.Builder(
+            name = "Mindfulness",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(240f, 880f)
+                lineTo(240f, 708f)
+                quadTo(183f, 656f, 151.5f, 586.5f)
+                quadTo(120f, 517f, 120f, 440f)
+                quadTo(120f, 290f, 225f, 185f)
+                quadTo(330f, 80f, 480f, 80f)
+                quadTo(605f, 80f, 701.5f, 153.5f)
+                quadTo(798f, 227f, 827f, 345f)
+                lineTo(891f, 600f)
+                lineTo(760f, 600f)
+                lineTo(760f, 800f)
+                lineTo(600f, 800f)
+                lineTo(600f, 880f)
+                lineTo(240f, 880f)
+                close()
+                moveTo(450f, 550f)
+                lineTo(510f, 550f)
+                lineTo(510f, 290f)
+                lineTo(450f, 290f)
+                lineTo(450f, 550f)
+                close()
+                moveTo(570f, 490f)
+                lineTo(630f, 490f)
+                lineTo(630f, 330f)
+                lineTo(570f, 330f)
+                lineTo(570f, 490f)
+                close()
+                moveTo(330f, 470f)
+                lineTo(390f, 470f)
+                lineTo(390f, 330f)
+                lineTo(330f, 330f)
+                lineTo(330f, 470f)
+                close()
+            }
+        }.build()
+        return _Mindfulness!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Mindfulness: ImageVector? = null

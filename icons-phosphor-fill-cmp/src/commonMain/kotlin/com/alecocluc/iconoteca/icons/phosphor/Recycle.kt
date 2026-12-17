@@ -1,0 +1,81 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.Recycle: ImageVector
+    get() {
+        if (_Recycle != null) {
+            return _Recycle!!
+        }
+        _Recycle = ImageVector.Builder(
+            name = "Recycle",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(96f, 208f)
+                arcToRelative(8f, 8f, 0f, false, true, -8f, 8f)
+                horizontalLineTo(40f)
+                arcToRelative(24f, 24f, 0f, false, true, -20.77f, -36f)
+                lineToRelative(28f, -48.3f)
+                lineToRelative(-13.82f, -8f)
+                arcTo(8f, 8f, 0f, false, true, 35.33f, 109f)
+                lineToRelative(32.77f, -8.77f)
+                arcToRelative(8f, 8f, 0f, false, true, 9.8f, 5.66f)
+                lineToRelative(8.79f, 32.77f)
+                arcToRelative(8f, 8f, 0f, false, true, -11.73f, 9f)
+                lineToRelative(-13.88f, -8f)
+                lineTo(33.11f, 188f)
+                arcTo(8f, 8f, 0f, false, false, 40f, 200f)
+                horizontalLineTo(88f)
+                arcTo(8f, 8f, 0f, false, true, 96f, 208f)
+                close()
+                moveTo(128f, 32f)
+                arcToRelative(7.85f, 7.85f, 0f, false, true, 6.92f, 4f)
+                lineToRelative(28f, 48.3f)
+                lineToRelative(-13.82f, 8f)
+                arcTo(8f, 8f, 0f, false, false, 151f, 106.92f)
+                lineToRelative(32.78f, 8.79f)
+                arcToRelative(8.23f, 8.23f, 0f, false, false, 2.07f, 0.27f)
+                arcToRelative(8f, 8f, 0f, false, false, 7.72f, -5.93f)
+                lineToRelative(8.79f, -32.79f)
+                arcToRelative(8f, 8f, 0f, false, false, -11.72f, -9f)
+                lineToRelative(-13.89f, 8f)
+                lineTo(148.77f, 28f)
+                arcToRelative(24f, 24f, 0f, false, false, -41.54f, 0f)
+                lineTo(84.07f, 68f)
+                arcToRelative(8f, 8f, 0f, false, false, 13.85f, 8f)
+                lineToRelative(23.16f, -40f)
+                arcTo(7.85f, 7.85f, 0f, false, true, 128f, 32f)
+                close()
+                moveTo(236.73f, 180f)
+                lineToRelative(-23.14f, -40f)
+                arcToRelative(8f, 8f, 0f, false, false, -13.84f, 8f)
+                lineToRelative(23.14f, 40f)
+                arcTo(8f, 8f, 0f, false, true, 216f, 200f)
+                horizontalLineTo(160f)
+                verticalLineTo(184f)
+                arcToRelative(8f, 8f, 0f, false, false, -13.66f, -5.66f)
+                lineToRelative(-24f, 24f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 11.32f)
+                lineToRelative(24f, 24f)
+                arcTo(8f, 8f, 0f, false, false, 160f, 232f)
+                verticalLineTo(216f)
+                horizontalLineToRelative(56f)
+                arcToRelative(24f, 24f, 0f, false, false, 20.77f, -36f)
+                close()
+            }
+        }.build()
+        return _Recycle!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Recycle: ImageVector? = null

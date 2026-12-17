@@ -1,0 +1,53 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.AssignmentTurnedIn: ImageVector
+    get() {
+        if (_AssignmentTurnedIn != null) {
+            return _AssignmentTurnedIn!!
+        }
+        _AssignmentTurnedIn = ImageVector.Builder(
+            name = "AssignmentTurnedIn",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(21f, 3f)
+                horizontalLineToRelative(-6.18f)
+                curveTo(14.4f, 1.84f, 13.3f, 1f, 12f, 1f)
+                reflectiveCurveToRelative(-2.4f, 0.84f, -2.82f, 2f)
+                horizontalLineTo(3f)
+                verticalLineToRelative(18f)
+                horizontalLineToRelative(18f)
+                verticalLineTo(3f)
+                close()
+                moveToRelative(-9f, 0f)
+                curveToRelative(0.55f, 0f, 1f, 0.45f, 1f, 1f)
+                reflectiveCurveToRelative(-0.45f, 1f, -1f, 1f)
+                reflectiveCurveToRelative(-1f, -0.45f, -1f, -1f)
+                reflectiveCurveToRelative(0.45f, -1f, 1f, -1f)
+                close()
+                moveToRelative(-2f, 14f)
+                lineToRelative(-4f, -4f)
+                lineToRelative(1.41f, -1.41f)
+                lineTo(10f, 14.17f)
+                lineToRelative(6.59f, -6.59f)
+                lineTo(18f, 9f)
+                lineToRelative(-8f, 8f)
+                close()
+            }
+        }.build()
+        return _AssignmentTurnedIn!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AssignmentTurnedIn: ImageVector? = null

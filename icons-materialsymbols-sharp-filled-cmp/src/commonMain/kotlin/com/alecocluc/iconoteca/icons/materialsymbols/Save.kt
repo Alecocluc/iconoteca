@@ -1,0 +1,53 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Save: ImageVector
+    get() {
+        if (_Save != null) {
+            return _Save!!
+        }
+        _Save = ImageVector.Builder(
+            name = "Save",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(840f, 277f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(683f, 120f)
+                lineTo(840f, 277f)
+                close()
+                moveTo(553.5f, 684.74f)
+                quadTo(584f, 654.47f, 584f, 611.24f)
+                quadTo(584f, 568f, 553.74f, 537.5f)
+                quadTo(523.47f, 507f, 480.24f, 507f)
+                quadTo(437f, 507f, 406.5f, 537.26f)
+                quadTo(376f, 567.53f, 376f, 610.76f)
+                quadTo(376f, 654f, 406.26f, 684.5f)
+                quadTo(436.53f, 715f, 479.76f, 715f)
+                quadTo(523f, 715f, 553.5f, 684.74f)
+                close()
+                moveTo(233f, 376f)
+                lineTo(591f, 376f)
+                lineTo(591f, 233f)
+                lineTo(233f, 233f)
+                lineTo(233f, 376f)
+                close()
+            }
+        }.build()
+        return _Save!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Save: ImageVector? = null

@@ -1,0 +1,18 @@
+# Codicons — Microsoft VS Code's icon set. Single variant, 16x16,
+# fill="currentColor", flat `src/icons/*.svg`.
+[pack]
+name        = "codicons"
+receiver    = "Codicons"
+package     = "com.alecocluc.iconoteca.icons.codicons"
+license     = "CC-BY-4.0"
+license_url = "https://github.com/microsoft/vscode-codicons/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/microsoft/vscode-codicons.git"
+ref  = "v0.0.45"
+
+[[variant]]
+id            = ""
+glob          = "src/icons/*.svg"
+default_color = "#000000"

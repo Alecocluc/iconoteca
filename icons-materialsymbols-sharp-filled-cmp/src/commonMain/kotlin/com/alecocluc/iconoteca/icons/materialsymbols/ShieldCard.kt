@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.ShieldCard: ImageVector
+    get() {
+        if (_ShieldCard != null) {
+            return _ShieldCard!!
+        }
+        _ShieldCard = ImageVector.Builder(
+            name = "ShieldCard",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(460f, 880f)
+                lineTo(460f, 540f)
+                lineTo(920f, 540f)
+                lineTo(920f, 880f)
+                lineTo(460f, 880f)
+                close()
+                moveTo(520f, 820f)
+                lineTo(860f, 820f)
+                lineTo(860f, 720f)
+                lineTo(520f, 720f)
+                lineTo(520f, 820f)
+                close()
+                moveTo(520f, 660f)
+                lineTo(860f, 660f)
+                lineTo(860f, 600f)
+                lineTo(520f, 600f)
+                lineTo(520f, 660f)
+                close()
+                moveTo(400f, 850f)
+                quadTo(294f, 794f, 227f, 681f)
+                quadTo(160f, 568f, 160f, 437f)
+                lineTo(160f, 199f)
+                lineTo(480f, 79f)
+                lineTo(800f, 199f)
+                lineTo(800f, 480f)
+                lineTo(400f, 480f)
+                lineTo(400f, 850f)
+                close()
+            }
+        }.build()
+        return _ShieldCard!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ShieldCard: ImageVector? = null

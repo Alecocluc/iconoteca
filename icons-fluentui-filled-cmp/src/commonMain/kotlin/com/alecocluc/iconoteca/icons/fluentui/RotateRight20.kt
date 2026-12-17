@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.RotateRight20: ImageVector
+    get() {
+        if (_RotateRight20 != null) {
+            return _RotateRight20!!
+        }
+        _RotateRight20 = ImageVector.Builder(
+            name = "RotateRight20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(7.61f, 12f)
+                curveToRelative(0.3f, 0f, 0.54f, -0.23f, 0.54f, -0.52f)
+                arcToRelative(0.53f, 0.53f, 0f, false, false, -0.54f, -0.52f)
+                horizontalLineToRelative(-0.35f)
+                curveToRelative(-1.77f, 0f, -3.2f, -1.08f, -3.2f, -2.42f)
+                curveToRelative(0f, -1.3f, 1.35f, -2.36f, 3.04f, -2.42f)
+                horizontalLineToRelative(5.08f)
+                lineTo(10.96f, 7.3f)
+                curveToRelative(-0.2f, 0.2f, -0.2f, 0.53f, 0f, 0.73f)
+                curveToRelative(0.2f, 0.18f, 0.49f, 0.2f, 0.7f, 0.05f)
+                lineToRelative(0.06f, -0.05f)
+                lineToRelative(2.12f, -2.08f)
+                curveToRelative(0.21f, -0.2f, 0.21f, -0.53f, 0f, -0.73f)
+                lineToRelative(-2.12f, -2.08f)
+                lineToRelative(-0.06f, -0.05f)
+                arcToRelative(0.54f, 0.54f, 0f, false, false, -0.7f, 0.05f)
+                curveToRelative(-0.2f, 0.2f, -0.2f, 0.53f, 0f, 0.74f)
+                lineToRelative(1.22f, 1.19f)
+                horizontalLineTo(7.26f)
+                curveTo(4.9f, 5.08f, 3f, 6.63f, 3f, 8.54f)
+                reflectiveCurveTo(4.9f, 12f, 7.26f, 12f)
+                horizontalLineToRelative(0.35f)
+                close()
+                moveToRelative(9f, -3f)
+                curveToRelative(0.21f, 0f, 0.39f, 0.17f, 0.39f, 0.38f)
+                verticalLineToRelative(6.87f)
+                curveToRelative(0f, 0.41f, -0.36f, 0.75f, -0.8f, 0.75f)
+                horizontalLineTo(3.4f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.35f, -0.19f)
+                arcToRelative(0.37f, 0.37f, 0f, false, true, 0.15f, -0.51f)
+                lineToRelative(13.2f, -7.25f)
+                arcToRelative(0.41f, 0.41f, 0f, false, true, 0.2f, -0.05f)
+                close()
+            }
+        }.build()
+        return _RotateRight20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RotateRight20: ImageVector? = null

@@ -1,0 +1,66 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Outlined.BatteryAndroidPlus: ImageVector
+    get() {
+        if (_BatteryAndroidPlus != null) {
+            return _BatteryAndroidPlus!!
+        }
+        _BatteryAndroidPlus = ImageVector.Builder(
+            name = "BatteryAndroidPlus",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(100f, 660f)
+                lineTo(100f, 300f)
+                lineTo(100f, 660f)
+                close()
+                moveTo(130f, 720f)
+                quadTo(92.5f, 720f, 66.25f, 693.75f)
+                quadTo(40f, 667.5f, 40f, 630f)
+                lineTo(40f, 330f)
+                quadTo(40f, 292.5f, 66.25f, 266.25f)
+                quadTo(92.5f, 240f, 130f, 240f)
+                lineTo(670f, 240f)
+                lineTo(670f, 300f)
+                lineTo(130f, 300f)
+                quadTo(117.25f, 300f, 108.63f, 308.62f)
+                quadTo(100f, 317.25f, 100f, 330f)
+                lineTo(100f, 630f)
+                quadTo(100f, 642.75f, 108.63f, 651.37f)
+                quadTo(117.25f, 660f, 130f, 660f)
+                lineTo(670f, 660f)
+                lineTo(670f, 720f)
+                lineTo(130f, 720f)
+                close()
+                moveTo(730f, 630f)
+                lineTo(730f, 510f)
+                lineTo(610f, 510f)
+                lineTo(610f, 450f)
+                lineTo(730f, 450f)
+                lineTo(730f, 330f)
+                lineTo(790f, 330f)
+                lineTo(790f, 450f)
+                lineTo(910f, 450f)
+                lineTo(910f, 510f)
+                lineTo(790f, 510f)
+                lineTo(790f, 630f)
+                lineTo(730f, 630f)
+                close()
+            }
+        }.build()
+        return _BatteryAndroidPlus!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BatteryAndroidPlus: ImageVector? = null

@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.BatteryCharging202: ImageVector
+    get() {
+        if (_BatteryCharging202 != null) {
+            return _BatteryCharging202!!
+        }
+        _BatteryCharging202 = ImageVector.Builder(
+            name = "BatteryCharging202",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(90f, 670f)
+                lineTo(90f, 290f)
+                lineTo(629f, 290f)
+                lineTo(581f, 350f)
+                lineTo(230f, 350f)
+                lineTo(230f, 610f)
+                lineTo(588f, 610f)
+                lineTo(577f, 670f)
+                lineTo(90f, 670f)
+                close()
+                moveTo(679f, 670f)
+                lineTo(707f, 510f)
+                lineTo(581f, 510f)
+                lineTo(757f, 290f)
+                lineTo(761f, 290f)
+                lineTo(733f, 450f)
+                lineTo(859f, 450f)
+                lineTo(683f, 670f)
+                lineTo(679f, 670f)
+                close()
+            }
+        }.build()
+        return _BatteryCharging202!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BatteryCharging202: ImageVector? = null

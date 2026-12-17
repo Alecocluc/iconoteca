@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.BluetoothConnected24: ImageVector
+    get() {
+        if (_BluetoothConnected24 != null) {
+            return _BluetoothConnected24!!
+        }
+        _BluetoothConnected24 = ImageVector.Builder(
+            name = "BluetoothConnected24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(11.62f, 2.08f)
+                arcToRelative(1f, 1f, 0f, false, true, 1.09f, 0.21f)
+                lineToRelative(5f, 5f)
+                arcToRelative(1f, 1f, 0f, false, true, -0.09f, 1.5f)
+                lineTo(13.6f, 12f)
+                lineToRelative(4.02f, 3.22f)
+                arcToRelative(1f, 1f, 0f, false, true, 0.09f, 1.49f)
+                lineToRelative(-5f, 5f)
+                arcTo(1f, 1f, 0f, false, true, 11f, 21f)
+                verticalLineToRelative(-6.92f)
+                lineToRelative(-3.38f, 2.7f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.24f, -1.56f)
+                lineTo(10.4f, 12f)
+                lineTo(6.38f, 8.78f)
+                arcToRelative(1f, 1f, 0f, false, true, 1.24f, -1.56f)
+                lineTo(11f, 9.92f)
+                verticalLineTo(3f)
+                arcToRelative(1f, 1f, 0f, false, true, 0.62f, -0.92f)
+                close()
+                moveToRelative(1.38f, 12f)
+                verticalLineToRelative(4.5f)
+                lineToRelative(2.5f, -2.5f)
+                lineToRelative(-2.5f, -2f)
+                close()
+                moveToRelative(0f, -4.16f)
+                lineToRelative(2.5f, -2f)
+                lineToRelative(-2.5f, -2.5f)
+                verticalLineToRelative(4.5f)
+                close()
+                moveTo(20f, 12f)
+                arcToRelative(1f, 1f, 0f, true, true, -2f, 0f)
+                arcToRelative(1f, 1f, 0f, false, true, 2f, 0f)
+                close()
+                moveTo(5f, 13f)
+                arcToRelative(1f, 1f, 0f, true, false, 0f, -2f)
+                arcToRelative(1f, 1f, 0f, false, false, 0f, 2f)
+                close()
+            }
+        }.build()
+        return _BluetoothConnected24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BluetoothConnected24: ImageVector? = null

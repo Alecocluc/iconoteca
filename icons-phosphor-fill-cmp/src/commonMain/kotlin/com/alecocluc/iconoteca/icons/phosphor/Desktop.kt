@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.Desktop: ImageVector
+    get() {
+        if (_Desktop != null) {
+            return _Desktop!!
+        }
+        _Desktop = ImageVector.Builder(
+            name = "Desktop",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(208f, 40f)
+                horizontalLineTo(48f)
+                arcTo(24f, 24f, 0f, false, false, 24f, 64f)
+                verticalLineTo(176f)
+                arcToRelative(24f, 24f, 0f, false, false, 24f, 24f)
+                horizontalLineToRelative(72f)
+                verticalLineToRelative(16f)
+                horizontalLineTo(96f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 16f)
+                horizontalLineToRelative(64f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, -16f)
+                horizontalLineTo(136f)
+                verticalLineTo(200f)
+                horizontalLineToRelative(72f)
+                arcToRelative(24f, 24f, 0f, false, false, 24f, -24f)
+                verticalLineTo(64f)
+                arcTo(24f, 24f, 0f, false, false, 208f, 40f)
+                close()
+                moveToRelative(0f, 144f)
+                horizontalLineTo(48f)
+                arcToRelative(8f, 8f, 0f, false, true, -8f, -8f)
+                verticalLineTo(160f)
+                horizontalLineTo(216f)
+                verticalLineToRelative(16f)
+                arcTo(8f, 8f, 0f, false, true, 208f, 184f)
+                close()
+            }
+        }.build()
+        return _Desktop!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Desktop: ImageVector? = null

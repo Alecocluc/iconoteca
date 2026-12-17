@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.Shapes: ImageVector
+    get() {
+        if (_Shapes != null) {
+            return _Shapes!!
+        }
+        _Shapes = ImageVector.Builder(
+            name = "Shapes",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(600f, 600f)
+                close()
+                moveTo(320f, 698f)
+                quadTo(330f, 700f, 339.5f, 700f)
+                lineTo(360f, 700f)
+                quadTo(365.5f, 700f, 370.25f, 699.75f)
+                quadTo(375f, 699.5f, 380f, 699f)
+                lineTo(380f, 820f)
+                lineTo(820f, 820f)
+                lineTo(820f, 380f)
+                lineTo(699f, 380f)
+                quadTo(699.5f, 375f, 699.75f, 370.25f)
+                quadTo(700f, 365.5f, 700f, 360f)
+                lineTo(700f, 339.5f)
+                quadTo(700f, 330f, 698f, 320f)
+                lineTo(880f, 320f)
+                lineTo(880f, 880f)
+                lineTo(320f, 880f)
+                lineTo(320f, 698f)
+                close()
+                moveTo(161.5f, 558.5f)
+                quadTo(80f, 477f, 80f, 360f)
+                quadTo(80f, 243f, 161.5f, 161.5f)
+                quadTo(243f, 80f, 360f, 80f)
+                quadTo(477f, 80f, 558.5f, 161.5f)
+                quadTo(640f, 243f, 640f, 360f)
+                quadTo(640f, 477f, 558.5f, 558.5f)
+                quadTo(477f, 640f, 360f, 640f)
+                quadTo(243f, 640f, 161.5f, 558.5f)
+                close()
+                moveTo(515.5f, 515.71f)
+                quadTo(580f, 451.42f, 580f, 360.21f)
+                quadTo(580f, 269f, 515.71f, 204.5f)
+                quadTo(451.42f, 140f, 360.21f, 140f)
+                quadTo(269f, 140f, 204.5f, 204.29f)
+                quadTo(140f, 268.58f, 140f, 359.79f)
+                quadTo(140f, 451f, 204.29f, 515.5f)
+                quadTo(268.58f, 580f, 359.79f, 580f)
+                quadTo(451f, 580f, 515.5f, 515.71f)
+                close()
+                moveTo(360f, 360f)
+                close()
+            }
+        }.build()
+        return _Shapes!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Shapes: ImageVector? = null

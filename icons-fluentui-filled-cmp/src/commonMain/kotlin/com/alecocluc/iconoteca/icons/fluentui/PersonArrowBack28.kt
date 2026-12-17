@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PersonArrowBack28: ImageVector
+    get() {
+        if (_PersonArrowBack28 != null) {
+            return _PersonArrowBack28!!
+        }
+        _PersonArrowBack28 = ImageVector.Builder(
+            name = "PersonArrowBack28",
+            defaultWidth = 28.dp,
+            defaultHeight = 28.dp,
+            viewportWidth = 28f,
+            viewportHeight = 28f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13f, 20.5f)
+                curveToRelative(0f, 2.03f, 0.8f, 3.87f, 2.11f, 5.22f)
+                curveToRelative(-0.97f, 0.18f, -2f, 0.28f, -3.11f, 0.28f)
+                curveToRelative(-5.79f, 0f, -10f, -2.57f, -10f, -6.29f)
+                verticalLineTo(19f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                horizontalLineToRelative(9.5f)
+                arcToRelative(7.47f, 7.47f, 0f, false, false, -1.5f, 4.5f)
+                close()
+                moveTo(12f, 2f)
+                arcToRelative(6f, 6f, 0f, true, true, 0f, 12f)
+                arcToRelative(6f, 6f, 0f, false, true, 0f, -12f)
+                close()
+                moveToRelative(15f, 18.5f)
+                arcToRelative(6.5f, 6.5f, 0f, true, true, -13f, 0f)
+                arcToRelative(6.5f, 6.5f, 0f, false, true, 13f, 0f)
+                close()
+                moveToRelative(-8.15f, -2.65f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.7f, -0.7f)
+                lineToRelative(-2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0f, 0.7f)
+                lineToRelative(2f, 2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.7f, -0.7f)
+                lineTo(17.71f, 20f)
+                horizontalLineToRelative(2.54f)
+                arcTo(2.75f, 2.75f, 0f, false, true, 23f, 22.75f)
+                verticalLineTo(23f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 1f, 0f)
+                verticalLineToRelative(-0.25f)
+                arcTo(3.75f, 3.75f, 0f, false, false, 20.25f, 19f)
+                horizontalLineToRelative(-2.54f)
+                lineToRelative(1.14f, -1.15f)
+                close()
+            }
+        }.build()
+        return _PersonArrowBack28!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PersonArrowBack28: ImageVector? = null

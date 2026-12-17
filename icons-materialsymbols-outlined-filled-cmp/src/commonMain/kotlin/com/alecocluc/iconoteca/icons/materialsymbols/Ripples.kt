@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.Ripples: ImageVector
+    get() {
+        if (_Ripples != null) {
+            return _Ripples!!
+        }
+        _Ripples = ImageVector.Builder(
+            name = "Ripples",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(180f, 840f)
+                quadTo(156f, 840f, 138f, 822f)
+                quadTo(120f, 804f, 120f, 780f)
+                lineTo(120f, 180f)
+                quadTo(120f, 156f, 138f, 138f)
+                quadTo(156f, 120f, 180f, 120f)
+                lineTo(780f, 120f)
+                quadTo(804f, 120f, 822f, 138f)
+                quadTo(840f, 156f, 840f, 180f)
+                lineTo(840f, 780f)
+                quadTo(840f, 804f, 822f, 822f)
+                quadTo(804f, 840f, 780f, 840f)
+                lineTo(180f, 840f)
+                close()
+                moveTo(686f, 434f)
+                quadTo(711f, 434f, 735f, 428f)
+                quadTo(759f, 422f, 780f, 409f)
+                lineTo(780f, 180f)
+                lineTo(549f, 180f)
+                quadTo(536f, 201f, 530f, 224.5f)
+                quadTo(524f, 248f, 524f, 272f)
+                quadTo(524f, 339f, 571.5f, 386.5f)
+                quadTo(619f, 434f, 686f, 434f)
+                close()
+            }
+        }.build()
+        return _Ripples!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Ripples: ImageVector? = null

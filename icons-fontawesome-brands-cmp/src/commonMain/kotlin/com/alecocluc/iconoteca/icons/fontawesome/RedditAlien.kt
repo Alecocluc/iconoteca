@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.RedditAlien: ImageVector
+    get() {
+        if (_RedditAlien != null) {
+            return _RedditAlien!!
+        }
+        _RedditAlien = ImageVector.Builder(
+            name = "RedditAlien",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(373f, 138.6f)
+                curveToRelative(-25.2f, 0f, -46.3f, -17.5f, -51.9f, -41f)
+                curveToRelative(-30.6f, 4.3f, -54.2f, 30.7f, -54.2f, 62.4f)
+                lineToRelative(0f, 0.2f)
+                curveToRelative(47.4f, 1.8f, 90.6f, 15.1f, 124.9f, 36.3f)
+                curveToRelative(12.6f, -9.7f, 28.4f, -15.5f, 45.5f, -15.5f)
+                curveToRelative(41.3f, 0f, 74.7f, 33.4f, 74.7f, 74.7f)
+                curveToRelative(0f, 29.8f, -17.4f, 55.5f, -42.7f, 67.5f)
+                curveToRelative(-2.4f, 86.8f, -97f, 156.6f, -213.2f, 156.6f)
+                reflectiveCurveTo(45.5f, 410.1f, 43f, 323.4f)
+                curveToRelative(-25.4f, -11.9f, -43f, -37.7f, -43f, -67.7f)
+                curveToRelative(0f, -41.3f, 33.4f, -74.7f, 74.7f, -74.7f)
+                curveToRelative(17.2f, 0f, 33f, 5.8f, 45.7f, 15.6f)
+                curveToRelative(34f, -21.1f, 76.8f, -34.4f, 123.7f, -36.4f)
+                lineToRelative(0f, -0.3f)
+                curveToRelative(0f, -44.3f, 33.7f, -80.9f, 76.8f, -85.5f)
+                curveToRelative(4.9f, -24.2f, 26.3f, -42.4f, 52.1f, -42.4f)
+                curveToRelative(29.4f, 0f, 53.3f, 23.9f, 53.3f, 53.3f)
+                reflectiveCurveToRelative(-23.9f, 53.3f, -53.3f, 53.3f)
+                close()
+                moveTo(157.5f, 255.3f)
+                curveToRelative(-20.9f, 0f, -38.9f, 20.8f, -40.2f, 47.9f)
+                reflectiveCurveToRelative(17.1f, 38.1f, 38f, 38.1f)
+                reflectiveCurveToRelative(36.6f, -9.8f, 37.8f, -36.9f)
+                reflectiveCurveToRelative(-14.7f, -49.1f, -35.7f, -49.1f)
+                lineToRelative(0.1f, 0f)
+                close()
+                moveTo(395f, 303.1f)
+                curveToRelative(-1.2f, -27.1f, -19.2f, -47.9f, -40.2f, -47.9f)
+                reflectiveCurveToRelative(-36.9f, 22f, -35.7f, 49.1f)
+                reflectiveCurveToRelative(16.9f, 36.9f, 37.8f, 36.9f)
+                reflectiveCurveToRelative(39.3f, -11f, 38f, -38.1f)
+                lineToRelative(0.1f, 0f)
+                close()
+                moveToRelative(-60.1f, 70.8f)
+                curveToRelative(1.5f, -3.6f, -1f, -7.7f, -4.9f, -8.1f)
+                curveToRelative(-23f, -2.3f, -47.9f, -3.6f, -73.8f, -3.6f)
+                reflectiveCurveToRelative(-50.8f, 1.3f, -73.8f, 3.6f)
+                curveToRelative(-3.9f, 0.4f, -6.4f, 4.5f, -4.9f, 8.1f)
+                curveToRelative(12.9f, 30.8f, 43.3f, 52.4f, 78.7f, 52.4f)
+                reflectiveCurveToRelative(65.8f, -21.6f, 78.7f, -52.4f)
+                close()
+            }
+        }.build()
+        return _RedditAlien!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RedditAlien: ImageVector? = null

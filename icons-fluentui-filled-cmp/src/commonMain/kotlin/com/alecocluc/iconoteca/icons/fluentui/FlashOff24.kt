@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.FlashOff24: ImageVector
+    get() {
+        if (_FlashOff24 != null) {
+            return _FlashOff24!!
+        }
+        _FlashOff24 = ImageVector.Builder(
+            name = "FlashOff24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveToRelative(14.44f, 15.5f)
+                lineToRelative(6.28f, 6.28f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 1.06f, -1.06f)
+                lineTo(3.28f, 2.22f)
+                arcToRelative(0.75f, 0.75f, 0f, true, false, -1.06f, 1.06f)
+                lineTo(5.94f, 7f)
+                lineTo(4.1f, 12.15f)
+                arcToRelative(1.75f, 1.75f, 0f, false, false, 1.64f, 2.34f)
+                horizontalLineToRelative(1.57f)
+                lineToRelative(-1.27f, 5.67f)
+                curveToRelative(-0.33f, 1.48f, 1.5f, 2.46f, 2.55f, 1.38f)
+                lineToRelative(5.85f, -6.04f)
+                close()
+                moveToRelative(5.2f, -5.38f)
+                lineToRelative(-3.12f, 3.22f)
+                lineToRelative(-9.47f, -9.47f)
+                lineToRelative(0.37f, -1.04f)
+                curveTo(7.6f, 2.33f, 8.07f, 2f, 8.6f, 2f)
+                horizontalLineToRelative(6.46f)
+                curveToRelative(0.85f, 0f, 1.45f, 0.84f, 1.18f, 1.65f)
+                lineTo(14.8f, 8f)
+                horizontalLineToRelative(3.96f)
+                curveToRelative(1.1f, 0f, 1.66f, 1.33f, 0.9f, 2.12f)
+                close()
+            }
+        }.build()
+        return _FlashOff24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FlashOff24: ImageVector? = null

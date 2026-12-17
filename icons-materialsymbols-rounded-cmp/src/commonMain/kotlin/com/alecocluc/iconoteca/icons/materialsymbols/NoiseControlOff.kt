@@ -1,0 +1,148 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.NoiseControlOff: ImageVector
+    get() {
+        if (_NoiseControlOff != null) {
+            return _NoiseControlOff!!
+        }
+        _NoiseControlOff = ImageVector.Builder(
+            name = "NoiseControlOff",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(377f, 867f)
+                quadTo(330f, 854f, 288f, 831f)
+                quadTo(276f, 824f, 272f, 811f)
+                quadTo(268f, 798f, 275f, 787f)
+                quadTo(282f, 776f, 294.5f, 774.5f)
+                quadTo(307f, 773f, 319f, 779f)
+                quadTo(355f, 799f, 395.5f, 809.5f)
+                quadTo(436f, 820f, 480f, 820f)
+                quadTo(524f, 820f, 564.5f, 809.5f)
+                quadTo(605f, 799f, 641f, 779f)
+                quadTo(653f, 773f, 666f, 775f)
+                quadTo(679f, 777f, 686f, 788f)
+                quadTo(693f, 799f, 688.5f, 811.5f)
+                quadTo(684f, 824f, 672f, 831f)
+                quadTo(630f, 854f, 583f, 867f)
+                quadTo(536f, 880f, 480f, 880f)
+                quadTo(424f, 880f, 377f, 867f)
+                close()
+                moveTo(150.5f, 565f)
+                quadTo(161f, 606f, 181f, 642f)
+                quadTo(188f, 654f, 186f, 666.5f)
+                quadTo(184f, 679f, 173f, 686f)
+                quadTo(162f, 693f, 149f, 688.5f)
+                quadTo(136f, 684f, 129f, 672f)
+                quadTo(106f, 630f, 93f, 583f)
+                quadTo(80f, 536f, 80f, 480f)
+                quadTo(80f, 424f, 93f, 377f)
+                quadTo(106f, 330f, 129f, 288f)
+                quadTo(136f, 276f, 148.5f, 271.5f)
+                quadTo(161f, 267f, 172f, 274f)
+                quadTo(183f, 281f, 185f, 294f)
+                quadTo(187f, 307f, 181f, 319f)
+                quadTo(161f, 355f, 150.5f, 395.5f)
+                quadTo(140f, 436f, 140f, 480f)
+                quadTo(140f, 524f, 150.5f, 565f)
+                close()
+                moveTo(820f, 480f)
+                quadTo(820f, 435f, 809.5f, 394.5f)
+                quadTo(799f, 354f, 779f, 318f)
+                quadTo(773f, 306f, 775f, 293.5f)
+                quadTo(777f, 281f, 788f, 274f)
+                quadTo(799f, 267f, 811.5f, 271.5f)
+                quadTo(824f, 276f, 831f, 288f)
+                quadTo(854f, 330f, 867f, 377f)
+                quadTo(880f, 424f, 880f, 480f)
+                quadTo(880f, 536f, 867f, 583f)
+                quadTo(854f, 630f, 831f, 672f)
+                quadTo(824f, 684f, 811.5f, 688.5f)
+                quadTo(799f, 693f, 788f, 686f)
+                quadTo(777f, 679f, 775f, 666f)
+                quadTo(773f, 653f, 779f, 641f)
+                quadTo(799f, 605f, 809.5f, 564.5f)
+                quadTo(820f, 524f, 820f, 480f)
+                close()
+                moveTo(480f, 140f)
+                quadTo(436f, 140f, 395.5f, 150.5f)
+                quadTo(355f, 161f, 319f, 181f)
+                quadTo(307f, 187f, 294f, 185f)
+                quadTo(281f, 183f, 274f, 172f)
+                quadTo(267f, 161f, 271.5f, 148.5f)
+                quadTo(276f, 136f, 288f, 129f)
+                quadTo(330f, 106f, 377f, 93f)
+                quadTo(424f, 80f, 480f, 80f)
+                quadTo(536f, 80f, 583f, 93f)
+                quadTo(630f, 106f, 672f, 129f)
+                quadTo(684f, 136f, 688.5f, 148.5f)
+                quadTo(693f, 161f, 686f, 172f)
+                quadTo(679f, 183f, 666.5f, 185f)
+                quadTo(654f, 187f, 642f, 181f)
+                quadTo(606f, 161f, 565.5f, 150.5f)
+                quadTo(525f, 140f, 480f, 140f)
+                close()
+                moveTo(519f, 710f)
+                quadTo(483f, 710f, 454.5f, 687.5f)
+                quadTo(426f, 665f, 413f, 630f)
+                quadTo(410f, 621f, 406f, 613f)
+                quadTo(402f, 605f, 395f, 598f)
+                lineTo(345f, 547f)
+                quadTo(320f, 522f, 305f, 489.5f)
+                quadTo(290f, 457f, 290f, 422f)
+                quadTo(290f, 350f, 339.5f, 300f)
+                quadTo(389f, 250f, 460f, 250f)
+                quadTo(509f, 250f, 550.5f, 275.5f)
+                quadTo(592f, 301f, 613f, 346f)
+                quadTo(621f, 361f, 612f, 375.5f)
+                quadTo(603f, 390f, 586f, 390f)
+                quadTo(577f, 390f, 570f, 385f)
+                quadTo(563f, 380f, 559f, 372f)
+                quadTo(545f, 343f, 518.5f, 326.5f)
+                quadTo(492f, 310f, 460f, 310f)
+                quadTo(414f, 310f, 382f, 342f)
+                quadTo(350f, 374f, 350f, 420f)
+                quadTo(350f, 443f, 358.5f, 464f)
+                quadTo(367f, 485f, 383f, 501f)
+                lineTo(438f, 555f)
+                quadTo(451f, 568f, 459f, 583.5f)
+                quadTo(467f, 599f, 473f, 616f)
+                quadTo(478f, 631f, 491f, 640.5f)
+                quadTo(504f, 650f, 520f, 650f)
+                quadTo(534f, 650f, 545.5f, 642.5f)
+                quadTo(557f, 635f, 564f, 623f)
+                quadTo(567f, 616f, 574f, 613f)
+                quadTo(581f, 610f, 589f, 610f)
+                quadTo(606f, 610f, 615f, 624.5f)
+                quadTo(624f, 639f, 616f, 653f)
+                quadTo(602f, 680f, 575.5f, 695f)
+                quadTo(549f, 710f, 519f, 710f)
+                close()
+                moveTo(575.5f, 535.5f)
+                quadTo(590f, 521f, 590f, 500f)
+                quadTo(590f, 479f, 575.5f, 464.5f)
+                quadTo(561f, 450f, 540f, 450f)
+                quadTo(519f, 450f, 504.5f, 464.5f)
+                quadTo(490f, 479f, 490f, 500f)
+                quadTo(490f, 521f, 504.5f, 535.5f)
+                quadTo(519f, 550f, 540f, 550f)
+                quadTo(561f, 550f, 575.5f, 535.5f)
+                close()
+            }
+        }.build()
+        return _NoiseControlOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _NoiseControlOff: ImageVector? = null

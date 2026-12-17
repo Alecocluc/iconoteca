@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.BedroomBaby: ImageVector
+    get() {
+        if (_BedroomBaby != null) {
+            return _BedroomBaby!!
+        }
+        _BedroomBaby = ImageVector.Builder(
+            name = "BedroomBaby",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(482f, 741f)
+                quadTo(566f, 741f, 644.5f, 709f)
+                quadTo(723f, 677f, 780f, 620f)
+                lineTo(735f, 580f)
+                quadTo(726f, 589f, 712f, 599.5f)
+                quadTo(698f, 610f, 685f, 617f)
+                lineTo(644f, 541f)
+                lineTo(644f, 438f)
+                lineTo(692f, 438f)
+                lineTo(692f, 404f)
+                lineTo(451f, 404f)
+                lineTo(374f, 272f)
+                lineTo(247f, 272f)
+                lineTo(282f, 297f)
+                lineTo(213f, 370f)
+                lineTo(247f, 405f)
+                lineTo(316f, 357f)
+                lineTo(316f, 541f)
+                lineTo(276f, 617f)
+                quadTo(263f, 610f, 248.5f, 599.5f)
+                quadTo(234f, 589f, 225f, 580f)
+                lineTo(180f, 620f)
+                quadTo(237f, 677f, 318f, 709f)
+                quadTo(399f, 741f, 482f, 741f)
+                close()
+                moveTo(482f, 682f)
+                quadTo(442f, 682f, 400f, 671.5f)
+                quadTo(358f, 661f, 316f, 642f)
+                lineTo(362f, 566f)
+                quadTo(393f, 578f, 422f, 584f)
+                quadTo(451f, 590f, 480f, 590f)
+                quadTo(509f, 590f, 538f, 584f)
+                quadTo(567f, 578f, 598f, 566f)
+                lineTo(644f, 642f)
+                quadTo(602f, 660f, 562.5f, 671f)
+                quadTo(523f, 682f, 482f, 682f)
+                close()
+                moveTo(80f, 880f)
+                lineTo(80f, 80f)
+                lineTo(880f, 80f)
+                lineTo(880f, 880f)
+                lineTo(80f, 880f)
+                close()
+            }
+        }.build()
+        return _BedroomBaby!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BedroomBaby: ImageVector? = null

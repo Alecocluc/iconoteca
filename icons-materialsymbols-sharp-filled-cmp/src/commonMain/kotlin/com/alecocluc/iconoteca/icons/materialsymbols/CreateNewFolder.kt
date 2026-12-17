@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.CreateNewFolder: ImageVector
+    get() {
+        if (_CreateNewFolder != null) {
+            return _CreateNewFolder!!
+        }
+        _CreateNewFolder = ImageVector.Builder(
+            name = "CreateNewFolder",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 800f)
+                lineTo(80f, 160f)
+                lineTo(421f, 160f)
+                lineTo(481f, 220f)
+                lineTo(880f, 220f)
+                lineTo(880f, 800f)
+                lineTo(80f, 800f)
+                close()
+                moveTo(550f, 640f)
+                lineTo(610f, 640f)
+                lineTo(610f, 550f)
+                lineTo(700f, 550f)
+                lineTo(700f, 490f)
+                lineTo(610f, 490f)
+                lineTo(610f, 400f)
+                lineTo(550f, 400f)
+                lineTo(550f, 490f)
+                lineTo(460f, 490f)
+                lineTo(460f, 550f)
+                lineTo(550f, 550f)
+                lineTo(550f, 640f)
+                close()
+            }
+        }.build()
+        return _CreateNewFolder!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CreateNewFolder: ImageVector? = null

@@ -1,0 +1,36 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.LineFlowDiagonalUpRight32: ImageVector
+    get() {
+        if (_LineFlowDiagonalUpRight32 != null) {
+            return _LineFlowDiagonalUpRight32!!
+        }
+        _LineFlowDiagonalUpRight32 = ImageVector.Builder(
+            name = "LineFlowDiagonalUpRight32",
+            defaultWidth = 32.dp,
+            defaultHeight = 32.dp,
+            viewportWidth = 32f,
+            viewportHeight = 32f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(26.7f, 6.7f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.4f, -1.4f)
+                lineTo(11.61f, 18.96f)
+                arcToRelative(5.5f, 5.5f, 0f, true, false, 1.41f, 1.41f)
+                lineTo(26.71f, 6.71f)
+                close()
+            }
+        }.build()
+        return _LineFlowDiagonalUpRight32!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LineFlowDiagonalUpRight32: ImageVector? = null

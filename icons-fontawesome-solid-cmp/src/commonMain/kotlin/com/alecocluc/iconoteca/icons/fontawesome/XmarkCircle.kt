@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.XmarkCircle: ImageVector
+    get() {
+        if (_XmarkCircle != null) {
+            return _XmarkCircle!!
+        }
+        _XmarkCircle = ImageVector.Builder(
+            name = "XmarkCircle",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(256f, 512f)
+                arcToRelative(256f, 256f, 0f, true, false, 0f, -512f)
+                arcToRelative(256f, 256f, 0f, true, false, 0f, 512f)
+                close()
+                moveTo(167f, 167f)
+                curveToRelative(9.4f, -9.4f, 24.6f, -9.4f, 33.9f, 0f)
+                lineToRelative(55f, 55f)
+                lineToRelative(55f, -55f)
+                curveToRelative(9.4f, -9.4f, 24.6f, -9.4f, 33.9f, 0f)
+                reflectiveCurveToRelative(9.4f, 24.6f, 0f, 33.9f)
+                lineToRelative(-55f, 55f)
+                lineToRelative(55f, 55f)
+                curveToRelative(9.4f, 9.4f, 9.4f, 24.6f, 0f, 33.9f)
+                reflectiveCurveToRelative(-24.6f, 9.4f, -33.9f, 0f)
+                lineToRelative(-55f, -55f)
+                lineToRelative(-55f, 55f)
+                curveToRelative(-9.4f, 9.4f, -24.6f, 9.4f, -33.9f, 0f)
+                reflectiveCurveToRelative(-9.4f, -24.6f, 0f, -33.9f)
+                lineToRelative(55f, -55f)
+                lineToRelative(-55f, -55f)
+                curveToRelative(-9.4f, -9.4f, -9.4f, -24.6f, 0f, -33.9f)
+                close()
+            }
+        }.build()
+        return _XmarkCircle!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _XmarkCircle: ImageVector? = null

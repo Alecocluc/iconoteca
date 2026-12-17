@@ -1,0 +1,1310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("theme");
+        } catch (err) {}
+        var theme =
+          stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <title>Iconoteca Preview</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7fb;
+        --panel: #ffffff;
+        --text: #161b26;
+        --muted: #667085;
+        --line: #e3e8ef;
+        --soft: #eef1f6;
+        --accent: #0d9488;
+        --accent-strong: #0b6b62;
+        --accent-soft: #d9f4ee;
+        --danger: #b42318;
+        --danger-soft: #fee4e2;
+        --danger-strong: #7a271a;
+        --checker-a: #eef1f6;
+        --checker-b: #ffffff;
+        --header-bg: rgba(246, 247, 251, 0.86);
+        --scrim: rgba(15, 20, 32, 0.45);
+        --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+        --shadow-md: 0 14px 32px rgba(16, 24, 40, 0.16);
+        --focus-ring: 0 0 0 3px var(--accent-soft);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #0b0f16;
+        --panel: #131a25;
+        --text: #e7ebf3;
+        --muted: #8b96ab;
+        --line: #232b3b;
+        --soft: #1a212e;
+        --accent: #2dd4bf;
+        --accent-strong: #5eead4;
+        --accent-soft: rgba(45, 212, 191, 0.16);
+        --danger: #f87171;
+        --danger-soft: rgba(248, 113, 113, 0.14);
+        --danger-strong: #fecaca;
+        --checker-a: #1a212e;
+        --checker-b: #131a25;
+        --header-bg: rgba(11, 15, 22, 0.82);
+        --scrim: rgba(0, 0, 0, 0.6);
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 18px 40px rgba(0, 0, 0, 0.55);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        background: var(--bg);
+        color: var(--text);
+        transition: background-color 200ms ease, color 200ms ease;
+      }
+
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible,
+      .icon-card:focus-visible {
+        outline: none;
+        border-color: var(--accent);
+        box-shadow: var(--focus-ring);
+      }
+
+      .app {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        min-height: 100vh;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        border-bottom: 1px solid var(--line);
+        background: var(--header-bg);
+        backdrop-filter: blur(14px);
+        transition: background-color 200ms ease, border-color 200ms ease;
+      }
+
+      .topbar {
+        display: grid;
+        grid-template-columns: minmax(180px, 1fr) minmax(260px, 480px) auto;
+        gap: 14px;
+        align-items: center;
+        padding: 14px 18px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 760;
+        letter-spacing: -0.01em;
+      }
+
+      .meta {
+        margin-top: 3px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .search {
+        width: 100%;
+        height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: var(--panel);
+        color: var(--text);
+        padding: 0 13px;
+        outline: none;
+        transition: background-color 200ms ease, border-color 160ms ease, box-shadow 160ms ease;
+      }
+
+      .search:focus {
+        border-color: var(--accent);
+        box-shadow: var(--focus-ring);
+      }
+
+      .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-self: end;
+      }
+
+      .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        flex: 0 0 auto;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: var(--panel);
+        color: var(--text);
+        cursor: pointer;
+        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+      }
+
+      .theme-toggle:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .theme-toggle:active {
+        transform: scale(0.92);
+      }
+
+      .theme-toggle svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .theme-toggle .icon-sun {
+        display: none;
+      }
+
+      :root[data-theme="dark"] .theme-toggle .icon-moon {
+        display: none;
+      }
+
+      :root[data-theme="dark"] .theme-toggle .icon-sun {
+        display: block;
+      }
+
+      .status {
+        display: inline-flex;
+        align-items: center;
+        min-height: 32px;
+        border: none;
+        border-radius: 999px;
+        padding: 0 12px;
+        background: var(--accent-soft);
+        color: var(--accent-strong);
+        font-size: 13px;
+        font-weight: 650;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 200ms ease, color 200ms ease;
+      }
+
+      .status.bad {
+        background: var(--danger-soft);
+        color: var(--danger);
+      }
+
+      .filters {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        padding: 0 18px 14px;
+      }
+
+      select,
+      .ghost {
+        height: 36px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: var(--panel);
+        color: var(--text);
+        padding: 0 10px;
+        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+      }
+
+      .ghost {
+        cursor: pointer;
+      }
+
+      .ghost:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 230px minmax(0, 1fr) 320px;
+        gap: 16px;
+        padding: 16px 18px 22px;
+      }
+
+      aside {
+        align-self: start;
+        position: sticky;
+        top: 117px;
+      }
+
+      .detail {
+        align-self: start;
+        position: sticky;
+        top: 117px;
+      }
+
+      .panel {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--panel);
+        box-shadow: var(--shadow-sm);
+        transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+      }
+
+      .summary {
+        padding: 10px;
+      }
+
+      .pack-row {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+        align-items: center;
+        border: 0;
+        border-radius: 7px;
+        background: transparent;
+        color: var(--text);
+        padding: 9px 10px;
+        text-align: left;
+        cursor: pointer;
+        transition: background-color 140ms ease;
+      }
+
+      .pack-row:hover {
+        background: var(--soft);
+      }
+
+      .pack-row.active {
+        background: var(--accent-soft);
+      }
+
+      .pack-row.active .pack-name {
+        color: var(--accent-strong);
+      }
+
+      .pack-name {
+        font-weight: 700;
+        text-transform: capitalize;
+        transition: color 140ms ease;
+      }
+
+      .count {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .variants {
+        grid-column: 1 / -1;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.45;
+      }
+
+      .results-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 10px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+        gap: 10px;
+      }
+
+      .icon-card {
+        min-width: 0;
+        aspect-ratio: 1 / 1.13;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--panel);
+        color: var(--text);
+        cursor: pointer;
+        padding: 10px;
+        display: grid;
+        grid-template-rows: 1fr auto auto;
+        align-items: center;
+        gap: 7px;
+        box-shadow: var(--shadow-sm);
+        transition:
+          transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1),
+          box-shadow 180ms ease,
+          border-color 160ms ease,
+          background-color 160ms ease,
+          color 160ms ease;
+      }
+
+      .icon-card:hover {
+        border-color: var(--accent);
+        box-shadow: var(--shadow-md);
+        background: var(--accent-soft);
+        color: var(--accent-strong);
+        transform: translateY(-3px);
+      }
+
+      .icon-card:active {
+        transform: translateY(-1px) scale(0.98);
+      }
+
+      .icon-card.active {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+        color: var(--accent-strong);
+        box-shadow: var(--focus-ring), var(--shadow-sm);
+      }
+
+      .icon-card svg {
+        width: 44px;
+        height: 44px;
+        justify-self: center;
+        overflow: visible;
+        transition: transform 180ms ease;
+      }
+
+      .icon-card:hover svg,
+      .icon-card.active svg {
+        transform: scale(1.08);
+      }
+
+      .icon-title,
+      .icon-subtitle {
+        overflow: hidden;
+        text-align: center;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        width: 100%;
+      }
+
+      .icon-title {
+        font-size: 12px;
+        font-weight: 680;
+        color: var(--text);
+      }
+
+      .icon-subtitle {
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .load {
+        margin: 14px auto 0;
+        display: block;
+        min-width: 142px;
+        cursor: pointer;
+      }
+
+      .detail {
+        padding: 0;
+      }
+
+      .detail-close {
+        display: none;
+      }
+
+      .detail-content {
+        padding: 18px;
+      }
+
+      .preview {
+        display: grid;
+        place-items: center;
+        min-height: 220px;
+        border-radius: 10px;
+        background:
+          linear-gradient(45deg, var(--checker-a) 25%, transparent 25%) 0 0 / 18px 18px,
+          linear-gradient(45deg, transparent 75%, var(--checker-a) 75%) 0 0 / 18px 18px,
+          linear-gradient(45deg, transparent 75%, var(--checker-a) 75%) 9px 9px / 18px 18px,
+          linear-gradient(45deg, var(--checker-a) 25%, var(--checker-b) 25%) 9px 9px / 18px 18px;
+        border: 1px solid var(--line);
+        color: var(--text);
+      }
+
+      .preview svg {
+        width: 128px;
+        height: 128px;
+        overflow: visible;
+      }
+
+      .detail-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 14px;
+      }
+
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        background: var(--soft);
+        color: var(--muted);
+        padding: 3px 10px;
+        font-size: 12px;
+        font-weight: 620;
+      }
+
+      .detail h2 {
+        margin: 4px 0 0;
+        font-size: 21px;
+        letter-spacing: -0.01em;
+      }
+
+      .detail .muted {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.45;
+      }
+
+      .fields {
+        display: grid;
+        gap: 14px;
+        margin-top: 18px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+      }
+
+      .field {
+        min-width: 0;
+      }
+
+      .label {
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 720;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      code {
+        display: block;
+        margin-top: 4px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        border-radius: 7px;
+        background: var(--soft);
+        padding: 8px;
+        color: var(--text);
+        font-family:
+          "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono",
+          monospace;
+        font-size: 12px;
+        line-height: 1.45;
+        transition: background-color 200ms ease;
+      }
+
+      .copy-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+        align-items: end;
+      }
+
+      .copy {
+        height: 33px;
+        cursor: pointer;
+      }
+
+      .stateful {
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+      }
+
+      .stateful-stage {
+        position: relative;
+        display: grid;
+        place-items: center;
+        width: 100%;
+        min-height: 190px;
+        margin-top: 8px;
+        padding: 0;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        cursor: pointer;
+        color: var(--text);
+        background:
+          linear-gradient(45deg, var(--checker-a) 25%, transparent 25%) 0 0 / 18px 18px,
+          linear-gradient(45deg, transparent 75%, var(--checker-a) 75%) 0 0 / 18px 18px,
+          linear-gradient(45deg, transparent 75%, var(--checker-a) 75%) 9px 9px / 18px 18px,
+          linear-gradient(45deg, var(--checker-a) 25%, var(--checker-b) 25%) 9px 9px / 18px 18px;
+      }
+
+      .stateful-stage:focus-visible {
+        outline: none;
+        border-color: var(--accent);
+        box-shadow: var(--focus-ring);
+      }
+
+      .stateful-stage .layer {
+        grid-area: 1 / 1;
+        width: 96px;
+        height: 96px;
+        overflow: visible;
+        transition: opacity 200ms ease, transform 200ms ease;
+      }
+
+      .stateful-status {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-top: 9px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .stateful-state {
+        font-weight: 680;
+        color: var(--text);
+      }
+
+      .switch {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .stateful code {
+        white-space: pre-wrap;
+      }
+
+      .empty {
+        display: grid;
+        min-height: 300px;
+        place-items: center;
+        border: 1px dashed var(--line);
+        border-radius: 10px;
+        color: var(--muted);
+        text-align: center;
+        padding: 20px;
+      }
+
+      dialog {
+        width: min(860px, calc(100vw - 32px));
+        max-height: min(720px, calc(100vh - 32px));
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--panel);
+        color: var(--text);
+      }
+
+      dialog::backdrop {
+        background: var(--scrim);
+      }
+
+      .failures {
+        display: grid;
+        gap: 8px;
+        max-height: 520px;
+        overflow: auto;
+      }
+
+      .failure {
+        border-radius: 7px;
+        background: var(--danger-soft);
+        padding: 10px;
+        color: var(--danger-strong);
+        font-size: 13px;
+      }
+
+      .dialog-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      .dialog-head h2 {
+        margin: 0;
+        font-size: 18px;
+      }
+
+      .scrim {
+        position: fixed;
+        inset: 0;
+        background: var(--scrim);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 220ms ease;
+        z-index: 25;
+      }
+
+      .scrim.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      @media (max-width: 1040px) {
+        main {
+          grid-template-columns: 200px minmax(0, 1fr);
+        }
+
+        .detail {
+          display: block;
+          position: fixed;
+          inset: auto 0 0 0;
+          top: auto;
+          max-height: 78vh;
+          border-radius: 16px 16px 0 0;
+          box-shadow: var(--shadow-md);
+          transform: translateY(105%);
+          transition: transform 260ms cubic-bezier(0.32, 0.72, 0, 1);
+          overflow-y: auto;
+          z-index: 30;
+        }
+
+        .detail::before {
+          content: "";
+          display: block;
+          width: 36px;
+          height: 4px;
+          margin: 10px auto 0;
+          border-radius: 999px;
+          background: var(--line);
+        }
+
+        .detail.open {
+          transform: translateY(0);
+        }
+
+        .detail-close {
+          display: inline-flex;
+          position: absolute;
+          top: 10px;
+          right: 12px;
+        }
+
+        .detail-content {
+          padding-top: 8px;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .topbar {
+          grid-template-columns: 1fr;
+        }
+
+        .topbar-actions {
+          justify-self: start;
+        }
+
+        main {
+          grid-template-columns: 1fr;
+          padding: 12px 14px 18px;
+        }
+
+        aside {
+          position: static;
+        }
+
+        .summary {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        }
+
+        .variants {
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .grid {
+          grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div class="topbar">
+          <div>
+            <h1>Iconoteca Preview</h1>
+            <div class="meta" id="meta">Loading catalog</div>
+          </div>
+          <input class="search" id="search" type="search" placeholder="Search icons, drawables, modules" aria-label="Search icons" />
+          <div class="topbar-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+            <button class="status" id="status" type="button">Loading</button>
+          </div>
+        </div>
+        <div class="filters">
+          <select id="packFilter" aria-label="Pack"></select>
+          <select id="variantFilter" aria-label="Variant"></select>
+          <button class="ghost" id="reset" type="button">Reset</button>
+        </div>
+      </header>
+
+      <main>
+        <aside class="panel summary" id="packSummary"></aside>
+        <section>
+          <div class="results-head">
+            <span id="resultCount"></span>
+            <span id="pageCount"></span>
+          </div>
+          <div class="grid" id="grid"></div>
+          <button class="ghost load" id="loadMore" type="button">Load More</button>
+          <div class="empty" id="empty" hidden>No icons match the current filters.</div>
+        </section>
+        <section class="panel detail" id="detail">
+          <button class="ghost detail-close" id="detailClose" type="button">Close</button>
+          <div class="detail-content" id="detailContent"></div>
+        </section>
+      </main>
+
+      <div class="scrim" id="scrim"></div>
+    </div>
+
+    <dialog id="failureDialog">
+      <div class="dialog-head">
+        <h2>Catalog Failures</h2>
+        <button class="ghost" id="closeFailures" type="button">Close</button>
+      </div>
+      <div class="failures" id="failures"></div>
+    </dialog>
+
+    <script src="./catalog.js"></script>
+    <script>
+      const catalog = window.ICON_PREVIEW_CATALOG;
+      const pageSize = 240;
+      const packLabels = new Map(catalog.packs.map((pack) => [pack.pack, pack.label]));
+      let gradientSequence = 0;
+
+      // Lookup for resolving an icon's outline/fill counterparts by name.
+      const iconIndex = new Map();
+      for (const icon of catalog.icons) {
+        iconIndex.set(`${icon.pack}|${icon.variant}|${icon.name}`, icon);
+      }
+      const state = {
+        pack: "all",
+        variant: "all",
+        query: "",
+        limit: pageSize,
+        selected: null,
+      };
+
+      const els = {
+        meta: document.querySelector("#meta"),
+        search: document.querySelector("#search"),
+        status: document.querySelector("#status"),
+        themeToggle: document.querySelector("#themeToggle"),
+        packFilter: document.querySelector("#packFilter"),
+        variantFilter: document.querySelector("#variantFilter"),
+        reset: document.querySelector("#reset"),
+        packSummary: document.querySelector("#packSummary"),
+        resultCount: document.querySelector("#resultCount"),
+        pageCount: document.querySelector("#pageCount"),
+        grid: document.querySelector("#grid"),
+        loadMore: document.querySelector("#loadMore"),
+        empty: document.querySelector("#empty"),
+        detail: document.querySelector("#detail"),
+        detailContent: document.querySelector("#detailContent"),
+        detailClose: document.querySelector("#detailClose"),
+        scrim: document.querySelector("#scrim"),
+        failureDialog: document.querySelector("#failureDialog"),
+        failures: document.querySelector("#failures"),
+        closeFailures: document.querySelector("#closeFailures"),
+      };
+
+      function option(value, label) {
+        const node = document.createElement("option");
+        node.value = value;
+        node.textContent = label;
+        return node;
+      }
+
+      function svg(vector) {
+        const node = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+        node.setAttribute("viewBox", vector.viewBox);
+        node.setAttribute("aria-hidden", "true");
+        node.setAttribute("focusable", "false");
+        const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
+
+        function gradientPaint(gradient) {
+          const elementName = gradient.type === "radial" ? "radialGradient" : "linearGradient";
+          const element = document.createElementNS("http://www.w3.org/2000/svg", elementName);
+          const id = `preview-gradient-${++gradientSequence}`;
+          element.setAttribute("id", id);
+          element.setAttribute("gradientUnits", "userSpaceOnUse");
+          element.setAttribute("spreadMethod", gradient.spreadMethod);
+          const coordinates =
+            gradient.type === "radial"
+              ? { cx: gradient.cx, cy: gradient.cy, r: gradient.r }
+              : { x1: gradient.x1, y1: gradient.y1, x2: gradient.x2, y2: gradient.y2 };
+          for (const [name, value] of Object.entries(coordinates)) {
+            element.setAttribute(name, String(value));
+          }
+          for (const item of gradient.stops) {
+            const stop = document.createElementNS("http://www.w3.org/2000/svg", "stop");
+            stop.setAttribute("offset", String(item.offset));
+            stop.setAttribute("stop-color", item.color);
+            if (item.opacity !== undefined) {
+              stop.setAttribute("stop-opacity", String(item.opacity));
+            }
+            element.append(stop);
+          }
+          defs.append(element);
+          return `url(#${id})`;
+        }
+
+        for (const item of vector.paths) {
+          const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          for (const [key, value] of Object.entries(item)) {
+            if (key === "fillGradient" || key === "strokeGradient") continue;
+            const name = key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+            const isColor = key === "fill" || key === "stroke";
+            const resolved = isColor && value === "#000000" ? "currentColor" : String(value);
+            path.setAttribute(name, resolved);
+          }
+          if (item.fillGradient) path.setAttribute("fill", gradientPaint(item.fillGradient));
+          if (item.strokeGradient) path.setAttribute("stroke", gradientPaint(item.strokeGradient));
+          node.append(path);
+        }
+
+        if (defs.childElementCount) node.prepend(defs);
+
+        return node;
+      }
+
+      function packLabel(pack) {
+        return packLabels.get(pack) || pack.charAt(0).toUpperCase() + pack.slice(1);
+      }
+
+      function iconKey(icon) {
+        return `${icon.pack}/${icon.variant}/${icon.name}`;
+      }
+
+      function matches(icon, query) {
+        if (!query) return true;
+        return [
+          icon.pack,
+          packLabel(icon.pack),
+          icon.variant,
+          icon.name,
+          icon.label,
+          icon.drawable,
+          icon.property,
+          icon.androidModule,
+          icon.cmpModule,
+        ]
+          .join(" ")
+          .toLowerCase()
+          .includes(query);
+      }
+
+      function filteredIcons() {
+        const query = state.query.trim().toLowerCase();
+        return catalog.icons.filter((icon) => {
+          if (state.pack !== "all" && icon.pack !== state.pack) return false;
+          if (state.variant !== "all" && icon.variant !== state.variant) return false;
+          return matches(icon, query);
+        });
+      }
+
+      function variantsForPack(pack) {
+        const variants = new Map();
+        for (const icon of catalog.icons) {
+          if (pack !== "all" && icon.pack !== pack) continue;
+          variants.set(icon.variant, icon.variantLabel);
+        }
+        return [...variants.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+      }
+
+      function setSelected(icon) {
+        state.selected = icon;
+        renderDetail();
+        renderCards();
+      }
+
+      const narrowQuery = window.matchMedia("(max-width: 1040px)");
+
+      function openDetailDrawer() {
+        if (!narrowQuery.matches) return;
+        els.detail.classList.add("open");
+        els.scrim.classList.add("open");
+      }
+
+      function closeDetailDrawer() {
+        els.detail.classList.remove("open");
+        els.scrim.classList.remove("open");
+      }
+
+      function renderFilters() {
+        els.packFilter.replaceChildren(option("all", "All packs"));
+        for (const pack of catalog.packs) {
+          els.packFilter.append(option(pack.pack, `${packLabel(pack.pack)} (${pack.total})`));
+        }
+        els.packFilter.value = state.pack;
+
+        els.variantFilter.replaceChildren(option("all", "All variants"));
+        for (const [id, label] of variantsForPack(state.pack)) {
+          els.variantFilter.append(option(id, label));
+        }
+        if (![...els.variantFilter.options].some((item) => item.value === state.variant)) {
+          state.variant = "all";
+        }
+        els.variantFilter.value = state.variant;
+      }
+
+      function renderSummary() {
+        const rows = [
+          { pack: "all", total: catalog.iconCount, variants: [] },
+          ...catalog.packs,
+        ];
+
+        els.packSummary.replaceChildren(
+          ...rows.map((pack) => {
+            const row = document.createElement("button");
+            row.type = "button";
+            row.className = `pack-row${state.pack === pack.pack ? " active" : ""}`;
+            row.dataset.pack = pack.pack;
+
+            const name = document.createElement("span");
+            name.className = "pack-name";
+            name.textContent = pack.pack === "all" ? "All packs" : packLabel(pack.pack);
+
+            const count = document.createElement("span");
+            count.className = "count";
+            count.textContent = pack.total.toLocaleString();
+
+            const variants = document.createElement("span");
+            variants.className = "variants";
+            variants.textContent =
+              pack.pack === "all"
+                ? `${catalog.packs.length} packs`
+                : pack.variants.map((variant) => `${variant.label} ${variant.count}`).join(" · ");
+
+            row.append(name, count, variants);
+            row.addEventListener("click", () => {
+              state.pack = pack.pack;
+              state.variant = "all";
+              state.limit = pageSize;
+              render();
+            });
+            return row;
+          }),
+        );
+      }
+
+      function renderCards() {
+        const icons = filteredIcons();
+        const visible = icons.slice(0, state.limit);
+        els.grid.replaceChildren(
+          ...visible.map((icon) => {
+            const card = document.createElement("button");
+            card.type = "button";
+            card.className = `icon-card${state.selected && iconKey(state.selected) === iconKey(icon) ? " active" : ""}`;
+
+            const title = document.createElement("div");
+            title.className = "icon-title";
+            title.textContent = icon.label;
+
+            const subtitle = document.createElement("div");
+            subtitle.className = "icon-subtitle";
+            subtitle.textContent = icon.variant ? `${packLabel(icon.pack)} · ${icon.variantLabel}` : packLabel(icon.pack);
+
+            card.append(svg(icon.vector), title, subtitle);
+            card.addEventListener("click", () => {
+              setSelected(icon);
+              openDetailDrawer();
+            });
+            return card;
+          }),
+        );
+
+        els.resultCount.textContent = `${icons.length.toLocaleString()} icons`;
+        els.pageCount.textContent = visible.length
+          ? `Showing ${visible.length.toLocaleString()}`
+          : "";
+        els.loadMore.hidden = visible.length >= icons.length;
+        els.empty.hidden = icons.length > 0;
+
+        if (!state.selected || !icons.some((icon) => iconKey(icon) === iconKey(state.selected))) {
+          state.selected = icons[0] ?? null;
+          renderDetail();
+        }
+      }
+
+      function copyButton(text) {
+        const button = document.createElement("button");
+        button.className = "ghost copy";
+        button.type = "button";
+        button.textContent = "Copy";
+        button.addEventListener("click", async () => {
+          await navigator.clipboard.writeText(text);
+          button.textContent = "Copied";
+          setTimeout(() => {
+            button.textContent = "Copy";
+          }, 900);
+        });
+        return button;
+      }
+
+      function field(label, value, canCopy = false) {
+        const wrapper = document.createElement("div");
+        wrapper.className = canCopy ? "field copy-row" : "field";
+
+        const inner = document.createElement("div");
+        const labelNode = document.createElement("div");
+        labelNode.className = "label";
+        labelNode.textContent = label;
+        const code = document.createElement("code");
+        code.textContent = value;
+        inner.append(labelNode, code);
+        wrapper.append(inner);
+
+        if (canCopy) wrapper.append(copyButton(value));
+        return wrapper;
+      }
+
+      function tag(text) {
+        const node = document.createElement("span");
+        node.className = "tag";
+        node.textContent = text;
+        return node;
+      }
+
+      function statefulFor(icon) {
+        const pair = (catalog.statefulPairs || {})[icon.pack];
+        if (!pair) return null;
+        const unselected = iconIndex.get(`${icon.pack}|${pair.unselected}|${icon.name}`);
+        const onSelected = iconIndex.get(`${icon.pack}|${pair.onSelected}|${icon.name}`);
+        if (!unselected || !onSelected) return null;
+        return { unselected, onSelected };
+      }
+
+      function statefulBlock(icon, stateful) {
+        const { unselected, onSelected } = stateful;
+        let selected = false;
+        let scalePop = true;
+
+        const wrap = document.createElement("div");
+        wrap.className = "stateful";
+
+        const label = document.createElement("div");
+        label.className = "label";
+        label.textContent = "Stateful preview · fill on select";
+
+        const stage = document.createElement("button");
+        stage.type = "button";
+        stage.className = "stateful-stage";
+        stage.title = "Tap to toggle selected";
+
+        const layerOff = svg(unselected.vector);
+        const layerOn = svg(onSelected.vector);
+        layerOff.classList.add("layer");
+        layerOn.classList.add("layer");
+        layerOff.style.opacity = "1";
+        layerOn.style.opacity = "0";
+        layerOn.style.transform = "scale(0.85)";
+        stage.append(layerOff, layerOn);
+
+        const status = document.createElement("div");
+        status.className = "stateful-status";
+        const stateText = document.createElement("span");
+        stateText.className = "stateful-state";
+        const popLabel = document.createElement("label");
+        popLabel.className = "switch";
+        const popInput = document.createElement("input");
+        popInput.type = "checkbox";
+        popInput.checked = scalePop;
+        popLabel.append(popInput, document.createTextNode("Scale pop"));
+        status.append(stateText, popLabel);
+
+        function apply() {
+          const incoming = selected ? layerOn : layerOff;
+          const outgoing = selected ? layerOff : layerOn;
+          incoming.style.opacity = "1";
+          incoming.style.transform = "scale(1)";
+          outgoing.style.opacity = "0";
+          outgoing.style.transform = scalePop ? "scale(0.85)" : "scale(1)";
+          stage.setAttribute("aria-pressed", String(selected));
+          stateText.textContent = selected
+            ? `Selected · ${onSelected.variantLabel}`
+            : `Unselected · ${unselected.variantLabel}`;
+        }
+        apply();
+
+        stage.addEventListener("click", () => {
+          selected = !selected;
+          apply();
+        });
+        popInput.addEventListener("change", () => {
+          scalePop = popInput.checked;
+          apply();
+        });
+
+        const snippet =
+          `AnimatedIcon(\n` +
+          `    selected = selected,\n` +
+          `    unselected = ${unselected.property},\n` +
+          `    onSelected = ${onSelected.property},\n` +
+          `    contentDescription = "${icon.label}",\n` +
+          `)`;
+
+        wrap.append(label, stage, status, field("AnimatedIcon", snippet, true));
+        return wrap;
+      }
+
+      function renderDetail() {
+        const icon = state.selected;
+        els.detailContent.replaceChildren();
+        if (!icon) {
+          const empty = document.createElement("div");
+          empty.className = "empty";
+          empty.textContent = "Select an icon";
+          els.detailContent.append(empty);
+          return;
+        }
+
+        const preview = document.createElement("div");
+        preview.className = "preview";
+        preview.append(svg(icon.vector));
+
+        const title = document.createElement("h2");
+        title.textContent = icon.label;
+
+        const tags = document.createElement("div");
+        tags.className = "detail-tags";
+        tags.append(tag(packLabel(icon.pack)));
+        if (icon.variant) tags.append(tag(icon.variantLabel));
+
+        const fields = document.createElement("div");
+        fields.className = "fields";
+        fields.append(
+          field("Compose property", icon.property, true),
+          field("Drawable", `R.drawable.${icon.drawable}`, true),
+          field("CMP module", icon.cmpModule),
+          field("Android module", icon.androidModule),
+          field("ViewBox", icon.vector.viewBox),
+        );
+
+        els.detailContent.append(preview, title, tags);
+        const stateful = statefulFor(icon);
+        if (stateful) els.detailContent.append(statefulBlock(icon, stateful));
+        els.detailContent.append(fields);
+      }
+
+      function renderFailures() {
+        els.failures.replaceChildren(
+          ...catalog.failures.map((failure) => {
+            const item = document.createElement("div");
+            item.className = "failure";
+            item.textContent = `${failure.file}: ${failure.error}`;
+            return item;
+          }),
+        );
+      }
+
+      function renderChrome() {
+        const generated = new Date(catalog.generatedAt);
+        els.meta.textContent = `${catalog.iconCount.toLocaleString()} icons · ${catalog.packs.length} packs · ${generated.toLocaleString()}`;
+        els.status.textContent = catalog.failureCount
+          ? `${catalog.failureCount} failures`
+          : "All XML parsed";
+        els.status.classList.toggle("bad", catalog.failureCount > 0);
+      }
+
+      function render() {
+        renderFilters();
+        renderSummary();
+        renderCards();
+      }
+
+      els.search.addEventListener("input", () => {
+        state.query = els.search.value;
+        state.limit = pageSize;
+        renderCards();
+      });
+
+      els.packFilter.addEventListener("change", () => {
+        state.pack = els.packFilter.value;
+        state.variant = "all";
+        state.limit = pageSize;
+        render();
+      });
+
+      els.variantFilter.addEventListener("change", () => {
+        state.variant = els.variantFilter.value;
+        state.limit = pageSize;
+        renderCards();
+      });
+
+      els.reset.addEventListener("click", () => {
+        state.pack = "all";
+        state.variant = "all";
+        state.query = "";
+        state.limit = pageSize;
+        els.search.value = "";
+        render();
+      });
+
+      els.loadMore.addEventListener("click", () => {
+        state.limit += pageSize;
+        renderCards();
+      });
+
+      els.status.addEventListener("click", () => {
+        if (catalog.failureCount) els.failureDialog.showModal();
+      });
+
+      els.closeFailures.addEventListener("click", () => {
+        els.failureDialog.close();
+      });
+
+      els.themeToggle.addEventListener("click", () => {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("theme", next);
+        } catch (err) {}
+      });
+
+      els.detailClose.addEventListener("click", closeDetailDrawer);
+      els.scrim.addEventListener("click", closeDetailDrawer);
+      narrowQuery.addEventListener("change", (event) => {
+        if (!event.matches) closeDetailDrawer();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeDetailDrawer();
+      });
+
+      renderChrome();
+      renderFailures();
+      render();
+    </script>
+  </body>
+</html>

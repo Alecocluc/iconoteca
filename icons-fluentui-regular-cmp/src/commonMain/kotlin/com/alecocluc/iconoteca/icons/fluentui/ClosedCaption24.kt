@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Regular.ClosedCaption24: ImageVector
+    get() {
+        if (_ClosedCaption24 != null) {
+            return _ClosedCaption24!!
+        }
+        _ClosedCaption24 = ImageVector.Builder(
+            name = "ClosedCaption24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(18.75f, 4f)
+                curveTo(20.55f, 4f, 22f, 5.46f, 22f, 7.25f)
+                verticalLineToRelative(9.5f)
+                curveToRelative(0f, 1.8f, -1.46f, 3.25f, -3.25f, 3.25f)
+                horizontalLineTo(5.25f)
+                arcTo(3.25f, 3.25f, 0f, false, true, 2f, 16.75f)
+                verticalLineToRelative(-9.5f)
+                arcToRelative(3.25f, 3.25f, 0f, false, true, 3.07f, -3.24f)
+                lineTo(5.25f, 4f)
+                horizontalLineToRelative(13.5f)
+                close()
+                moveToRelative(0f, 1.5f)
+                horizontalLineTo(5.11f)
+                curveToRelative(-0.9f, 0.08f, -1.61f, 0.83f, -1.61f, 1.75f)
+                verticalLineToRelative(9.5f)
+                curveToRelative(0f, 0.97f, 0.78f, 1.75f, 1.75f, 1.75f)
+                horizontalLineToRelative(13.5f)
+                curveToRelative(0.97f, 0f, 1.75f, -0.78f, 1.75f, -1.75f)
+                verticalLineToRelative(-9.5f)
+                curveToRelative(0f, -0.97f, -0.78f, -1.75f, -1.75f, -1.75f)
+                close()
+                moveTo(5.5f, 12f)
+                curveToRelative(0f, -3.15f, 2.71f, -4.78f, 5.12f, -3.4f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.74f, 1.3f)
+                curveTo(8.48f, 9.1f, 7f, 10f, 7f, 12f)
+                reflectiveCurveToRelative(1.48f, 2.9f, 2.88f, 2.1f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0.74f, 1.3f)
+                curveToRelative(-2.4f, 1.37f, -5.12f, -0.26f, -5.12f, -3.4f)
+                close()
+                moveToRelative(7.5f, 0f)
+                curveToRelative(0f, -3.15f, 2.71f, -4.78f, 5.12f, -3.4f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.74f, 1.3f)
+                curveToRelative(-1.4f, -0.8f, -2.88f, 0.1f, -2.88f, 2.1f)
+                reflectiveCurveToRelative(1.48f, 2.9f, 2.88f, 2.1f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0.74f, 1.3f)
+                curveTo(15.72f, 16.78f, 13f, 15.15f, 13f, 12f)
+                close()
+            }
+        }.build()
+        return _ClosedCaption24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ClosedCaption24: ImageVector? = null

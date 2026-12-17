@@ -1,0 +1,48 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.ArrowUpload32: ImageVector
+    get() {
+        if (_ArrowUpload32 != null) {
+            return _ArrowUpload32!!
+        }
+        _ArrowUpload32 = ImageVector.Builder(
+            name = "ArrowUpload32",
+            defaultWidth = 32.dp,
+            defaultHeight = 32.dp,
+            viewportWidth = 32f,
+            viewportHeight = 32f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(7.25f, 2f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 0f, 2.5f)
+                horizontalLineToRelative(17.5f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 0f, -2.5f)
+                horizontalLineTo(7.25f)
+                close()
+                moveToRelative(9.63f, 4.87f)
+                arcToRelative(1.25f, 1.25f, 0f, false, false, -1.76f, 0f)
+                lineToRelative(-6.75f, 6.75f)
+                arcToRelative(1.25f, 1.25f, 0f, false, false, 1.76f, 1.76f)
+                lineToRelative(4.62f, -4.61f)
+                verticalLineToRelative(17.98f)
+                arcToRelative(1.25f, 1.25f, 0f, true, false, 2.5f, 0f)
+                verticalLineTo(10.77f)
+                lineToRelative(4.62f, 4.61f)
+                arcToRelative(1.25f, 1.25f, 0f, false, false, 1.76f, -1.76f)
+                lineToRelative(-6.75f, -6.75f)
+                close()
+            }
+        }.build()
+        return _ArrowUpload32!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ArrowUpload32: ImageVector? = null

@@ -1,0 +1,39 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.GoogleLogo: ImageVector
+    get() {
+        if (_GoogleLogo != null) {
+            return _GoogleLogo!!
+        }
+        _GoogleLogo = ImageVector.Builder(
+            name = "GoogleLogo",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(224f, 128f)
+                arcToRelative(96f, 96f, 0f, true, true, -21.95f, -61.09f)
+                arcToRelative(8f, 8f, 0f, true, true, -12.33f, 10.18f)
+                arcTo(80f, 80f, 0f, true, false, 207.6f, 136f)
+                horizontalLineTo(128f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, -16f)
+                horizontalLineToRelative(88f)
+                arcTo(8f, 8f, 0f, false, true, 224f, 128f)
+                close()
+            }
+        }.build()
+        return _GoogleLogo!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _GoogleLogo: ImageVector? = null

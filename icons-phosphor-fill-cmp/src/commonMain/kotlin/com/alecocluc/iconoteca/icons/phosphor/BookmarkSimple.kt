@@ -1,0 +1,41 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.BookmarkSimple: ImageVector
+    get() {
+        if (_BookmarkSimple != null) {
+            return _BookmarkSimple!!
+        }
+        _BookmarkSimple = ImageVector.Builder(
+            name = "BookmarkSimple",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(184f, 32f)
+                horizontalLineTo(72f)
+                arcTo(16f, 16f, 0f, false, false, 56f, 48f)
+                verticalLineTo(224f)
+                arcToRelative(8f, 8f, 0f, false, false, 12.24f, 6.78f)
+                lineTo(128f, 193.43f)
+                lineToRelative(59.77f, 37.35f)
+                arcTo(8f, 8f, 0f, false, false, 200f, 224f)
+                verticalLineTo(48f)
+                arcTo(16f, 16f, 0f, false, false, 184f, 32f)
+                close()
+            }
+        }.build()
+        return _BookmarkSimple!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BookmarkSimple: ImageVector? = null

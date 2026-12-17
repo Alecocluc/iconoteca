@@ -1,0 +1,57 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Planet: ImageVector
+    get() {
+        if (_Planet != null) {
+            return _Planet!!
+        }
+        _Planet = ImageVector.Builder(
+            name = "Planet",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12.891f, 6.582f)
+                curveToRelative(-1.159f, 0f, -2.4f, 0.457f, -3.217f, 1.633f)
+                horizontalLineToRelative(-0.033f)
+                arcToRelative(1.59f, 1.59f, 0f, false, false, -1.59f, -1.59f)
+                horizontalLineToRelative(-0.048f)
+                verticalLineToRelative(10.86f)
+                arcToRelative(1.792f, 1.792f, 0f, false, false, 1.784f, 1.784f)
+                verticalLineToRelative(-4.703f)
+                horizontalLineToRelative(0.034f)
+                curveToRelative(0.343f, 0.571f, 1.29f, 1.536f, 3.185f, 1.536f)
+                curveToRelative(2.857f, 0f, 4.572f, -2.352f, 4.572f, -4.638f)
+                curveToRelative(0.002f, -2.416f, -1.616f, -4.882f, -4.687f, -4.882f)
+                close()
+                moveToRelative(-0.066f, 7.975f)
+                curveToRelative(-1.714f, 0f, -3.07f, -1.388f, -3.07f, -3.217f)
+                curveToRelative(0f, -1.666f, 1.242f, -3.2f, 3.023f, -3.2f)
+                curveToRelative(1.845f, 0f, 3.103f, 1.616f, 3.103f, 3.233f)
+                curveToRelative(-0.001f, 1.905f, -1.455f, 3.184f, -3.056f, 3.184f)
+                close()
+                moveTo(12.001f, 24f)
+                arcTo(12f, 12f, 0f, true, true, 24f, 12.001f)
+                arcTo(12.013f, 12.013f, 0f, false, true, 12.001f, 24f)
+                close()
+                moveToRelative(0f, -22.856f)
+                arcToRelative(10.861f, 10.861f, 0f, true, false, 10.861f, 10.862f)
+                arcToRelative(10.87f, 10.87f, 0f, false, false, -10.86f, -10.862f)
+                close()
+            }
+        }.build()
+        return _Planet!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Planet: ImageVector? = null

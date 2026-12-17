@@ -1,0 +1,147 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Trpc: ImageVector
+    get() {
+        if (_Trpc != null) {
+            return _Trpc!!
+        }
+        _Trpc = ImageVector.Builder(
+            name = "Trpc",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(24f, 12f)
+                curveToRelative(0f, 6.62f, -5.38f, 12f, -12f, 12f)
+                reflectiveCurveTo(0f, 18.62f, 0f, 12f)
+                reflectiveCurveTo(5.38f, 0f, 12f, 0f)
+                reflectiveCurveToRelative(12f, 5.38f, 12f, 12f)
+                close()
+                moveTo(1.21f, 12f)
+                arcTo(10.78f, 10.78f, 0f, false, false, 12f, 22.79f)
+                arcTo(10.78f, 10.78f, 0f, false, false, 22.79f, 12f)
+                arcTo(10.78f, 10.78f, 0f, false, false, 12f, 1.21f)
+                arcTo(10.78f, 10.78f, 0f, false, false, 1.21f, 12f)
+                close()
+                moveToRelative(10.915f, -6.086f)
+                lineToRelative(2.162f, 1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, 0.217f)
+                verticalLineToRelative(1.103f)
+                lineToRelative(2.473f, 1.428f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, 0.217f)
+                verticalLineToRelative(2.355f)
+                lineToRelative(0.955f, 0.551f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, 0.217f)
+                verticalLineToRelative(2.496f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, 0.217f)
+                lineToRelative(-2.162f, 1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.25f, 0f)
+                lineToRelative(-0.956f, -0.552f)
+                lineToRelative(-2.472f, 1.427f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.25f, 0f)
+                lineToRelative(-2.472f, -1.427f)
+                lineToRelative(-0.956f, 0.552f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.25f, 0f)
+                lineToRelative(-2.162f, -1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, -0.217f)
+                verticalLineTo(13.25f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, -0.217f)
+                lineToRelative(0.955f, -0.551f)
+                verticalLineToRelative(-2.355f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, -0.217f)
+                lineToRelative(2.473f, -1.428f)
+                verticalLineTo(7.38f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, -0.217f)
+                lineToRelative(2.162f, -1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.25f, 0f)
+                close()
+                moveToRelative(1.268f, 10.049f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, -0.217f)
+                verticalLineTo(13.25f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, -0.217f)
+                lineToRelative(2.16f, -1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.25f, 0f)
+                lineToRelative(0.707f, 0.408f)
+                verticalLineToRelative(-1.922f)
+                lineToRelative(-2.098f, -1.21f)
+                verticalLineToRelative(0.814f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, 0.217f)
+                lineToRelative(-2.162f, 1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.25f, 0f)
+                lineToRelative(-2.162f, -1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, -0.217f)
+                verticalLineTo(9.06f)
+                lineTo(7.49f, 10.271f)
+                verticalLineToRelative(1.922f)
+                lineToRelative(0.707f, -0.408f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.25f, 0f)
+                lineToRelative(2.16f, 1.248f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, 0.125f, 0.217f)
+                verticalLineToRelative(2.496f)
+                arcToRelative(0.25f, 0.25f, 0f, false, true, -0.125f, 0.217f)
+                lineToRelative(-0.705f, 0.408f)
+                lineTo(12f, 17.582f)
+                lineToRelative(2.098f, -1.211f)
+                close()
+                moveTo(10.088f, 9.73f)
+                lineToRelative(1.662f, 0.96f)
+                verticalLineTo(8.766f)
+                lineToRelative(-1.662f, -0.955f)
+                close()
+                moveToRelative(3.824f, 0f)
+                verticalLineTo(7.811f)
+                lineToRelative(-1.662f, 0.955f)
+                verticalLineToRelative(1.924f)
+                close()
+                moveTo(12f, 6.418f)
+                lineToRelative(-1.66f, 0.96f)
+                lineToRelative(1.66f, 0.954f)
+                lineToRelative(1.66f, -0.954f)
+                close()
+                moveToRelative(-5.59f, 9.184f)
+                lineToRelative(1.66f, 0.958f)
+                verticalLineToRelative(-1.921f)
+                lineToRelative(-1.66f, -0.956f)
+                close()
+                moveToRelative(3.822f, 0f)
+                verticalLineToRelative(-1.92f)
+                lineToRelative(-1.662f, 0.957f)
+                verticalLineToRelative(1.923f)
+                close()
+                moveToRelative(-1.91f, -3.311f)
+                lineToRelative(-1.662f, 0.96f)
+                lineToRelative(1.661f, 0.955f)
+                lineToRelative(1.66f, -0.956f)
+                close()
+                moveToRelative(5.446f, 3.31f)
+                lineToRelative(1.66f, 0.96f)
+                verticalLineToRelative(-1.922f)
+                lineToRelative(-1.66f, -0.956f)
+                close()
+                moveToRelative(3.822f, 0f)
+                verticalLineToRelative(-1.918f)
+                lineToRelative(-1.662f, 0.956f)
+                verticalLineToRelative(1.922f)
+                close()
+                moveToRelative(-1.912f, -3.31f)
+                lineToRelative(-1.66f, 0.96f)
+                lineToRelative(1.66f, 0.955f)
+                lineToRelative(1.66f, -0.956f)
+                close()
+            }
+        }.build()
+        return _Trpc!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Trpc: ImageVector? = null

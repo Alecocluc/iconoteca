@@ -1,0 +1,110 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.RemoveSelection: ImageVector
+    get() {
+        if (_RemoveSelection != null) {
+            return _RemoveSelection!!
+        }
+        _RemoveSelection = ImageVector.Builder(
+            name = "RemoveSelection",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(493f, 840f)
+                lineTo(450f, 797f)
+                lineTo(602f, 645f)
+                lineTo(450f, 493f)
+                lineTo(493f, 450f)
+                lineTo(645f, 602f)
+                lineTo(797f, 450f)
+                lineTo(840f, 493f)
+                lineTo(688f, 645f)
+                lineTo(840f, 797f)
+                lineTo(797f, 840f)
+                lineTo(645f, 688f)
+                lineTo(493f, 840f)
+                close()
+                moveTo(285f, 840f)
+                lineTo(285f, 780f)
+                lineTo(345f, 780f)
+                lineTo(345f, 840f)
+                lineTo(285f, 840f)
+                close()
+                moveTo(180f, 180f)
+                lineTo(120f, 180f)
+                quadTo(120f, 155.25f, 137.63f, 137.62f)
+                quadTo(155.25f, 120f, 180f, 120f)
+                lineTo(180f, 180f)
+                close()
+                moveTo(285f, 180f)
+                lineTo(285f, 120f)
+                lineTo(345f, 120f)
+                lineTo(345f, 180f)
+                lineTo(285f, 180f)
+                close()
+                moveTo(450f, 180f)
+                lineTo(450f, 120f)
+                lineTo(510f, 120f)
+                lineTo(510f, 180f)
+                lineTo(450f, 180f)
+                close()
+                moveTo(615f, 180f)
+                lineTo(615f, 120f)
+                lineTo(675f, 120f)
+                lineTo(675f, 180f)
+                lineTo(615f, 180f)
+                close()
+                moveTo(780f, 180f)
+                lineTo(780f, 120f)
+                quadTo(804.75f, 120f, 822.38f, 137.62f)
+                quadTo(840f, 155.25f, 840f, 180f)
+                lineTo(780f, 180f)
+                close()
+                moveTo(180f, 780f)
+                lineTo(180f, 840f)
+                quadTo(155.25f, 840f, 137.63f, 822.37f)
+                quadTo(120f, 804.75f, 120f, 780f)
+                lineTo(180f, 780f)
+                close()
+                moveTo(120f, 675f)
+                lineTo(120f, 615f)
+                lineTo(180f, 615f)
+                lineTo(180f, 675f)
+                lineTo(120f, 675f)
+                close()
+                moveTo(120f, 510f)
+                lineTo(120f, 450f)
+                lineTo(180f, 450f)
+                lineTo(180f, 510f)
+                lineTo(120f, 510f)
+                close()
+                moveTo(120f, 345f)
+                lineTo(120f, 285f)
+                lineTo(180f, 285f)
+                lineTo(180f, 345f)
+                lineTo(120f, 345f)
+                close()
+                moveTo(780f, 345f)
+                lineTo(780f, 285f)
+                lineTo(840f, 285f)
+                lineTo(840f, 345f)
+                lineTo(780f, 345f)
+                close()
+            }
+        }.build()
+        return _RemoveSelection!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RemoveSelection: ImageVector? = null

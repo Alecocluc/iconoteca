@@ -1,0 +1,65 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.BaseballCap: ImageVector
+    get() {
+        if (_BaseballCap != null) {
+            return _BaseballCap!!
+        }
+        _BaseballCap = ImageVector.Builder(
+            name = "BaseballCap",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(128f, 24f)
+                arcTo(104.12f, 104.12f, 0f, false, false, 24f, 128f)
+                verticalLineToRelative(56f)
+                arcToRelative(24f, 24f, 0f, false, false, 24f, 24f)
+                arcToRelative(24.11f, 24.11f, 0f, false, false, 14.18f, -4.64f)
+                curveTo(74.33f, 194.53f, 95.6f, 184f, 128f, 184f)
+                reflectiveCurveToRelative(53.67f, 10.52f, 65.81f, 19.35f)
+                arcTo(24f, 24f, 0f, false, false, 232f, 184f)
+                verticalLineTo(128f)
+                arcTo(104.12f, 104.12f, 0f, false, false, 128f, 24f)
+                close()
+                moveTo(40f, 128f)
+                arcTo(88.15f, 88.15f, 0f, false, true, 109.81f, 41.9f)
+                arcToRelative(167f, 167f, 0f, false, false, -28.87f, 76.76f)
+                arcTo(166f, 166f, 0f, false, false, 40f, 136.88f)
+                close()
+                moveToRelative(176f, 56f)
+                arcToRelative(7.77f, 7.77f, 0f, false, true, -4.34f, 7.1f)
+                arcToRelative(8f, 8f, 0f, false, true, -8.44f, -0.69f)
+                curveTo(189.16f, 180.2f, 164.7f, 168f, 128f, 168f)
+                reflectiveCurveTo(66.84f, 180.2f, 52.78f, 190.42f)
+                arcToRelative(8f, 8f, 0f, false, true, -8.44f, 0.69f)
+                arcTo(7.77f, 7.77f, 0f, false, true, 40f, 184f)
+                verticalLineTo(156.07f)
+                arcToRelative(150.62f, 150.62f, 0f, false, true, 49.93f, -23.28f)
+                arcToRelative(7.06f, 7.06f, 0f, false, false, 1f, -0.26f)
+                arcToRelative(154.06f, 154.06f, 0f, false, true, 74.17f, 0f)
+                arcToRelative(8.64f, 8.64f, 0f, false, false, 1f, 0.27f)
+                arcTo(150.49f, 150.49f, 0f, false, true, 216f, 156.07f)
+                close()
+                moveToRelative(0f, -47.13f)
+                arcToRelative(166f, 166f, 0f, false, false, -40.94f, -18.22f)
+                arcTo(167f, 167f, 0f, false, false, 146.19f, 41.9f)
+                arcTo(88.15f, 88.15f, 0f, false, true, 216f, 128f)
+                close()
+            }
+        }.build()
+        return _BaseballCap!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BaseballCap: ImageVector? = null

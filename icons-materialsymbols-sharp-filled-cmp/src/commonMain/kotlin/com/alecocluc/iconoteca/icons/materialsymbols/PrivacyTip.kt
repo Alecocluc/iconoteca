@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.PrivacyTip: ImageVector
+    get() {
+        if (_PrivacyTip != null) {
+            return _PrivacyTip!!
+        }
+        _PrivacyTip = ImageVector.Builder(
+            name = "PrivacyTip",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(450f, 676f)
+                lineTo(510f, 676f)
+                lineTo(510f, 419f)
+                lineTo(450f, 419f)
+                lineTo(450f, 676f)
+                close()
+                moveTo(504f, 343f)
+                quadTo(514f, 333f, 514f, 319f)
+                quadTo(514f, 305f, 504f, 295f)
+                quadTo(494f, 285f, 480f, 285f)
+                quadTo(466f, 285f, 456f, 295f)
+                quadTo(446f, 305f, 446f, 319f)
+                quadTo(446f, 333f, 456f, 343f)
+                quadTo(466f, 353f, 480f, 353f)
+                quadTo(494f, 353f, 504f, 343f)
+                close()
+                moveTo(480f, 879f)
+                quadTo(340f, 844f, 250f, 716.5f)
+                quadTo(160f, 589f, 160f, 437f)
+                lineTo(160f, 199f)
+                lineTo(480f, 79f)
+                lineTo(800f, 199f)
+                lineTo(800f, 437f)
+                quadTo(800f, 589f, 710f, 716.5f)
+                quadTo(620f, 844f, 480f, 879f)
+                close()
+            }
+        }.build()
+        return _PrivacyTip!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PrivacyTip: ImageVector? = null

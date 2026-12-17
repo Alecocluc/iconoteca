@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.AdfScanner: ImageVector
+    get() {
+        if (_AdfScanner != null) {
+            return _AdfScanner!!
+        }
+        _AdfScanner = ImageVector.Builder(
+            name = "AdfScanner",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 800f)
+                lineTo(80f, 482f)
+                lineTo(242f, 482f)
+                lineTo(242f, 160f)
+                lineTo(718f, 160f)
+                lineTo(718f, 482f)
+                lineTo(880f, 482f)
+                lineTo(880f, 800f)
+                lineTo(80f, 800f)
+                close()
+                moveTo(302f, 482f)
+                lineTo(658f, 482f)
+                lineTo(658f, 220f)
+                lineTo(302f, 220f)
+                lineTo(302f, 482f)
+                close()
+                moveTo(739.18f, 637f)
+                quadTo(752f, 637f, 760.5f, 628.32f)
+                quadTo(769f, 619.65f, 769f, 606.82f)
+                quadTo(769f, 594f, 760.32f, 585.5f)
+                quadTo(751.65f, 577f, 738.82f, 577f)
+                quadTo(726f, 577f, 717.5f, 585.68f)
+                quadTo(709f, 594.35f, 709f, 607.18f)
+                quadTo(709f, 620f, 717.68f, 628.5f)
+                quadTo(726.35f, 637f, 739.18f, 637f)
+                close()
+            }
+        }.build()
+        return _AdfScanner!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AdfScanner: ImageVector? = null

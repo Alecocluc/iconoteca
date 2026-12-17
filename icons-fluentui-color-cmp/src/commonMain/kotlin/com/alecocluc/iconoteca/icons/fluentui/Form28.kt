@@ -1,0 +1,74 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TileMode
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Color.Form28: ImageVector
+    get() {
+        if (_Form28 != null) {
+            return _Form28!!
+        }
+        _Form28 = ImageVector.Builder(
+            name = "Form28",
+            defaultWidth = 28.dp,
+            defaultHeight = 28.dp,
+            viewportWidth = 28f,
+            viewportHeight = 28f,
+        ).apply {
+            path(
+                fill = Brush.linearGradient(0f to Color(0xFFB3E0FF), 1f to Color(0xFF8CD0FF), start = Offset(10.86f, 3f), end = Offset(19.29f, 23.81f), tileMode = TileMode.Clamp),
+            ) {
+                moveTo(6.75f, 3f)
+                arcTo(3.75f, 3.75f, 0f, false, false, 3f, 6.75f)
+                verticalLineToRelative(14.5f)
+                arcTo(3.75f, 3.75f, 0f, false, false, 6.75f, 25f)
+                horizontalLineToRelative(14.5f)
+                arcTo(3.75f, 3.75f, 0f, false, false, 25f, 21.25f)
+                verticalLineTo(6.75f)
+                arcTo(3.75f, 3.75f, 0f, false, false, 21.25f, 3f)
+                horizontalLineTo(6.75f)
+                close()
+            }
+            path(
+                fill = Brush.linearGradient(0f to Color(0xFF0094F0), 1f to Color(0xFF2764E7), start = Offset(5.2f, 5.72f), end = Offset(24.61f, 9.28f), tileMode = TileMode.Clamp),
+            ) {
+                moveTo(6f, 12.5f)
+                arcToRelative(2.5f, 2.5f, 0f, true, true, 5f, 0f)
+                arcToRelative(2.5f, 2.5f, 0f, false, true, -5f, 0f)
+                close()
+                moveTo(8.5f, 17f)
+                arcToRelative(2.5f, 2.5f, 0f, true, false, 0f, 5f)
+                arcToRelative(2.5f, 2.5f, 0f, false, false, 0f, -5f)
+                close()
+                moveToRelative(4.5f, -4.75f)
+                curveToRelative(0f, -0.41f, 0.34f, -0.75f, 0.75f, -0.75f)
+                horizontalLineToRelative(7.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, 1.5f)
+                horizontalLineToRelative(-7.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.75f, -0.75f)
+                close()
+                moveToRelative(0.75f, 6.25f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 0f, 1.5f)
+                horizontalLineToRelative(7.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 0f, -1.5f)
+                horizontalLineToRelative(-7.5f)
+                close()
+                moveTo(6f, 7.25f)
+                curveToRelative(0f, -0.41f, 0.34f, -0.75f, 0.75f, -0.75f)
+                horizontalLineToRelative(14.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, 1.5f)
+                horizontalLineTo(6.75f)
+                arcTo(0.75f, 0.75f, 0f, false, true, 6f, 7.25f)
+                close()
+            }
+        }.build()
+        return _Form28!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Form28: ImageVector? = null

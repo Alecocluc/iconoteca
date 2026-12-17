@@ -1,0 +1,145 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.KanjiAlcohol: ImageVector
+    get() {
+        if (_KanjiAlcohol != null) {
+            return _KanjiAlcohol!!
+        }
+        _KanjiAlcohol = ImageVector.Builder(
+            name = "KanjiAlcohol",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(381f, 800f)
+                lineTo(381f, 810f)
+                quadTo(381f, 822.75f, 372.32f, 831.37f)
+                quadTo(363.65f, 840f, 350.82f, 840f)
+                quadTo(338f, 840f, 329.5f, 831.37f)
+                quadTo(321f, 822.75f, 321f, 810f)
+                lineTo(321f, 397f)
+                quadTo(321f, 350.33f, 354.54f, 317.67f)
+                quadTo(388.08f, 285f, 436f, 285f)
+                lineTo(491f, 285f)
+                lineTo(491f, 180f)
+                lineTo(392f, 180f)
+                quadTo(379.25f, 180f, 370.63f, 171.32f)
+                quadTo(362f, 162.65f, 362f, 149.82f)
+                quadTo(362f, 137f, 370.63f, 128.5f)
+                quadTo(379.25f, 120f, 392f, 120f)
+                lineTo(769f, 120f)
+                quadTo(781.75f, 120f, 790.38f, 128.68f)
+                quadTo(799f, 137.35f, 799f, 150.18f)
+                quadTo(799f, 163f, 790.38f, 171.5f)
+                quadTo(781.75f, 180f, 769f, 180f)
+                lineTo(671f, 180f)
+                lineTo(671f, 285f)
+                lineTo(726f, 285f)
+                quadTo(773.5f, 285f, 806.75f, 317.67f)
+                quadTo(840f, 350.33f, 840f, 397f)
+                lineTo(840f, 810f)
+                quadTo(840f, 822.75f, 831.32f, 831.37f)
+                quadTo(822.65f, 840f, 809.82f, 840f)
+                quadTo(797f, 840f, 788.5f, 831.37f)
+                quadTo(780f, 822.75f, 780f, 810f)
+                lineTo(780f, 800f)
+                lineTo(381f, 800f)
+                close()
+                moveTo(381f, 740f)
+                lineTo(780f, 740f)
+                lineTo(780f, 640f)
+                lineTo(381f, 640f)
+                lineTo(381f, 740f)
+                close()
+                moveTo(381f, 580f)
+                lineTo(780f, 580f)
+                lineTo(780f, 510f)
+                lineTo(727f, 510f)
+                quadTo(679f, 510f, 647f, 477.5f)
+                quadTo(615f, 445f, 613f, 397f)
+                lineTo(611f, 345f)
+                lineTo(551f, 345f)
+                quadTo(550f, 377f, 540.5f, 407.5f)
+                quadTo(531f, 438f, 513f, 467f)
+                lineTo(497f, 491f)
+                quadTo(490f, 502f, 478.5f, 504.5f)
+                quadTo(467f, 507f, 456f, 500.5f)
+                quadTo(445f, 494f, 442f, 482f)
+                quadTo(439f, 470f, 446f, 459f)
+                lineTo(462f, 436f)
+                quadTo(476f, 414.95f, 483f, 391.48f)
+                quadTo(490f, 368f, 491f, 345f)
+                lineTo(435f, 345f)
+                quadTo(412.05f, 345f, 396.52f, 359.95f)
+                quadTo(381f, 374.9f, 381f, 397f)
+                lineTo(381f, 580f)
+                close()
+                moveTo(551f, 285f)
+                lineTo(611f, 285f)
+                lineTo(611f, 180f)
+                lineTo(551f, 180f)
+                lineTo(551f, 285f)
+                close()
+                moveTo(727f, 450f)
+                lineTo(780f, 450f)
+                lineTo(780f, 397.5f)
+                quadTo(780f, 375.19f, 764.33f, 360.09f)
+                quadTo(748.66f, 345f, 725.5f, 345f)
+                lineTo(671f, 345f)
+                lineTo(673f, 397f)
+                quadTo(674f, 419f, 689.24f, 434.5f)
+                quadTo(704.47f, 450f, 727f, 450f)
+                close()
+                moveTo(118.5f, 734f)
+                quadTo(114f, 722f, 119f, 711f)
+                lineTo(186f, 564f)
+                quadTo(191.34f, 552.89f, 203.17f, 548.44f)
+                quadTo(215f, 544f, 226f, 549f)
+                quadTo(237f, 554f, 241.5f, 566f)
+                quadTo(246f, 578f, 241f, 589f)
+                lineTo(174f, 736f)
+                quadTo(168.66f, 747.11f, 156.83f, 751.56f)
+                quadTo(145f, 756f, 134f, 751f)
+                quadTo(123f, 746f, 118.5f, 734f)
+                close()
+                moveTo(181.85f, 405.47f)
+                quadTo(170f, 407f, 160f, 399f)
+                lineTo(123f, 369f)
+                quadTo(113.06f, 360.56f, 111.53f, 348.28f)
+                quadTo(110f, 336f, 118f, 326f)
+                quadTo(126f, 316f, 138f, 315f)
+                quadTo(150f, 314f, 160f, 322f)
+                lineTo(198f, 352f)
+                quadTo(208f, 360f, 209f, 372f)
+                quadTo(210f, 384f, 201.85f, 393.97f)
+                quadTo(193.7f, 403.93f, 181.85f, 405.47f)
+                close()
+                moveTo(212f, 255f)
+                quadTo(200f, 256f, 190f, 248f)
+                lineTo(153f, 218f)
+                quadTo(143.06f, 209.81f, 141.53f, 197.91f)
+                quadTo(140f, 186f, 148.15f, 176.03f)
+                quadTo(156.3f, 166.07f, 168.15f, 164.53f)
+                quadTo(180f, 163f, 190f, 171f)
+                lineTo(228f, 201f)
+                quadTo(238f, 209f, 239f, 221.5f)
+                quadTo(240f, 234f, 232f, 244f)
+                quadTo(224f, 254f, 212f, 255f)
+                close()
+            }
+        }.build()
+        return _KanjiAlcohol!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _KanjiAlcohol: ImageVector? = null

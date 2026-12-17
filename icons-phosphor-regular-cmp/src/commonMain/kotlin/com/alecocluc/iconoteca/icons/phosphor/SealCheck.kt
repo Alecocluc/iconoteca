@@ -1,0 +1,108 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.SealCheck: ImageVector
+    get() {
+        if (_SealCheck != null) {
+            return _SealCheck!!
+        }
+        _SealCheck = ImageVector.Builder(
+            name = "SealCheck",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(225.86f, 102.82f)
+                curveToRelative(-3.77f, -3.94f, -7.67f, -8f, -9.14f, -11.57f)
+                curveToRelative(-1.36f, -3.27f, -1.44f, -8.69f, -1.52f, -13.94f)
+                curveToRelative(-0.15f, -9.76f, -0.31f, -20.82f, -8f, -28.51f)
+                reflectiveCurveToRelative(-18.75f, -7.85f, -28.51f, -8f)
+                curveToRelative(-5.25f, -0.08f, -10.67f, -0.16f, -13.94f, -1.52f)
+                curveToRelative(-3.56f, -1.47f, -7.63f, -5.37f, -11.57f, -9.14f)
+                curveTo(146.28f, 23.51f, 138.44f, 16f, 128f, 16f)
+                reflectiveCurveToRelative(-18.27f, 7.51f, -25.18f, 14.14f)
+                curveToRelative(-3.94f, 3.77f, -8f, 7.67f, -11.57f, 9.14f)
+                curveTo(88f, 40.64f, 82.56f, 40.72f, 77.31f, 40.8f)
+                curveToRelative(-9.76f, 0.15f, -20.82f, 0.31f, -28.51f, 8f)
+                reflectiveCurveTo(41f, 67.55f, 40.8f, 77.31f)
+                curveToRelative(-0.08f, 5.25f, -0.16f, 10.67f, -1.52f, 13.94f)
+                curveToRelative(-1.47f, 3.56f, -5.37f, 7.63f, -9.14f, 11.57f)
+                curveTo(23.51f, 109.72f, 16f, 117.56f, 16f, 128f)
+                reflectiveCurveToRelative(7.51f, 18.27f, 14.14f, 25.18f)
+                curveToRelative(3.77f, 3.94f, 7.67f, 8f, 9.14f, 11.57f)
+                curveToRelative(1.36f, 3.27f, 1.44f, 8.69f, 1.52f, 13.94f)
+                curveToRelative(0.15f, 9.76f, 0.31f, 20.82f, 8f, 28.51f)
+                reflectiveCurveToRelative(18.75f, 7.85f, 28.51f, 8f)
+                curveToRelative(5.25f, 0.08f, 10.67f, 0.16f, 13.94f, 1.52f)
+                curveToRelative(3.56f, 1.47f, 7.63f, 5.37f, 11.57f, 9.14f)
+                curveTo(109.72f, 232.49f, 117.56f, 240f, 128f, 240f)
+                reflectiveCurveToRelative(18.27f, -7.51f, 25.18f, -14.14f)
+                curveToRelative(3.94f, -3.77f, 8f, -7.67f, 11.57f, -9.14f)
+                curveToRelative(3.27f, -1.36f, 8.69f, -1.44f, 13.94f, -1.52f)
+                curveToRelative(9.76f, -0.15f, 20.82f, -0.31f, 28.51f, -8f)
+                reflectiveCurveToRelative(7.85f, -18.75f, 8f, -28.51f)
+                curveToRelative(0.08f, -5.25f, 0.16f, -10.67f, 1.52f, -13.94f)
+                curveToRelative(1.47f, -3.56f, 5.37f, -7.63f, 9.14f, -11.57f)
+                curveTo(232.49f, 146.28f, 240f, 138.44f, 240f, 128f)
+                reflectiveCurveTo(232.49f, 109.73f, 225.86f, 102.82f)
+                close()
+                moveToRelative(-11.55f, 39.29f)
+                curveToRelative(-4.79f, 5f, -9.75f, 10.17f, -12.38f, 16.52f)
+                curveToRelative(-2.52f, 6.1f, -2.63f, 13.07f, -2.73f, 19.82f)
+                curveToRelative(-0.1f, 7f, -0.21f, 14.33f, -3.32f, 17.43f)
+                reflectiveCurveToRelative(-10.39f, 3.22f, -17.43f, 3.32f)
+                curveToRelative(-6.75f, 0.1f, -13.72f, 0.21f, -19.82f, 2.73f)
+                curveToRelative(-6.35f, 2.63f, -11.52f, 7.59f, -16.52f, 12.38f)
+                reflectiveCurveTo(132f, 224f, 128f, 224f)
+                reflectiveCurveToRelative(-9.15f, -4.92f, -14.11f, -9.69f)
+                reflectiveCurveToRelative(-10.17f, -9.75f, -16.52f, -12.38f)
+                curveToRelative(-6.1f, -2.52f, -13.07f, -2.63f, -19.82f, -2.73f)
+                curveToRelative(-7f, -0.1f, -14.33f, -0.21f, -17.43f, -3.32f)
+                reflectiveCurveToRelative(-3.22f, -10.39f, -3.32f, -17.43f)
+                curveToRelative(-0.1f, -6.75f, -0.21f, -13.72f, -2.73f, -19.82f)
+                curveToRelative(-2.63f, -6.35f, -7.59f, -11.52f, -12.38f, -16.52f)
+                reflectiveCurveTo(32f, 132f, 32f, 128f)
+                reflectiveCurveToRelative(4.92f, -9.15f, 9.69f, -14.11f)
+                reflectiveCurveToRelative(9.75f, -10.17f, 12.38f, -16.52f)
+                curveToRelative(2.52f, -6.1f, 2.63f, -13.07f, 2.73f, -19.82f)
+                curveToRelative(0.1f, -7f, 0.21f, -14.33f, 3.32f, -17.43f)
+                reflectiveCurveTo(70.51f, 56.9f, 77.55f, 56.8f)
+                curveToRelative(6.75f, -0.1f, 13.72f, -0.21f, 19.82f, -2.73f)
+                curveToRelative(6.35f, -2.63f, 11.52f, -7.59f, 16.52f, -12.38f)
+                reflectiveCurveTo(124f, 32f, 128f, 32f)
+                reflectiveCurveToRelative(9.15f, 4.92f, 14.11f, 9.69f)
+                reflectiveCurveToRelative(10.17f, 9.75f, 16.52f, 12.38f)
+                curveToRelative(6.1f, 2.52f, 13.07f, 2.63f, 19.82f, 2.73f)
+                curveToRelative(7f, 0.1f, 14.33f, 0.21f, 17.43f, 3.32f)
+                reflectiveCurveToRelative(3.22f, 10.39f, 3.32f, 17.43f)
+                curveToRelative(0.1f, 6.75f, 0.21f, 13.72f, 2.73f, 19.82f)
+                curveToRelative(2.63f, 6.35f, 7.59f, 11.52f, 12.38f, 16.52f)
+                reflectiveCurveTo(224f, 124f, 224f, 128f)
+                reflectiveCurveTo(219.08f, 137.15f, 214.31f, 142.11f)
+                close()
+                moveTo(173.66f, 98.34f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, 11.32f)
+                lineToRelative(-56f, 56f)
+                arcToRelative(8f, 8f, 0f, false, true, -11.32f, 0f)
+                lineToRelative(-24f, -24f)
+                arcToRelative(8f, 8f, 0f, false, true, 11.32f, -11.32f)
+                lineTo(112f, 148.69f)
+                lineToRelative(50.34f, -50.35f)
+                arcTo(8f, 8f, 0f, false, true, 173.66f, 98.34f)
+                close()
+            }
+        }.build()
+        return _SealCheck!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SealCheck: ImageVector? = null

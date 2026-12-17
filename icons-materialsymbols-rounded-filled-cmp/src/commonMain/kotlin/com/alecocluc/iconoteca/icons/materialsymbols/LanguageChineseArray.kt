@@ -1,0 +1,145 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.LanguageChineseArray: ImageVector
+    get() {
+        if (_LanguageChineseArray != null) {
+            return _LanguageChineseArray!!
+        }
+        _LanguageChineseArray = ImageVector.Builder(
+            name = "LanguageChineseArray",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(173f, 486f)
+                quadTo(164f, 495f, 155f, 503.5f)
+                quadTo(146f, 512f, 137f, 520f)
+                quadTo(130f, 526f, 121.5f, 525.5f)
+                quadTo(113f, 525f, 108f, 518f)
+                quadTo(102f, 511f, 103.5f, 502f)
+                quadTo(105f, 493f, 113f, 487f)
+                quadTo(142f, 461f, 167.5f, 433f)
+                quadTo(193f, 405f, 216f, 375f)
+                quadTo(221f, 368f, 229.5f, 365.5f)
+                quadTo(238f, 363f, 246f, 366f)
+                quadTo(253f, 368f, 256f, 375.5f)
+                quadTo(259f, 383f, 254f, 389f)
+                quadTo(244f, 403f, 233.5f, 416.5f)
+                quadTo(223f, 430f, 211f, 444f)
+                lineTo(211f, 681f)
+                quadTo(211f, 689f, 205.5f, 694.5f)
+                quadTo(200f, 700f, 192f, 700f)
+                quadTo(184f, 700f, 178.5f, 694.5f)
+                quadTo(173f, 689f, 173f, 681f)
+                lineTo(173f, 486f)
+                close()
+                moveTo(390f, 700f)
+                lineTo(371f, 699f)
+                quadTo(363f, 698f, 355.5f, 693f)
+                quadTo(348f, 688f, 346f, 680f)
+                quadTo(344f, 672f, 347.5f, 667f)
+                quadTo(351f, 662f, 359f, 662f)
+                lineTo(410f, 662f)
+                quadTo(416f, 662f, 420.5f, 657.5f)
+                quadTo(425f, 653f, 425f, 647f)
+                lineTo(425f, 449f)
+                lineTo(284f, 449f)
+                quadTo(276f, 449f, 271.5f, 444f)
+                quadTo(267f, 439f, 267f, 431f)
+                quadTo(267f, 423f, 271.5f, 418.5f)
+                quadTo(276f, 414f, 284f, 414f)
+                lineTo(517f, 414f)
+                quadTo(525f, 414f, 530f, 419f)
+                quadTo(535f, 424f, 535f, 432f)
+                quadTo(535f, 440f, 530f, 445f)
+                quadTo(525f, 450f, 517f, 450f)
+                lineTo(463f, 450f)
+                lineTo(463f, 653f)
+                quadTo(463f, 663f, 461f, 673f)
+                quadTo(459f, 683f, 451f, 689f)
+                quadTo(437f, 697f, 421.5f, 698.5f)
+                quadTo(406f, 700f, 390f, 700f)
+                close()
+                moveTo(232f, 284f)
+                quadTo(212f, 310f, 188f, 332f)
+                quadTo(164f, 354f, 138f, 374f)
+                quadTo(131f, 379f, 123f, 379f)
+                quadTo(115f, 379f, 110f, 372f)
+                quadTo(105f, 365f, 107f, 357f)
+                quadTo(109f, 349f, 115f, 344f)
+                quadTo(137f, 326f, 158f, 307.5f)
+                quadTo(179f, 289f, 197f, 268f)
+                quadTo(203f, 261f, 210.5f, 259f)
+                quadTo(218f, 257f, 226f, 260f)
+                quadTo(233f, 263f, 235f, 270.5f)
+                quadTo(237f, 278f, 232f, 284f)
+                close()
+                moveTo(504f, 322f)
+                lineTo(304f, 322f)
+                quadTo(296f, 322f, 291.5f, 317f)
+                quadTo(287f, 312f, 287f, 304f)
+                quadTo(287f, 296f, 291.5f, 291.5f)
+                quadTo(296f, 287f, 304f, 287f)
+                lineTo(505f, 287f)
+                quadTo(513f, 287f, 518f, 292f)
+                quadTo(523f, 297f, 522f, 305f)
+                quadTo(521f, 312f, 516f, 317f)
+                quadTo(511f, 322f, 504f, 322f)
+                close()
+                moveTo(704f, 640f)
+                quadTo(736f, 640f, 767f, 625f)
+                quadTo(798f, 610f, 824f, 582f)
+                lineTo(824f, 461f)
+                quadTo(795f, 465f, 773f, 469.5f)
+                quadTo(751f, 474f, 731f, 480f)
+                quadTo(681f, 496f, 656f, 519.5f)
+                quadTo(631f, 543f, 631f, 575f)
+                quadTo(631f, 604f, 651f, 622f)
+                quadTo(671f, 640f, 704f, 640f)
+                close()
+                moveTo(690f, 691f)
+                quadTo(636f, 691f, 603.5f, 660f)
+                quadTo(571f, 629f, 571f, 577f)
+                quadTo(571f, 527f, 605f, 493.5f)
+                quadTo(639f, 460f, 710f, 440f)
+                quadTo(732f, 434f, 760.5f, 428.5f)
+                quadTo(789f, 423f, 824f, 418f)
+                quadTo(824f, 362f, 805.5f, 335.5f)
+                quadTo(787f, 309f, 739f, 309f)
+                quadTo(717f, 309f, 695f, 315.5f)
+                quadTo(673f, 322f, 644f, 338f)
+                quadTo(634f, 343f, 624f, 340.5f)
+                quadTo(614f, 338f, 609f, 329f)
+                quadTo(604f, 319f, 606.5f, 309f)
+                quadTo(609f, 299f, 619f, 294f)
+                quadTo(650f, 277f, 683.5f, 267f)
+                quadTo(717f, 257f, 751f, 257f)
+                quadTo(820f, 257f, 852f, 299.5f)
+                quadTo(884f, 342f, 884f, 420f)
+                lineTo(884f, 657f)
+                quadTo(884f, 668f, 877f, 675f)
+                quadTo(870f, 682f, 859f, 682f)
+                lineTo(856f, 682f)
+                quadTo(846f, 682f, 839.5f, 675.5f)
+                quadTo(833f, 669f, 831f, 660f)
+                lineTo(828f, 633f)
+                quadTo(798f, 661f, 761.5f, 676f)
+                quadTo(725f, 691f, 690f, 691f)
+                close()
+            }
+        }.build()
+        return _LanguageChineseArray!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LanguageChineseArray: ImageVector? = null

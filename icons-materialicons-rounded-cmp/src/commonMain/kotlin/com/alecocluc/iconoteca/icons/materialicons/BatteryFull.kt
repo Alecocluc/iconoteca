@@ -1,0 +1,46 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Rounded.BatteryFull: ImageVector
+    get() {
+        if (_BatteryFull != null) {
+            return _BatteryFull!!
+        }
+        _BatteryFull = ImageVector.Builder(
+            name = "BatteryFull",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(15.67f, 4f)
+                horizontalLineTo(14f)
+                verticalLineTo(3f)
+                curveToRelative(0f, -0.55f, -0.45f, -1f, -1f, -1f)
+                horizontalLineToRelative(-2f)
+                curveToRelative(-0.55f, 0f, -1f, 0.45f, -1f, 1f)
+                verticalLineToRelative(1f)
+                horizontalLineTo(8.33f)
+                curveTo(7.6f, 4f, 7f, 4.6f, 7f, 5.33f)
+                verticalLineToRelative(15.33f)
+                curveTo(7f, 21.4f, 7.6f, 22f, 8.34f, 22f)
+                horizontalLineToRelative(7.32f)
+                curveToRelative(0.74f, 0f, 1.34f, -0.6f, 1.34f, -1.33f)
+                verticalLineTo(5.33f)
+                curveTo(17f, 4.6f, 16.4f, 4f, 15.67f, 4f)
+                close()
+            }
+        }.build()
+        return _BatteryFull!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BatteryFull: ImageVector? = null

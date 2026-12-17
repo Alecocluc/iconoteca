@@ -1,0 +1,91 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.BeerMeal: ImageVector
+    get() {
+        if (_BeerMeal != null) {
+            return _BeerMeal!!
+        }
+        _BeerMeal = ImageVector.Builder(
+            name = "BeerMeal",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 880f)
+                lineTo(80f, 660f)
+                lineTo(468f, 660f)
+                lineTo(468f, 880f)
+                lineTo(80f, 880f)
+                close()
+                moveTo(528f, 840f)
+                lineTo(528f, 600f)
+                lineTo(327f, 600f)
+                lineTo(327f, 480f)
+                quadTo(274f, 469f, 239f, 429.5f)
+                quadTo(204f, 390f, 204f, 334.79f)
+                quadTo(204f, 285.39f, 235f, 245.2f)
+                quadTo(266f, 205f, 313f, 189f)
+                quadTo(336f, 141f, 380.76f, 110f)
+                quadTo(425.51f, 79f, 480f, 79f)
+                quadTo(515f, 79f, 545f, 91.5f)
+                quadTo(575f, 104f, 601f, 127f)
+                quadTo(612.03f, 124.2f, 622.52f, 122.1f)
+                quadTo(633f, 120f, 643.71f, 120f)
+                quadTo(708f, 120f, 752.5f, 164.76f)
+                quadTo(797f, 209.51f, 797f, 274f)
+                quadTo(797f, 296f, 787.5f, 314f)
+                quadTo(778f, 332f, 760f, 345f)
+                lineTo(920f, 345f)
+                lineTo(920f, 740f)
+                lineTo(760f, 740f)
+                lineTo(760f, 840f)
+                lineTo(528f, 840f)
+                close()
+                moveTo(357.06f, 429f)
+                quadTo(383.49f, 429f, 404.74f, 414.5f)
+                quadTo(426f, 400f, 444f, 381f)
+                lineTo(502f, 322f)
+                quadTo(521.82f, 302.08f, 548.25f, 293.54f)
+                quadTo(574.68f, 285f, 603f, 285f)
+                lineTo(737f, 285f)
+                lineTo(737f, 274f)
+                quadTo(737f, 235.22f, 709.67f, 207.61f)
+                quadTo(682.34f, 180f, 643.96f, 180f)
+                quadTo(630f, 180f, 617f, 182f)
+                quadTo(604f, 184f, 591f, 189f)
+                lineTo(585f, 192f)
+                lineTo(559f, 169f)
+                quadTo(542f, 155f, 522f, 147.5f)
+                quadTo(502f, 140f, 480.44f, 140f)
+                quadTo(444.13f, 140f, 414.07f, 159.5f)
+                quadTo(384f, 179f, 369f, 211f)
+                lineTo(355.6f, 238.22f)
+                lineTo(327f, 247f)
+                quadTo(299f, 257.42f, 281.5f, 281.16f)
+                quadTo(264f, 304.89f, 264f, 335f)
+                quadTo(264f, 373.78f, 291f, 401.39f)
+                quadTo(318f, 429f, 357.06f, 429f)
+                close()
+                moveTo(760f, 680f)
+                lineTo(860f, 680f)
+                lineTo(860f, 405f)
+                lineTo(760f, 405f)
+                lineTo(760f, 680f)
+                close()
+            }
+        }.build()
+        return _BeerMeal!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BeerMeal: ImageVector? = null

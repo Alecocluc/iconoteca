@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Pixiv: ImageVector
+    get() {
+        if (_Pixiv != null) {
+            return _Pixiv!!
+        }
+        _Pixiv = ImageVector.Builder(
+            name = "Pixiv",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(4.94f, 0f)
+                arcTo(4.953f, 4.953f, 0f, false, false, 0f, 4.94f)
+                verticalLineToRelative(14.12f)
+                arcTo(4.953f, 4.953f, 0f, false, false, 4.94f, 24f)
+                horizontalLineToRelative(14.12f)
+                arcTo(4.953f, 4.953f, 0f, false, false, 24f, 19.06f)
+                curveToRelative(-0.014f, 1.355f, 0f, -14.12f, 0f, -14.12f)
+                arcTo(4.953f, 4.953f, 0f, false, false, 19.06f, 0f)
+                close()
+                moveToRelative(1.783f, 5.465f)
+                horizontalLineToRelative(0.904f)
+                arcToRelative(0.37f, 0.37f, 0f, false, true, 0.31f, 0.17f)
+                lineToRelative(0.752f, 1.17f)
+                arcToRelative(6.172f, 6.172f, 0f, false, true, 10.01f, 4.834f)
+                arcToRelative(6.172f, 6.172f, 0f, false, true, -9.394f, 5.265f)
+                verticalLineToRelative(2.016f)
+                arcToRelative(0.37f, 0.37f, 0f, false, true, -0.37f, 0.367f)
+                horizontalLineTo(6.724f)
+                arcToRelative(0.37f, 0.37f, 0f, false, true, -0.37f, -0.367f)
+                verticalLineTo(5.834f)
+                arcToRelative(0.37f, 0.37f, 0f, false, true, 0.37f, -0.37f)
+                moveToRelative(5.804f, 2.951f)
+                arcToRelative(3.222f, 3.222f, 0f, true, false, -0.002f, 6.443f)
+                arcToRelative(3.222f, 3.222f, 0f, false, false, 0.002f, -6.443f)
+            }
+        }.build()
+        return _Pixiv!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Pixiv: ImageVector? = null

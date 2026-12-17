@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.FolderLock: ImageVector
+    get() {
+        if (_FolderLock != null) {
+            return _FolderLock!!
+        }
+        _FolderLock = ImageVector.Builder(
+            name = "FolderLock",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(216f, 72f)
+                horizontalLineTo(131.31f)
+                lineTo(104f, 44.69f)
+                arcTo(15.86f, 15.86f, 0f, false, false, 92.69f, 40f)
+                horizontalLineTo(40f)
+                arcTo(16f, 16f, 0f, false, false, 24f, 56f)
+                verticalLineTo(200.62f)
+                arcTo(15.4f, 15.4f, 0f, false, false, 39.38f, 216f)
+                horizontalLineToRelative(73.18f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, -16f)
+                horizontalLineTo(40f)
+                verticalLineTo(88f)
+                horizontalLineTo(216f)
+                verticalLineToRelative(16f)
+                arcToRelative(8f, 8f, 0f, false, false, 16f, 0f)
+                verticalLineTo(88f)
+                arcTo(16f, 16f, 0f, false, false, 216f, 72f)
+                close()
+                moveTo(40f, 72f)
+                verticalLineTo(56f)
+                horizontalLineTo(92.69f)
+                lineToRelative(16f, 16f)
+                close()
+                moveToRelative(184f, 88f)
+                horizontalLineToRelative(-8f)
+                verticalLineToRelative(-4f)
+                arcToRelative(28f, 28f, 0f, false, false, -56f, 0f)
+                verticalLineToRelative(4f)
+                horizontalLineToRelative(-8f)
+                arcToRelative(8f, 8f, 0f, false, false, -8f, 8f)
+                verticalLineToRelative(40f)
+                arcToRelative(8f, 8f, 0f, false, false, 8f, 8f)
+                horizontalLineToRelative(72f)
+                arcToRelative(8f, 8f, 0f, false, false, 8f, -8f)
+                verticalLineTo(168f)
+                arcTo(8f, 8f, 0f, false, false, 224f, 160f)
+                close()
+                moveToRelative(-24f, 0f)
+                horizontalLineTo(176f)
+                verticalLineToRelative(-4f)
+                arcToRelative(12f, 12f, 0f, false, true, 24f, 0f)
+                close()
+            }
+        }.build()
+        return _FolderLock!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FolderLock: ImageVector? = null

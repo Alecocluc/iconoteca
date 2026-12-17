@@ -1,0 +1,48 @@
+# Phosphor - six 256x256 weights: thin, light, regular, bold, fill, and duotone.
+[pack]
+name        = "phosphor"
+receiver    = "Phosphor"
+package     = "com.alecocluc.iconoteca.icons.phosphor"
+license     = "MIT"
+license_url = "https://github.com/phosphor-icons/core/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/phosphor-icons/core.git"
+ref  = "v2.0.8"
+
+[[variant]]
+id                = "thin"
+glob              = "assets/thin/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-thin"
+
+[[variant]]
+id                = "light"
+glob              = "assets/light/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-light"
+
+[[variant]]
+id                = "regular"
+glob              = "assets/regular/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-regular"
+
+[[variant]]
+id                = "bold"
+glob              = "assets/bold/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-bold"
+
+[[variant]]
+id                = "fill"
+glob              = "assets/fill/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-fill"
+
+[[variant]]
+id                = "duotone"
+glob              = "assets/duotone/*.svg"
+default_color     = "#000000"
+name_strip_suffix = "-duotone"

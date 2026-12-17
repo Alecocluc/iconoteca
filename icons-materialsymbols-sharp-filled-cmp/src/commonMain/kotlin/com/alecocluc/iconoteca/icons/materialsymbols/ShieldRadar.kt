@@ -1,0 +1,81 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.ShieldRadar: ImageVector
+    get() {
+        if (_ShieldRadar != null) {
+            return _ShieldRadar!!
+        }
+        _ShieldRadar = ImageVector.Builder(
+            name = "ShieldRadar",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(680f, 920f)
+                quadTo(580f, 920f, 509.5f, 850f)
+                quadTo(439f, 780f, 439f, 680f)
+                quadTo(439f, 580f, 509.5f, 510f)
+                quadTo(580f, 440f, 680f, 440f)
+                quadTo(780f, 440f, 850f, 510f)
+                quadTo(920f, 580f, 920f, 680f)
+                quadTo(920f, 705f, 915f, 728.5f)
+                quadTo(910f, 752f, 901f, 774f)
+                lineTo(854f, 727f)
+                quadTo(857f, 716f, 858.5f, 704f)
+                quadTo(860f, 692f, 860f, 680f)
+                quadTo(860f, 605f, 807f, 552.5f)
+                quadTo(754f, 500f, 679f, 500f)
+                quadTo(604f, 500f, 551.5f, 552.5f)
+                quadTo(499f, 605f, 499f, 680f)
+                quadTo(499f, 755f, 551.5f, 807.5f)
+                quadTo(604f, 860f, 679f, 860f)
+                quadTo(691f, 860f, 703.5f, 858.5f)
+                quadTo(716f, 857f, 727f, 854f)
+                lineTo(774f, 901f)
+                quadTo(752f, 910f, 728.5f, 915f)
+                quadTo(705f, 920f, 680f, 920f)
+                close()
+                moveTo(629f, 629f)
+                quadTo(650f, 608f, 680f, 608f)
+                quadTo(710f, 608f, 731f, 629f)
+                quadTo(752f, 650f, 752f, 680f)
+                quadTo(752f, 684f, 748f, 705f)
+                lineTo(874f, 832f)
+                lineTo(831f, 873f)
+                lineTo(705f, 748f)
+                quadTo(700f, 750f, 680f, 752f)
+                quadTo(650f, 752f, 629f, 731f)
+                quadTo(608f, 710f, 608f, 680f)
+                quadTo(608f, 650f, 629f, 629f)
+                close()
+                moveTo(160f, 437f)
+                lineTo(160f, 199f)
+                lineTo(480f, 79f)
+                lineTo(800f, 199f)
+                lineTo(800f, 405f)
+                quadTo(771f, 393f, 741f, 386.5f)
+                quadTo(711f, 380f, 680f, 380f)
+                quadTo(555f, 380f, 467f, 467.5f)
+                quadTo(379f, 555f, 379f, 680f)
+                quadTo(379f, 732f, 396.5f, 780f)
+                quadTo(414f, 828f, 446f, 868f)
+                quadTo(320f, 822f, 240f, 701f)
+                quadTo(160f, 580f, 160f, 437f)
+                close()
+            }
+        }.build()
+        return _ShieldRadar!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ShieldRadar: ImageVector? = null

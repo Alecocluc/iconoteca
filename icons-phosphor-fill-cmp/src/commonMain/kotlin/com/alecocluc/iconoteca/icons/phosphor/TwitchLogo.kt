@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.TwitchLogo: ImageVector
+    get() {
+        if (_TwitchLogo != null) {
+            return _TwitchLogo!!
+        }
+        _TwitchLogo = ImageVector.Builder(
+            name = "TwitchLogo",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(208f, 32f)
+                horizontalLineTo(48f)
+                arcTo(16f, 16f, 0f, false, false, 32f, 48f)
+                verticalLineTo(192f)
+                arcToRelative(16f, 16f, 0f, false, false, 16f, 16f)
+                horizontalLineTo(64f)
+                verticalLineToRelative(32f)
+                arcToRelative(8f, 8f, 0f, false, false, 13.12f, 6.15f)
+                lineTo(122.9f, 208f)
+                horizontalLineToRelative(42.2f)
+                arcToRelative(16f, 16f, 0f, false, false, 10.25f, -3.71f)
+                lineToRelative(42.89f, -35.75f)
+                arcTo(15.93f, 15.93f, 0f, false, false, 224f, 156.25f)
+                verticalLineTo(48f)
+                arcTo(16f, 16f, 0f, false, false, 208f, 32f)
+                close()
+                moveTo(128f, 136f)
+                arcToRelative(8f, 8f, 0f, false, true, -16f, 0f)
+                verticalLineTo(88f)
+                arcToRelative(8f, 8f, 0f, false, true, 16f, 0f)
+                close()
+                moveToRelative(48f, 0f)
+                arcToRelative(8f, 8f, 0f, false, true, -16f, 0f)
+                verticalLineTo(88f)
+                arcToRelative(8f, 8f, 0f, false, true, 16f, 0f)
+                close()
+            }
+        }.build()
+        return _TwitchLogo!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TwitchLogo: ImageVector? = null

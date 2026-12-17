@@ -1,0 +1,62 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.ErrorMed: ImageVector
+    get() {
+        if (_ErrorMed != null) {
+            return _ErrorMed!!
+        }
+        _ErrorMed = ImageVector.Builder(
+            name = "ErrorMed",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(443f, 581f)
+                lineTo(517f, 480f)
+                lineTo(590f, 581f)
+                lineTo(706f, 423f)
+                lineTo(658f, 388f)
+                lineTo(590f, 480f)
+                lineTo(516f, 379f)
+                lineTo(443f, 480f)
+                lineTo(369f, 379f)
+                lineTo(254f, 537f)
+                lineTo(302f, 572f)
+                lineTo(369f, 480f)
+                lineTo(443f, 581f)
+                close()
+                moveTo(480f, 880f)
+                quadTo(398f, 880f, 325f, 848.5f)
+                quadTo(252f, 817f, 197.5f, 762.5f)
+                quadTo(143f, 708f, 111.5f, 635f)
+                quadTo(80f, 562f, 80f, 480f)
+                quadTo(80f, 397f, 111.5f, 324f)
+                quadTo(143f, 251f, 197.5f, 197f)
+                quadTo(252f, 143f, 325f, 111.5f)
+                quadTo(398f, 80f, 480f, 80f)
+                quadTo(563f, 80f, 636f, 111.5f)
+                quadTo(709f, 143f, 763f, 197f)
+                quadTo(817f, 251f, 848.5f, 324f)
+                quadTo(880f, 397f, 880f, 480f)
+                quadTo(880f, 562f, 848.5f, 635f)
+                quadTo(817f, 708f, 763f, 762.5f)
+                quadTo(709f, 817f, 636f, 848.5f)
+                quadTo(563f, 880f, 480f, 880f)
+                close()
+            }
+        }.build()
+        return _ErrorMed!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ErrorMed: ImageVector? = null

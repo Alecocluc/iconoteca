@@ -1,0 +1,84 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Dashlane: ImageVector
+    get() {
+        if (_Dashlane != null) {
+            return _Dashlane!!
+        }
+        _Dashlane = ImageVector.Builder(
+            name = "Dashlane",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(20.89f, 7.7189f)
+                curveToRelative(0f, -0.1488f, -0.1488f, -0.2976f, -0.3575f, -0.3571f)
+                lineToRelative(-2.502f, -0.9221f)
+                curveToRelative(-0.4166f, -0.1786f, -0.8932f, 0.0297f, -0.8932f, 0.3277f)
+                verticalLineTo(17.25f)
+                curveToRelative(0f, 0.1487f, 0.1488f, 0.3273f, 0.2977f, 0.3868f)
+                lineToRelative(2.5614f, 0.9222f)
+                curveToRelative(0.3872f, 0.1487f, 0.8936f, -0.0596f, 0.8936f, -0.3873f)
+                close()
+                moveToRelative(-4.676f, -3.663f)
+                curveToRelative(0f, -0.1492f, -0.1489f, -0.298f, -0.3576f, -0.3575f)
+                lineToRelative(-2.5015f, -0.9221f)
+                curveToRelative(-0.417f, -0.1786f, -0.8936f, 0.0297f, -0.8936f, 0.3278f)
+                verticalLineToRelative(6.3723f)
+                curveToRelative(0f, 0.1488f, 0.1487f, 0.3273f, 0.2976f, 0.3873f)
+                lineToRelative(2.5614f, 0.9221f)
+                curveToRelative(0.3873f, 0.1492f, 0.8937f, -0.0595f, 0.8937f, -0.3869f)
+                close()
+                moveToRelative(0f, 11.4663f)
+                curveToRelative(0f, -0.1488f, -0.1489f, -0.2975f, -0.3576f, -0.3571f)
+                lineToRelative(-2.5015f, -0.9221f)
+                curveToRelative(-0.417f, -0.1786f, -0.8936f, 0.0297f, -0.8936f, 0.3277f)
+                verticalLineToRelative(6.3724f)
+                curveToRelative(0f, 0.1488f, 0.1487f, 0.3273f, 0.2976f, 0.3869f)
+                lineToRelative(2.5614f, 0.922f)
+                curveToRelative(0.3873f, 0.1493f, 0.8937f, -0.0594f, 0.8937f, -0.3872f)
+                close()
+                moveToRelative(-4.6761f, 1.281f)
+                curveToRelative(0f, -0.1489f, -0.1488f, -0.298f, -0.3575f, -0.3576f)
+                lineToRelative(-2.5015f, -0.9221f)
+                curveToRelative(-0.4192f, -0.1786f, -0.8937f, 0.0297f, -0.8937f, 0.3277f)
+                verticalLineToRelative(6.7903f)
+                curveToRelative(0f, 0.1487f, 0.1488f, 0.3277f, 0.2977f, 0.3872f)
+                lineToRelative(2.5614f, 0.9222f)
+                curveToRelative(0.3872f, 0.1493f, 0.8936f, -0.0595f, 0.8936f, -0.387f)
+                close()
+                moveToRelative(0f, -15.4579f)
+                curveToRelative(0f, -0.1488f, -0.1488f, -0.2976f, -0.3575f, -0.3571f)
+                lineTo(8.6789f, 0.066f)
+                curveToRelative(-0.4192f, -0.1786f, -0.8937f, 0.0297f, -0.8937f, 0.3277f)
+                verticalLineToRelative(6.7903f)
+                curveToRelative(0f, 0.1492f, 0.1488f, 0.3277f, 0.2977f, 0.3873f)
+                lineToRelative(2.5614f, 0.922f)
+                curveToRelative(0.3872f, 0.1488f, 0.8936f, -0.0594f, 0.8936f, -0.3872f)
+                close()
+                moveToRelative(-4.6752f, 0.2683f)
+                curveToRelative(0f, -0.1488f, -0.1488f, -0.298f, -0.3575f, -0.3576f)
+                lineTo(4.0037f, 0.334f)
+                curveTo(3.5867f, 0.1553f, 3.11f, 0.3636f, 3.11f, 0.6617f)
+                verticalLineToRelative(21.7409f)
+                curveToRelative(0f, 0.1487f, 0.1488f, 0.3273f, 0.298f, 0.3868f)
+                lineToRelative(2.561f, 0.9222f)
+                curveToRelative(0.3874f, 0.1488f, 0.8937f, -0.0595f, 0.8937f, -0.3874f)
+                close()
+            }
+        }.build()
+        return _Dashlane!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Dashlane: ImageVector? = null

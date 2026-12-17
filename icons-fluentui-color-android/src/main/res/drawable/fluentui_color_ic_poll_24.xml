@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M11.75,2a2.75,2.75,0,0,1,2.75,2.75v14.5a2.75,2.75,0,1,1,-5.5,0V4.75A2.75,2.75,0,0,1,11.75,2Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="14.05"
+                android:startY="18.34"
+                android:endX="10.88"
+                android:endY="1.83"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FF6D37CD" />
+                <item android:offset="1" android:color="#FFEA71EF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M21.5,9.75a2.75,2.75,0,1,0,-5.5,0v9.5a2.75,2.75,0,0,0,5.5,0v-9.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="21.05"
+                android:startY="19.25"
+                android:endX="19.24"
+                android:endY="6.68"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FFE23CB4" />
+                <item android:offset="1" android:color="#FFEA71EF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M7.5,14.75a2.75,2.75,0,0,0,-5.5,0v4.5a2.75,2.75,0,0,0,5.5,0v-4.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="2.69"
+                android:startY="12.42"
+                android:endX="12.66"
+                android:endY="18.91"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FF36DFF1" />
+                <item android:offset="1" android:color="#FF0078D4" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

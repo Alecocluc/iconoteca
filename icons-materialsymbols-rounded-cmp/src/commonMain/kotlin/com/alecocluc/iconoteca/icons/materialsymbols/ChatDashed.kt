@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.ChatDashed: ImageVector
+    get() {
+        if (_ChatDashed != null) {
+            return _ChatDashed!!
+        }
+        _ChatDashed = ImageVector.Builder(
+            name = "ChatDashed",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(109.82f, 490f)
+                quadTo(97f, 490f, 88.5f, 481.37f)
+                quadTo(80f, 472.75f, 80f, 460f)
+                lineTo(80f, 340f)
+                quadTo(80f, 327.25f, 88.68f, 318.62f)
+                quadTo(97.35f, 310f, 110.18f, 310f)
+                quadTo(123f, 310f, 131.5f, 318.62f)
+                quadTo(140f, 327.25f, 140f, 340f)
+                lineTo(140f, 460f)
+                quadTo(140f, 472.75f, 131.32f, 481.37f)
+                quadTo(122.65f, 490f, 109.82f, 490f)
+                close()
+                moveTo(99f, 835f)
+                quadTo(91f, 832f, 85.5f, 825.25f)
+                quadTo(80f, 818.5f, 80f, 808f)
+                lineTo(80f, 580f)
+                quadTo(80f, 567.25f, 88.68f, 558.62f)
+                quadTo(97.35f, 550f, 110.18f, 550f)
+                quadTo(123f, 550f, 131.5f, 558.62f)
+                quadTo(140f, 567.25f, 140f, 580f)
+                lineTo(140f, 740f)
+                lineTo(214f, 660f)
+                lineTo(300f, 660f)
+                quadTo(312.75f, 660f, 321.38f, 668.68f)
+                quadTo(330f, 677.35f, 330f, 690.18f)
+                quadTo(330f, 703f, 321.38f, 711.5f)
+                quadTo(312.75f, 720f, 300f, 720f)
+                lineTo(240f, 720f)
+                lineTo(131f, 829f)
+                quadTo(124f, 836f, 115.5f, 837f)
+                quadTo(107f, 838f, 99f, 835f)
+                close()
+                moveTo(420f, 720f)
+                quadTo(407.25f, 720f, 398.63f, 711.32f)
+                quadTo(390f, 702.65f, 390f, 689.82f)
+                quadTo(390f, 677f, 398.63f, 668.5f)
+                quadTo(407.25f, 660f, 420f, 660f)
+                lineTo(540f, 660f)
+                quadTo(552.75f, 660f, 561.38f, 668.68f)
+                quadTo(570f, 677.35f, 570f, 690.18f)
+                quadTo(570f, 703f, 561.38f, 711.5f)
+                quadTo(552.75f, 720f, 540f, 720f)
+                lineTo(420f, 720f)
+                close()
+                moveTo(660f, 720f)
+                quadTo(647.25f, 720f, 638.63f, 711.32f)
+                quadTo(630f, 702.65f, 630f, 689.82f)
+                quadTo(630f, 677f, 638.63f, 668.5f)
+                quadTo(647.25f, 660f, 660f, 660f)
+                lineTo(820f, 660f)
+                lineTo(820f, 580f)
+                quadTo(820f, 567.25f, 828.68f, 558.62f)
+                quadTo(837.35f, 550f, 850.18f, 550f)
+                quadTo(863f, 550f, 871.5f, 558.62f)
+                quadTo(880f, 567.25f, 880f, 580f)
+                lineTo(880f, 660f)
+                quadTo(880f, 684f, 862f, 702f)
+                quadTo(844f, 720f, 820f, 720f)
+                lineTo(660f, 720f)
+                close()
+                moveTo(828.5f, 481.37f)
+                quadTo(820f, 472.75f, 820f, 460f)
+                lineTo(820f, 340f)
+                quadTo(820f, 327.25f, 828.68f, 318.62f)
+                quadTo(837.35f, 310f, 850.18f, 310f)
+                quadTo(863f, 310f, 871.5f, 318.62f)
+                quadTo(880f, 327.25f, 880f, 340f)
+                lineTo(880f, 460f)
+                quadTo(880f, 472.75f, 871.32f, 481.37f)
+                quadTo(862.65f, 490f, 849.82f, 490f)
+                quadTo(837f, 490f, 828.5f, 481.37f)
+                close()
+                moveTo(828.5f, 242.37f)
+                quadTo(820f, 233.75f, 820f, 221f)
+                lineTo(820f, 140f)
+                lineTo(660f, 140f)
+                quadTo(647.25f, 140f, 638.63f, 131.32f)
+                quadTo(630f, 122.65f, 630f, 109.82f)
+                quadTo(630f, 97f, 638.63f, 88.5f)
+                quadTo(647.25f, 80f, 660f, 80f)
+                lineTo(820f, 80f)
+                quadTo(844f, 80f, 862f, 98f)
+                quadTo(880f, 116f, 880f, 140f)
+                lineTo(880f, 221f)
+                quadTo(880f, 233.75f, 871.32f, 242.37f)
+                quadTo(862.65f, 251f, 849.82f, 251f)
+                quadTo(837f, 251f, 828.5f, 242.37f)
+                close()
+                moveTo(420f, 140f)
+                quadTo(407.25f, 140f, 398.63f, 131.32f)
+                quadTo(390f, 122.65f, 390f, 109.82f)
+                quadTo(390f, 97f, 398.63f, 88.5f)
+                quadTo(407.25f, 80f, 420f, 80f)
+                lineTo(540f, 80f)
+                quadTo(552.75f, 80f, 561.38f, 88.68f)
+                quadTo(570f, 97.35f, 570f, 110.18f)
+                quadTo(570f, 123f, 561.38f, 131.5f)
+                quadTo(552.75f, 140f, 540f, 140f)
+                lineTo(420f, 140f)
+                close()
+                moveTo(109.82f, 251f)
+                quadTo(97f, 251f, 88.5f, 242.37f)
+                quadTo(80f, 233.75f, 80f, 221f)
+                lineTo(80f, 140f)
+                quadTo(80f, 116f, 98f, 98f)
+                quadTo(116f, 80f, 140f, 80f)
+                lineTo(300f, 80f)
+                quadTo(312.75f, 80f, 321.38f, 88.68f)
+                quadTo(330f, 97.35f, 330f, 110.18f)
+                quadTo(330f, 123f, 321.38f, 131.5f)
+                quadTo(312.75f, 140f, 300f, 140f)
+                lineTo(140f, 140f)
+                lineTo(140f, 221f)
+                quadTo(140f, 233.75f, 131.32f, 242.37f)
+                quadTo(122.65f, 251f, 109.82f, 251f)
+                close()
+            }
+        }.build()
+        return _ChatDashed!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ChatDashed: ImageVector? = null

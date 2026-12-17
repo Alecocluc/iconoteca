@@ -1,0 +1,98 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path
+        android:pathData="M10.5,8c.83,0,1.5,.67,1.5,1.5v.5c0,1.97,-1.86,4,-5,4c-3.14,0,-5,-2.03,-5,-4v-.5C2,8.67,2.67,8,3.5,8h7Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="4.38"
+                android:startY="8.8"
+                android:endX="6.62"
+                android:endY="14.75"
+                android:tileMode="clamp">
+                <item android:offset="0.13" android:color="#FF9C6CFE" />
+                <item android:offset="1" android:color="#FF7A41DC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M10.5,8c.83,0,1.5,.67,1.5,1.5v.5c0,1.97,-1.86,4,-5,4c-3.14,0,-5,-2.03,-5,-4v-.5C2,8.67,2.67,8,3.5,8h7Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="7"
+                android:startY="7.29"
+                android:endX="10.16"
+                android:endY="17.14"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#00885EDB" />
+                <item android:offset="1" android:color="#FFE362F8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M10.5,8c.83,0,1.5,.67,1.5,1.5v.5c0,1.97,-1.86,4,-5,4c-3.14,0,-5,-2.03,-5,-4v-.5C2,8.67,2.67,8,3.5,8h7Z"
+        android:fillAlpha="0.5">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="10.21"
+                android:centerY="11.86"
+                android:gradientRadius="5.6469"
+                android:tileMode="clamp">
+                <item android:offset="0.55" android:color="#FF30116E" />
+                <item android:offset="1" android:color="#0030116E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M6.5,2a2.5,2.5,0,1,1,0,5a2.5,2.5,0,0,1,0,-5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="5.19"
+                android:startY="2.66"
+                android:endX="7.74"
+                android:endY="6.73"
+                android:tileMode="clamp">
+                <item android:offset="0.13" android:color="#FF9C6CFE" />
+                <item android:offset="1" android:color="#FF7A41DC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M15,10.5a4.5,4.5,0,1,1,-9,0a4.5,4.5,0,0,1,9,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="6.32"
+                android:startY="7.69"
+                android:endX="12.53"
+                android:endY="14.14"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FF52D17C" />
+                <item android:offset="1" android:color="#FF22918B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M12.85,8.65c.2,.2,.2,.5,0,.7l-3,3a.5,.5,0,0,1,-.7,0l-1,-1a.5,.5,0,0,1,.7,-.7l.65,.64l2.65,-2.64c.2,-.2,.5,-.2,.7,0Z"
+        android:fillType="evenOdd">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="8.94"
+                android:startY="8.91"
+                android:endX="9.95"
+                android:endY="13.36"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="1" android:color="#FFE3FFD9" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

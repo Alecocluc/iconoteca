@@ -1,0 +1,76 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TileMode
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Color.Settings24: ImageVector
+    get() {
+        if (_Settings24 != null) {
+            return _Settings24!!
+        }
+        _Settings24 = ImageVector.Builder(
+            name = "Settings24",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = Brush.linearGradient(0f to Color(0xFF70777D), 1f to Color(0xFFB9C0C7), start = Offset(16.68f, 21f), end = Offset(5.78f, 4f), tileMode = TileMode.Clamp),
+            ) {
+                moveTo(12.01f, 2.25f)
+                curveToRelative(0.74f, 0f, 1.47f, 0.1f, 2.18f, 0.25f)
+                curveToRelative(0.32f, 0.07f, 0.55f, 0.33f, 0.59f, 0.65f)
+                lineToRelative(0.17f, 1.53f)
+                arcToRelative(1.38f, 1.38f, 0f, false, false, 1.92f, 1.11f)
+                lineToRelative(1.4f, -0.61f)
+                curveToRelative(0.3f, -0.13f, 0.64f, -0.06f, 0.85f, 0.17f)
+                arcToRelative(9.8f, 9.8f, 0f, false, true, 2.2f, 3.8f)
+                curveToRelative(0.1f, 0.3f, 0f, 0.63f, -0.26f, 0.82f)
+                lineToRelative(-1.25f, 0.92f)
+                arcToRelative(1.38f, 1.38f, 0f, false, false, 0f, 2.22f)
+                lineToRelative(1.25f, 0.92f)
+                curveToRelative(0.26f, 0.19f, 0.36f, 0.52f, 0.27f, 0.82f)
+                arcToRelative(9.8f, 9.8f, 0f, false, true, -2.2f, 3.8f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.85f, 0.17f)
+                lineToRelative(-1.4f, -0.62f)
+                arcToRelative(1.38f, 1.38f, 0f, false, false, -1.93f, 1.12f)
+                lineToRelative(-0.17f, 1.52f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.58f, 0.65f)
+                arcToRelative(9.52f, 9.52f, 0f, false, true, -4.4f, 0f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.57f, -0.65f)
+                lineToRelative(-0.17f, -1.52f)
+                arcToRelative(1.38f, 1.38f, 0f, false, false, -1.93f, -1.11f)
+                lineToRelative(-1.4f, 0.62f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.85f, -0.18f)
+                arcToRelative(9.8f, 9.8f, 0f, false, true, -2.2f, -3.8f)
+                curveToRelative(-0.1f, -0.3f, 0f, -0.63f, 0.26f, -0.82f)
+                lineToRelative(1.25f, -0.92f)
+                arcToRelative(1.38f, 1.38f, 0f, false, false, 0f, -2.22f)
+                lineToRelative(-1.24f, -0.92f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.28f, -0.82f)
+                arcToRelative(9.8f, 9.8f, 0f, false, true, 2.2f, -3.8f)
+                curveToRelative(0.23f, -0.23f, 0.57f, -0.3f, 0.86f, -0.17f)
+                lineToRelative(1.4f, 0.62f)
+                curveToRelative(0.4f, 0.17f, 0.86f, 0.15f, 1.25f, -0.08f)
+                curveToRelative(0.38f, -0.22f, 0.63f, -0.6f, 0.68f, -1.04f)
+                lineToRelative(0.17f, -1.53f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0.58f, -0.65f)
+                curveToRelative(0.72f, -0.16f, 1.45f, -0.24f, 2.2f, -0.25f)
+                close()
+                moveTo(12f, 9f)
+                arcToRelative(3f, 3f, 0f, true, false, 0f, 6f)
+                arcToRelative(3f, 3f, 0f, false, false, 0f, -6f)
+                close()
+            }
+        }.build()
+        return _Settings24!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Settings24: ImageVector? = null

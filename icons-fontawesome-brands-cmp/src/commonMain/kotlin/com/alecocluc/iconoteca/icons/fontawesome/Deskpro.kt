@@ -1,0 +1,62 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Deskpro: ImageVector
+    get() {
+        if (_Deskpro != null) {
+            return _Deskpro!!
+        }
+        _Deskpro = ImageVector.Builder(
+            name = "Deskpro",
+            defaultWidth = 448.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 448f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(122f, 406.2f)
+                lineToRelative(84f, 0f)
+                curveToRelative(23.1f, 0f, 43.9f, -3.5f, 62.6f, -10.7f)
+                curveToRelative(18.7f, -7.1f, 34.7f, -17.1f, 48f, -30.1f)
+                curveToRelative(13.3f, -13.4f, 23.6f, -29.2f, 30.7f, -47.5f)
+                curveToRelative(3.9f, -9.6f, 6.8f, -19.8f, 8.6f, -30.6f)
+                lineToRelative(73.7f, 0f)
+                curveToRelative(-2.5f, 21.3f, -7.7f, 41.3f, -15.5f, 60f)
+                curveToRelative(-11.1f, 27.2f, -26.9f, 50.8f, -47.3f, 70.9f)
+                curveToRelative(-20f, 19.6f, -44.2f, 34.8f, -72.6f, 45.4f)
+                reflectiveCurveToRelative(-60f, 16f, -94.7f, 16f)
+                lineToRelative(-149.8f, 0.2f)
+                lineToRelative(0f, -192.4f)
+                lineToRelative(72.3f, -0.2f)
+                lineToRelative(0f, 118.8f)
+                close()
+                moveTo(199.4f, 32f)
+                curveToRelative(34.7f, 0f, 66.2f, 5.4f, 94.7f, 16f)
+                curveToRelative(28.5f, 10.7f, 52.9f, 26.1f, 73.3f, 46.2f)
+                curveToRelative(20.4f, 19.6f, 36.2f, 43.2f, 47.3f, 70.9f)
+                curveToRelative(7.5f, 18.3f, 12.4f, 38.1f, 14.9f, 59.3f)
+                lineToRelative(-73.7f, -0.1f)
+                curveToRelative(-1.9f, -10.5f, -4.7f, -20.5f, -8.6f, -29.9f)
+                curveToRelative(-7.1f, -18.7f, -17.3f, -34.5f, -30.7f, -47.5f)
+                curveToRelative(-13.3f, -13.4f, -29.3f, -23.6f, -48f, -30.8f)
+                curveToRelative(-18.6f, -7.1f, -39.5f, -10.7f, -62.7f, -10.7f)
+                lineToRelative(-84f, 0f)
+                lineToRelative(0f, 118.8f)
+                lineToRelative(-72.2f, 0.2f)
+                lineToRelative(0f, -192.3f)
+                lineToRelative(149.7f, -0.1f)
+                close()
+            }
+        }.build()
+        return _Deskpro!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Deskpro: ImageVector? = null

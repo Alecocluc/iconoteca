@@ -1,0 +1,84 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.RvHookup: ImageVector
+    get() {
+        if (_RvHookup != null) {
+            return _RvHookup!!
+        }
+        _RvHookup = ImageVector.Builder(
+            name = "RvHookup",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(784f, 859f)
+                lineTo(741f, 816f)
+                lineTo(804f, 753f)
+                lineTo(470f, 753f)
+                quadTo(460f, 792f, 427.5f, 815.5f)
+                quadTo(395f, 839f, 356f, 839f)
+                quadTo(317f, 839f, 284.5f, 815.5f)
+                quadTo(252f, 792f, 242f, 753f)
+                lineTo(80f, 753f)
+                lineTo(80f, 397f)
+                lineTo(321f, 397f)
+                lineTo(321f, 260f)
+                lineTo(80f, 260f)
+                lineTo(80f, 200f)
+                lineTo(660f, 200f)
+                lineTo(660f, 693f)
+                lineTo(804f, 693f)
+                lineTo(741f, 630f)
+                lineTo(784f, 587f)
+                lineTo(920f, 723f)
+                lineTo(784f, 859f)
+                close()
+                moveTo(381f, 397f)
+                lineTo(600f, 397f)
+                lineTo(600f, 260f)
+                lineTo(381f, 260f)
+                lineTo(381f, 397f)
+                close()
+                moveTo(397.5f, 762.5f)
+                quadTo(414f, 746f, 414f, 721f)
+                quadTo(414f, 696f, 397.5f, 679.5f)
+                quadTo(381f, 663f, 356f, 663f)
+                quadTo(331f, 663f, 314.5f, 679.5f)
+                quadTo(298f, 696f, 298f, 721f)
+                quadTo(298f, 746f, 314.5f, 762.5f)
+                quadTo(331f, 779f, 356f, 779f)
+                quadTo(381f, 779f, 397.5f, 762.5f)
+                close()
+                moveTo(242f, 693f)
+                quadTo(252f, 654f, 284.5f, 628.5f)
+                quadTo(317f, 603f, 356f, 603f)
+                quadTo(395f, 603f, 427.5f, 628.5f)
+                quadTo(460f, 654f, 470f, 693f)
+                lineTo(600f, 693f)
+                lineTo(600f, 457f)
+                lineTo(140f, 457f)
+                lineTo(140f, 693f)
+                lineTo(242f, 693f)
+                close()
+                moveTo(242f, 457f)
+                lineTo(140f, 457f)
+                lineTo(600f, 457f)
+                lineTo(242f, 457f)
+                close()
+            }
+        }.build()
+        return _RvHookup!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RvHookup: ImageVector? = null

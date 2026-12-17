@@ -1,0 +1,66 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.DeveloperMode: ImageVector
+    get() {
+        if (_DeveloperMode != null) {
+            return _DeveloperMode!!
+        }
+        _DeveloperMode = ImageVector.Builder(
+            name = "DeveloperMode",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(7f, 5f)
+                horizontalLineToRelative(10f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(1.01f)
+                lineTo(5f, 1f)
+                verticalLineToRelative(6f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(5f)
+                close()
+                moveToRelative(8.41f, 11.59f)
+                lineTo(20f, 12f)
+                lineToRelative(-4.59f, -4.59f)
+                lineTo(14f, 8.83f)
+                lineTo(17.17f, 12f)
+                lineTo(14f, 15.17f)
+                lineToRelative(1.41f, 1.42f)
+                close()
+                moveTo(10f, 15.17f)
+                lineTo(6.83f, 12f)
+                lineTo(10f, 8.83f)
+                lineTo(8.59f, 7.41f)
+                lineTo(4f, 12f)
+                lineToRelative(4.59f, 4.59f)
+                lineTo(10f, 15.17f)
+                close()
+                moveTo(17f, 19f)
+                horizontalLineTo(7f)
+                verticalLineToRelative(-2f)
+                horizontalLineTo(5f)
+                verticalLineToRelative(6f)
+                horizontalLineToRelative(14f)
+                verticalLineToRelative(-6f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(2f)
+                close()
+            }
+        }.build()
+        return _DeveloperMode!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _DeveloperMode: ImageVector? = null

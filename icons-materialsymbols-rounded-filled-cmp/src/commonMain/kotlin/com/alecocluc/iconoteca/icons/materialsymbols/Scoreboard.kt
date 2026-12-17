@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Scoreboard: ImageVector
+    get() {
+        if (_Scoreboard != null) {
+            return _Scoreboard!!
+        }
+        _Scoreboard = ImageVector.Builder(
+            name = "Scoreboard",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(608f, 595f)
+                lineTo(707f, 595f)
+                quadTo(721f, 595f, 731.5f, 584.5f)
+                quadTo(742f, 574f, 742f, 560f)
+                lineTo(742f, 400f)
+                quadTo(742f, 386f, 731.5f, 375.5f)
+                quadTo(721f, 365f, 707f, 365f)
+                lineTo(608f, 365f)
+                quadTo(594f, 365f, 583.5f, 375.5f)
+                quadTo(573f, 386f, 573f, 400f)
+                lineTo(573f, 560f)
+                quadTo(573f, 574f, 583.5f, 584.5f)
+                quadTo(594f, 595f, 608f, 595f)
+                close()
+                moveTo(623f, 545f)
+                lineTo(692f, 545f)
+                lineTo(692f, 415f)
+                lineTo(623f, 415f)
+                lineTo(623f, 545f)
+                close()
+                moveTo(253f, 595f)
+                lineTo(362f, 595f)
+                quadTo(373f, 595f, 380f, 588f)
+                quadTo(387f, 581f, 387f, 570f)
+                quadTo(387f, 559f, 380f, 552f)
+                quadTo(373f, 545f, 362f, 545f)
+                lineTo(268f, 545f)
+                lineTo(268f, 504f)
+                lineTo(352f, 504f)
+                quadTo(366f, 504f, 376.5f, 493.5f)
+                quadTo(387f, 483f, 387f, 469f)
+                lineTo(387f, 400f)
+                quadTo(387f, 386f, 376.5f, 375.5f)
+                quadTo(366f, 365f, 352f, 365f)
+                lineTo(243f, 365f)
+                quadTo(232f, 365f, 225f, 372f)
+                quadTo(218f, 379f, 218f, 390f)
+                quadTo(218f, 401f, 225f, 408f)
+                quadTo(232f, 415f, 243f, 415f)
+                lineTo(337f, 415f)
+                lineTo(337f, 456f)
+                lineTo(253f, 456f)
+                quadTo(239f, 456f, 228.5f, 466.5f)
+                quadTo(218f, 477f, 218f, 491f)
+                lineTo(218f, 560f)
+                quadTo(218f, 574f, 228.5f, 584.5f)
+                quadTo(239f, 595f, 253f, 595f)
+                close()
+                moveTo(140f, 800f)
+                quadTo(116f, 800f, 98f, 782f)
+                quadTo(80f, 764f, 80f, 740f)
+                lineTo(80f, 220f)
+                quadTo(80f, 196f, 98f, 178f)
+                quadTo(116f, 160f, 140f, 160f)
+                lineTo(290f, 160f)
+                lineTo(290f, 110f)
+                quadTo(290f, 97f, 298.5f, 88.5f)
+                quadTo(307f, 80f, 320f, 80f)
+                quadTo(333f, 80f, 341.5f, 88.5f)
+                quadTo(350f, 97f, 350f, 110f)
+                lineTo(350f, 160f)
+                lineTo(610f, 160f)
+                lineTo(610f, 110f)
+                quadTo(610f, 97f, 618.5f, 88.5f)
+                quadTo(627f, 80f, 640f, 80f)
+                quadTo(653f, 80f, 661.5f, 88.5f)
+                quadTo(670f, 97f, 670f, 110f)
+                lineTo(670f, 160f)
+                lineTo(820f, 160f)
+                quadTo(844f, 160f, 862f, 178f)
+                quadTo(880f, 196f, 880f, 220f)
+                lineTo(880f, 740f)
+                quadTo(880f, 764f, 862f, 782f)
+                quadTo(844f, 800f, 820f, 800f)
+                lineTo(140f, 800f)
+                close()
+                moveTo(501.5f, 428.5f)
+                quadTo(510f, 420f, 510f, 407f)
+                quadTo(510f, 394f, 501.5f, 385.5f)
+                quadTo(493f, 377f, 480f, 377f)
+                quadTo(467f, 377f, 458.5f, 385.5f)
+                quadTo(450f, 394f, 450f, 407f)
+                quadTo(450f, 420f, 458.5f, 428.5f)
+                quadTo(467f, 437f, 480f, 437f)
+                quadTo(493f, 437f, 501.5f, 428.5f)
+                close()
+                moveTo(501.5f, 574.5f)
+                quadTo(510f, 566f, 510f, 553f)
+                quadTo(510f, 540f, 501.5f, 531.5f)
+                quadTo(493f, 523f, 480f, 523f)
+                quadTo(467f, 523f, 458.5f, 531.5f)
+                quadTo(450f, 540f, 450f, 553f)
+                quadTo(450f, 566f, 458.5f, 574.5f)
+                quadTo(467f, 583f, 480f, 583f)
+                quadTo(493f, 583f, 501.5f, 574.5f)
+                close()
+                moveTo(498f, 283f)
+                quadTo(505f, 276f, 505f, 265f)
+                quadTo(505f, 254f, 498f, 247f)
+                quadTo(491f, 240f, 480f, 240f)
+                quadTo(469f, 240f, 462f, 247f)
+                quadTo(455f, 254f, 455f, 265f)
+                quadTo(455f, 276f, 462f, 283f)
+                quadTo(469f, 290f, 480f, 290f)
+                quadTo(491f, 290f, 498f, 283f)
+                close()
+                moveTo(498f, 713f)
+                quadTo(505f, 706f, 505f, 695f)
+                quadTo(505f, 684f, 498f, 677f)
+                quadTo(491f, 670f, 480f, 670f)
+                quadTo(469f, 670f, 462f, 677f)
+                quadTo(455f, 684f, 455f, 695f)
+                quadTo(455f, 706f, 462f, 713f)
+                quadTo(469f, 720f, 480f, 720f)
+                quadTo(491f, 720f, 498f, 713f)
+                close()
+            }
+        }.build()
+        return _Scoreboard!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Scoreboard: ImageVector? = null

@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.ShareIos20: ImageVector
+    get() {
+        if (_ShareIos20 != null) {
+            return _ShareIos20!!
+        }
+        _ShareIos20 = ImageVector.Builder(
+            name = "ShareIos20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10.29f, 2.06f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, -0.82f, 0.16f)
+                lineTo(5.22f, 6.47f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 1.06f, 1.06f)
+                lineToRelative(2.97f, -2.97f)
+                verticalLineToRelative(7.69f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, 1.5f, 0f)
+                verticalLineTo(4.56f)
+                lineToRelative(2.97f, 2.97f)
+                arcToRelative(0.75f, 0.75f, 0f, true, false, 1.06f, -1.06f)
+                lineToRelative(-4.25f, -4.25f)
+                arcToRelative(0.75f, 0.75f, 0f, false, false, -0.24f, -0.16f)
+                close()
+                moveTo(3.75f, 9f)
+                curveToRelative(0.41f, 0f, 0.75f, 0.34f, 0.75f, 0.75f)
+                verticalLineToRelative(4f)
+                curveToRelative(0f, 0.97f, 0.78f, 1.75f, 1.75f, 1.75f)
+                horizontalLineToRelative(7.5f)
+                curveToRelative(0.97f, 0f, 1.75f, -0.78f, 1.75f, -1.75f)
+                verticalLineToRelative(-4f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 1.5f, 0f)
+                verticalLineToRelative(4f)
+                curveToRelative(0f, 1.8f, -1.46f, 3.25f, -3.25f, 3.25f)
+                horizontalLineToRelative(-7.5f)
+                arcTo(3.25f, 3.25f, 0f, false, true, 3f, 13.75f)
+                verticalLineToRelative(-4f)
+                curveToRelative(0f, -0.41f, 0.34f, -0.75f, 0.75f, -0.75f)
+                close()
+            }
+        }.build()
+        return _ShareIos20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ShareIos20: ImageVector? = null

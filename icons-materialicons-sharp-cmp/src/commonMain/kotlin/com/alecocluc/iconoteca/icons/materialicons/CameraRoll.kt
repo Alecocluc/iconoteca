@@ -1,0 +1,80 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.CameraRoll: ImageVector
+    get() {
+        if (_CameraRoll != null) {
+            return _CameraRoll!!
+        }
+        _CameraRoll = ImageVector.Builder(
+            name = "CameraRoll",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14f, 5f)
+                verticalLineTo(3f)
+                horizontalLineToRelative(-3f)
+                verticalLineTo(1f)
+                horizontalLineTo(5f)
+                verticalLineToRelative(2f)
+                horizontalLineTo(2f)
+                verticalLineToRelative(19f)
+                horizontalLineToRelative(12f)
+                verticalLineToRelative(-2f)
+                horizontalLineToRelative(8f)
+                verticalLineTo(5f)
+                horizontalLineToRelative(-8f)
+                close()
+                moveToRelative(-2f, 13f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-2f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(0f, -9f)
+                horizontalLineToRelative(-2f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(4f, 9f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-2f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(0f, -9f)
+                horizontalLineToRelative(-2f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(4f, 9f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-2f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+                moveToRelative(0f, -9f)
+                horizontalLineToRelative(-2f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(2f)
+                close()
+            }
+        }.build()
+        return _CameraRoll!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CameraRoll: ImageVector? = null

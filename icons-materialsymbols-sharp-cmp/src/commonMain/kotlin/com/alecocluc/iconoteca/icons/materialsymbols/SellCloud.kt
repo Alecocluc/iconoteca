@@ -1,0 +1,95 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.SellCloud: ImageVector
+    get() {
+        if (_SellCloud != null) {
+            return _SellCloud!!
+        }
+        _SellCloud = ImageVector.Builder(
+            name = "SellCloud",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(436f, 480f)
+                close()
+                moveTo(159f, 880f)
+                lineTo(385f, 880f)
+                quadTo(373f, 867f, 364f, 852f)
+                quadTo(355f, 837f, 349f, 820f)
+                lineTo(219f, 820f)
+                lineTo(220f, 355f)
+                lineTo(436f, 140f)
+                lineTo(653f, 357f)
+                lineTo(653f, 501f)
+                quadTo(668f, 502f, 683.5f, 505f)
+                quadTo(699f, 508f, 713f, 513f)
+                lineTo(713f, 334f)
+                lineTo(435f, 56f)
+                lineTo(159f, 332f)
+                lineTo(159f, 880f)
+                close()
+                moveTo(436f, 340f)
+                quadTo(414f, 340f, 399f, 325f)
+                quadTo(384f, 310f, 384f, 288f)
+                quadTo(384f, 267f, 398.79f, 252f)
+                quadTo(413.59f, 237f, 436f, 237f)
+                quadTo(458f, 237f, 473f, 252f)
+                quadTo(488f, 267f, 488f, 288f)
+                quadTo(488f, 310f, 473f, 325f)
+                quadTo(458f, 340f, 436f, 340f)
+                close()
+                moveTo(520f, 880f)
+                quadTo(469f, 880f, 434.5f, 845.5f)
+                quadTo(400f, 811f, 400f, 760f)
+                quadTo(400f, 712f, 433f, 677.5f)
+                quadTo(466f, 643f, 514f, 640f)
+                quadTo(531f, 603f, 564.5f, 581.5f)
+                quadTo(598f, 560f, 639.71f, 560f)
+                quadTo(688.71f, 560f, 728.86f, 586.5f)
+                quadTo(769f, 613f, 778f, 660f)
+                lineTo(780f, 660f)
+                quadTo(823f, 660f, 851.5f, 692.5f)
+                quadTo(880f, 725f, 880f, 770f)
+                quadTo(880f, 815f, 851.5f, 847.5f)
+                quadTo(823f, 880f, 780f, 880f)
+                lineTo(520f, 880f)
+                close()
+                moveTo(520f, 820f)
+                lineTo(770f, 820f)
+                quadTo(790f, 820f, 805f, 805.5f)
+                quadTo(820f, 791f, 820f, 769.53f)
+                quadTo(820f, 749.72f, 805f, 734.86f)
+                quadTo(790f, 720f, 770f, 720f)
+                lineTo(730f, 720f)
+                lineTo(730f, 710f)
+                quadTo(730f, 673f, 703.5f, 646.5f)
+                quadTo(677f, 620f, 640f, 620f)
+                quadTo(612f, 620f, 590f, 635.5f)
+                quadTo(568f, 651f, 558f, 677f)
+                lineTo(550f, 700f)
+                lineTo(520f, 700f)
+                quadTo(494.5f, 700f, 477.25f, 717.35f)
+                quadTo(460f, 734.7f, 460f, 760.35f)
+                quadTo(460f, 786f, 477.25f, 803f)
+                quadTo(494.5f, 820f, 520f, 820f)
+                close()
+                moveTo(640f, 820f)
+                close()
+            }
+        }.build()
+        return _SellCloud!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SellCloud: ImageVector? = null

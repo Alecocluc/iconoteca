@@ -1,0 +1,93 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.Paragliding: ImageVector
+    get() {
+        if (_Paragliding != null) {
+            return _Paragliding!!
+        }
+        _Paragliding = ImageVector.Builder(
+            name = "Paragliding",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(480f, 673f)
+                quadTo(450f, 673f, 428.5f, 651.5f)
+                quadTo(407f, 630f, 407f, 600f)
+                quadTo(407f, 570f, 428.5f, 548.5f)
+                quadTo(450f, 527f, 480f, 527f)
+                quadTo(510f, 527f, 531.5f, 548.5f)
+                quadTo(553f, 570f, 553f, 600f)
+                quadTo(553f, 630f, 531.5f, 651.5f)
+                quadTo(510f, 673f, 480f, 673f)
+                close()
+                moveTo(370f, 960f)
+                lineTo(370f, 815f)
+                quadTo(288f, 787f, 250.5f, 719f)
+                quadTo(213f, 651f, 210f, 570f)
+                lineTo(270f, 570f)
+                quadTo(272f, 673f, 325f, 721.5f)
+                quadTo(378f, 770f, 480f, 770f)
+                quadTo(582f, 770f, 635f, 721.5f)
+                quadTo(688f, 673f, 690f, 570f)
+                lineTo(750f, 570f)
+                quadTo(748f, 651f, 710f, 719f)
+                quadTo(672f, 787f, 590f, 815f)
+                lineTo(590f, 960f)
+                lineTo(370f, 960f)
+                close()
+                moveTo(210f, 510f)
+                lineTo(117f, 325f)
+                quadTo(106f, 330f, 94f, 335f)
+                quadTo(82f, 340f, 70f, 340f)
+                quadTo(58f, 340f, 49f, 332f)
+                quadTo(40f, 324f, 40f, 310f)
+                lineTo(40f, 160f)
+                quadTo(40f, 94f, 171f, 47f)
+                quadTo(302f, 0f, 480f, 0f)
+                quadTo(658f, 0f, 789f, 47f)
+                quadTo(920f, 94f, 920f, 160f)
+                lineTo(920f, 310f)
+                quadTo(920f, 324f, 911f, 332f)
+                quadTo(902f, 340f, 890f, 340f)
+                quadTo(878f, 340f, 866f, 335f)
+                quadTo(854f, 330f, 843f, 325f)
+                lineTo(750f, 510f)
+                lineTo(690f, 510f)
+                lineTo(628f, 260f)
+                quadTo(591f, 255f, 554f, 252.5f)
+                quadTo(517f, 250f, 480f, 250f)
+                quadTo(443f, 250f, 406f, 252.5f)
+                quadTo(369f, 255f, 332f, 260f)
+                lineTo(270f, 510f)
+                lineTo(210f, 510f)
+                close()
+                moveTo(238f, 457f)
+                lineTo(278f, 268f)
+                quadTo(243f, 276f, 217.5f, 284f)
+                quadTo(192f, 292f, 163f, 304f)
+                lineTo(238f, 457f)
+                close()
+                moveTo(722f, 457f)
+                lineTo(797f, 304f)
+                quadTo(768f, 292f, 742.5f, 284f)
+                quadTo(717f, 276f, 682f, 268f)
+                lineTo(722f, 457f)
+                close()
+            }
+        }.build()
+        return _Paragliding!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Paragliding: ImageVector? = null

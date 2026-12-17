@@ -1,0 +1,67 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Rounded.DirectionsSubway: ImageVector
+    get() {
+        if (_DirectionsSubway != null) {
+            return _DirectionsSubway!!
+        }
+        _DirectionsSubway = ImageVector.Builder(
+            name = "DirectionsSubway",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12f, 2f)
+                curveToRelative(-4.42f, 0f, -8f, 0.5f, -8f, 4f)
+                verticalLineToRelative(9.5f)
+                curveTo(4f, 17.43f, 5.57f, 19f, 7.5f, 19f)
+                lineToRelative(-1.15f, 1.15f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.36f, 0.85f)
+                horizontalLineTo(17.3f)
+                curveToRelative(0.45f, 0f, 0.67f, -0.54f, 0.35f, -0.85f)
+                lineTo(16.5f, 19f)
+                curveToRelative(1.93f, 0f, 3.5f, -1.57f, 3.5f, -3.5f)
+                verticalLineTo(6f)
+                curveToRelative(0f, -3.5f, -3.58f, -4f, -8f, -4f)
+                close()
+                moveTo(7.5f, 17f)
+                curveToRelative(-0.83f, 0f, -1.5f, -0.67f, -1.5f, -1.5f)
+                reflectiveCurveTo(6.67f, 14f, 7.5f, 14f)
+                reflectiveCurveToRelative(1.5f, 0.67f, 1.5f, 1.5f)
+                reflectiveCurveTo(8.33f, 17f, 7.5f, 17f)
+                close()
+                moveToRelative(3.5f, -6f)
+                horizontalLineTo(6f)
+                verticalLineTo(6f)
+                horizontalLineToRelative(5f)
+                verticalLineToRelative(5f)
+                close()
+                moveToRelative(5.5f, 6f)
+                curveToRelative(-0.83f, 0f, -1.5f, -0.67f, -1.5f, -1.5f)
+                reflectiveCurveToRelative(0.67f, -1.5f, 1.5f, -1.5f)
+                reflectiveCurveToRelative(1.5f, 0.67f, 1.5f, 1.5f)
+                reflectiveCurveToRelative(-0.67f, 1.5f, -1.5f, 1.5f)
+                close()
+                moveToRelative(1.5f, -6f)
+                horizontalLineToRelative(-5f)
+                verticalLineTo(6f)
+                horizontalLineToRelative(5f)
+                verticalLineToRelative(5f)
+                close()
+            }
+        }.build()
+        return _DirectionsSubway!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _DirectionsSubway: ImageVector? = null

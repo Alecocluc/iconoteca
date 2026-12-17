@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.LayoutColumnThree20: ImageVector
+    get() {
+        if (_LayoutColumnThree20 != null) {
+            return _LayoutColumnThree20!!
+        }
+        _LayoutColumnThree20 = ImageVector.Builder(
+            name = "LayoutColumnThree20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(13f, 17f)
+                horizontalLineToRelative(1f)
+                arcToRelative(3f, 3f, 0f, false, false, 3f, -3f)
+                verticalLineTo(6f)
+                arcToRelative(3f, 3f, 0f, false, false, -3f, -3f)
+                horizontalLineToRelative(-1f)
+                verticalLineToRelative(14f)
+                close()
+                moveTo(12f, 3f)
+                horizontalLineTo(8f)
+                verticalLineToRelative(14f)
+                horizontalLineToRelative(4f)
+                verticalLineTo(3f)
+                close()
+                moveTo(6f, 3f)
+                horizontalLineToRelative(1f)
+                verticalLineToRelative(14f)
+                horizontalLineTo(6f)
+                arcToRelative(3f, 3f, 0f, false, true, -3f, -3f)
+                verticalLineTo(6f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                close()
+            }
+        }.build()
+        return _LayoutColumnThree20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LayoutColumnThree20: ImageVector? = null

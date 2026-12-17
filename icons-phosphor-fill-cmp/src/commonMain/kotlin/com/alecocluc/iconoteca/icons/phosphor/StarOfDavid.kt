@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.StarOfDavid: ImageVector
+    get() {
+        if (_StarOfDavid != null) {
+            return _StarOfDavid!!
+        }
+        _StarOfDavid = ImageVector.Builder(
+            name = "StarOfDavid",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(201.21f, 128f)
+                lineTo(231f, 76f)
+                arcTo(8f, 8f, 0f, false, false, 224f, 64f)
+                horizontalLineTo(164.65f)
+                lineTo(135f, 12f)
+                arcToRelative(8f, 8f, 0f, false, false, -13.9f, 0f)
+                lineTo(91.33f, 64f)
+                horizontalLineTo(32f)
+                arcToRelative(8f, 8f, 0f, false, false, -6.95f, 12f)
+                lineToRelative(29.72f, 52f)
+                lineTo(25.05f, 180f)
+                arcToRelative(8f, 8f, 0f, false, false, 7f, 12f)
+                horizontalLineTo(91.33f)
+                lineToRelative(29.72f, 52f)
+                arcToRelative(8f, 8f, 0f, false, false, 13.9f, 0f)
+                lineToRelative(29.7f, -52f)
+                horizontalLineTo(224f)
+                arcTo(8f, 8f, 0f, false, false, 231f, 180f)
+                close()
+                moveToRelative(-18.42f, 0f)
+                lineToRelative(-27.42f, 48f)
+                lineToRelative(-54.75f, 0f)
+                lineTo(73.2f, 128f)
+                lineToRelative(27.42f, -48f)
+                lineToRelative(54.75f, 0f)
+                close()
+            }
+        }.build()
+        return _StarOfDavid!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _StarOfDavid: ImageVector? = null

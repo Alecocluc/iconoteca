@@ -1,0 +1,43 @@
+package com.alecocluc.iconoteca.icons.tabler
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Tabler.Outline.BrandGitlab: ImageVector
+    get() {
+        if (_BrandGitlab != null) {
+            return _BrandGitlab!!
+        }
+        _BrandGitlab = ImageVector.Builder(
+            name = "BrandGitlab",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineWidth = 2f,
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+            ) {
+                moveTo(21f, 14f)
+                lineToRelative(-9f, 7f)
+                lineToRelative(-9f, -7f)
+                lineToRelative(3f, -11f)
+                lineToRelative(3f, 7f)
+                horizontalLineToRelative(6f)
+                lineToRelative(3f, -7f)
+                lineToRelative(3f, 11f)
+            }
+        }.build()
+        return _BrandGitlab!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BrandGitlab: ImageVector? = null

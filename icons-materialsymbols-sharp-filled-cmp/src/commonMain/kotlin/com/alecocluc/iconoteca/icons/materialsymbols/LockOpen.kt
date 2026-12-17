@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.LockOpen: ImageVector
+    get() {
+        if (_LockOpen != null) {
+            return _LockOpen!!
+        }
+        _LockOpen = ImageVector.Builder(
+            name = "LockOpen",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(160f, 880f)
+                lineTo(160f, 326f)
+                lineTo(610f, 326f)
+                lineTo(610f, 230f)
+                quadTo(610f, 175.83f, 572.12f, 137.92f)
+                quadTo(534.24f, 100f, 480.12f, 100f)
+                quadTo(426f, 100f, 388f, 137.92f)
+                quadTo(350f, 175.83f, 350f, 230f)
+                lineTo(290f, 230f)
+                quadTo(290f, 151f, 345.61f, 95.5f)
+                quadTo(401.21f, 40f, 480.11f, 40f)
+                quadTo(559f, 40f, 614.5f, 95.58f)
+                quadTo(670f, 151.15f, 670f, 230f)
+                lineTo(670f, 326f)
+                lineTo(800f, 326f)
+                lineTo(800f, 880f)
+                lineTo(160f, 880f)
+                close()
+                moveTo(534.5f, 657.97f)
+                quadTo(557f, 635.94f, 557f, 605f)
+                quadTo(557f, 575f, 534.33f, 550.5f)
+                quadTo(511.66f, 526f, 479.83f, 526f)
+                quadTo(448f, 526f, 425.5f, 550.5f)
+                quadTo(403f, 575f, 403f, 605.5f)
+                quadTo(403f, 636f, 425.67f, 658f)
+                quadTo(448.34f, 680f, 480.17f, 680f)
+                quadTo(512f, 680f, 534.5f, 657.97f)
+                close()
+            }
+        }.build()
+        return _LockOpen!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LockOpen: ImageVector? = null

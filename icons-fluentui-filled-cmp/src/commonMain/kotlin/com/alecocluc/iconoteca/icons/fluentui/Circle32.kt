@@ -1,0 +1,34 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.Circle32: ImageVector
+    get() {
+        if (_Circle32 != null) {
+            return _Circle32!!
+        }
+        _Circle32 = ImageVector.Builder(
+            name = "Circle32",
+            defaultWidth = 32.dp,
+            defaultHeight = 32.dp,
+            viewportWidth = 32f,
+            viewportHeight = 32f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(16f, 2f)
+                arcToRelative(14f, 14f, 0f, true, false, 0f, 28f)
+                arcToRelative(14f, 14f, 0f, false, false, 0f, -28f)
+                close()
+            }
+        }.build()
+        return _Circle32!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Circle32: ImageVector? = null

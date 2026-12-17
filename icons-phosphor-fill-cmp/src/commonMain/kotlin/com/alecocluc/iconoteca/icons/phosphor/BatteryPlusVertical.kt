@@ -1,0 +1,62 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.BatteryPlusVertical: ImageVector
+    get() {
+        if (_BatteryPlusVertical != null) {
+            return _BatteryPlusVertical!!
+        }
+        _BatteryPlusVertical = ImageVector.Builder(
+            name = "BatteryPlusVertical",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(88f, 8f)
+                arcToRelative(8f, 8f, 0f, false, true, 8f, -8f)
+                horizontalLineToRelative(64f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, 16f)
+                horizontalLineTo(96f)
+                arcTo(8f, 8f, 0f, false, true, 88f, 8f)
+                close()
+                moveTo(200f, 56f)
+                verticalLineTo(224f)
+                arcToRelative(24f, 24f, 0f, false, true, -24f, 24f)
+                horizontalLineTo(80f)
+                arcToRelative(24f, 24f, 0f, false, true, -24f, -24f)
+                verticalLineTo(56f)
+                arcTo(24f, 24f, 0f, false, true, 80f, 32f)
+                horizontalLineToRelative(96f)
+                arcTo(24f, 24f, 0f, false, true, 200f, 56f)
+                close()
+                moveToRelative(-36f, 84f)
+                arcToRelative(8f, 8f, 0f, false, false, -8f, -8f)
+                horizontalLineTo(136f)
+                verticalLineTo(112f)
+                arcToRelative(8f, 8f, 0f, false, false, -16f, 0f)
+                verticalLineToRelative(20f)
+                horizontalLineTo(100f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 16f)
+                horizontalLineToRelative(20f)
+                verticalLineToRelative(20f)
+                arcToRelative(8f, 8f, 0f, false, false, 16f, 0f)
+                verticalLineTo(148f)
+                horizontalLineToRelative(20f)
+                arcTo(8f, 8f, 0f, false, false, 164f, 140f)
+                close()
+            }
+        }.build()
+        return _BatteryPlusVertical!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BatteryPlusVertical: ImageVector? = null

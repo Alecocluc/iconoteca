@@ -1,0 +1,46 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.MobileText: ImageVector
+    get() {
+        if (_MobileText != null) {
+            return _MobileText!!
+        }
+        _MobileText = ImageVector.Builder(
+            name = "MobileText",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(320f, 461f)
+                lineTo(638f, 461f)
+                lineTo(638f, 401f)
+                lineTo(320f, 401f)
+                lineTo(320f, 461f)
+                close()
+                moveTo(200f, 920f)
+                lineTo(200f, 40f)
+                lineTo(758f, 40f)
+                lineTo(758f, 250f)
+                lineTo(800f, 250f)
+                lineTo(800f, 423f)
+                lineTo(758f, 423f)
+                lineTo(758f, 920f)
+                lineTo(200f, 920f)
+                close()
+            }
+        }.build()
+        return _MobileText!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MobileText: ImageVector? = null

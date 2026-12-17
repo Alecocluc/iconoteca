@@ -1,0 +1,168 @@
+package com.alecocluc.iconoteca.icons.tabler
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Tabler.Filled.Sparkles2: ImageVector
+    get() {
+        if (_Sparkles2 != null) {
+            return _Sparkles2!!
+        }
+        _Sparkles2 = ImageVector.Builder(
+            name = "Sparkles2",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(17.964f, 2.733f)
+                curveToRelative(0.156f, 0.563f, 0.312f, 1f, 0.484f, 1.353f)
+                curveToRelative(0.342f, 0.71f, 0.758f, 1.125f, 1.47f, 1.467f)
+                curveToRelative(0.353f, 0.17f, 0.79f, 0.326f, 1.352f, 0.484f)
+                curveToRelative(0.98f, 0.276f, 0.97f, 1.668f, -0.013f, 1.93f)
+                arcToRelative(8.3f, 8.3f, 0f, false, false, -1.34f, 0.481f)
+                curveToRelative(-0.71f, 0.342f, -1.127f, 0.757f, -1.463f, 1.453f)
+                arcToRelative(8f, 8f, 0f, false, false, -0.486f, 1.352f)
+                curveToRelative(-0.258f, 0.988f, -1.658f, 1f, -1.932f, 0.015f)
+                curveToRelative(-0.156f, -0.565f, -0.312f, -1.002f, -0.484f, -1.354f)
+                curveToRelative(-0.342f, -0.71f, -0.758f, -1.124f, -1.458f, -1.46f)
+                arcToRelative(8f, 8f, 0f, false, false, -1.374f, -0.495f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.06f, -0.02f)
+                lineToRelative(-0.044f, -0.017f)
+                lineToRelative(-0.045f, -0.02f)
+                lineToRelative(-0.049f, -0.025f)
+                lineToRelative(-0.035f, -0.02f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.049f, -0.03f)
+                lineToRelative(-0.032f, -0.023f)
+                lineToRelative(-0.043f, -0.034f)
+                lineToRelative(-0.033f, -0.028f)
+                lineToRelative(-0.036f, -0.035f)
+                lineToRelative(-0.034f, -0.035f)
+                lineToRelative(-0.028f, -0.033f)
+                lineToRelative(-0.035f, -0.043f)
+                lineToRelative(-0.022f, -0.032f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.032f, -0.049f)
+                lineToRelative(-0.02f, -0.035f)
+                lineToRelative(-0.025f, -0.05f)
+                lineToRelative(-0.02f, -0.044f)
+                lineToRelative(-0.017f, -0.043f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.02f, -0.06f)
+                lineToRelative(-0.01f, -0.034f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.02f, -0.098f)
+                lineToRelative(-0.006f, -0.065f)
+                lineToRelative(-0.005f, -0.035f)
+                verticalLineToRelative(-0.05f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.003f, -0.085f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.013f, -0.093f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.024f, -0.103f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.02f, -0.06f)
+                lineToRelative(0.017f, -0.044f)
+                lineToRelative(0.02f, -0.045f)
+                lineToRelative(0.025f, -0.049f)
+                lineToRelative(0.02f, -0.035f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.03f, -0.049f)
+                lineToRelative(0.023f, -0.032f)
+                lineToRelative(0.034f, -0.043f)
+                lineToRelative(0.028f, -0.033f)
+                lineToRelative(0.035f, -0.036f)
+                lineToRelative(0.035f, -0.034f)
+                quadToRelative(0.015f, -0.015f, 0.033f, -0.028f)
+                lineToRelative(0.043f, -0.035f)
+                lineToRelative(0.032f, -0.022f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.049f, -0.032f)
+                lineToRelative(0.035f, -0.02f)
+                lineToRelative(0.05f, -0.025f)
+                lineToRelative(0.044f, -0.02f)
+                lineToRelative(0.043f, -0.017f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.06f, -0.02f)
+                lineToRelative(0.027f, -0.008f)
+                arcToRelative(8.3f, 8.3f, 0f, false, false, 1.339f, -0.48f)
+                curveToRelative(0.71f, -0.342f, 1.127f, -0.757f, 1.47f, -1.466f)
+                curveToRelative(0.17f, -0.354f, 0.327f, -0.792f, 0.483f, -1.355f)
+                curveToRelative(0.272f, -0.976f, 1.657f, -0.976f, 1.928f, 0f)
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10.965f, 6.737f)
+                quadToRelative(0.219f, 0.801f, 0.503f, 1.574f)
+                curveToRelative(0.856f, 2.28f, 1.945f, 3.363f, 4.23f, 4.22f)
+                quadToRelative(0.708f, 0.265f, 1.571f, 0.506f)
+                curveToRelative(0.976f, 0.272f, 0.974f, 1.656f, -0.002f, 1.927f)
+                quadToRelative(-0.798f, 0.221f, -1.568f, 0.504f)
+                curveToRelative(-2.288f, 0.858f, -3.376f, 1.94f, -4.229f, 4.216f)
+                arcToRelative(19f, 19f, 0f, false, false, -0.505f, 1.579f)
+                curveToRelative(-0.268f, 0.983f, -1.662f, 0.983f, -1.93f, 0f)
+                arcToRelative(19f, 19f, 0f, false, false, -0.503f, -1.574f)
+                curveToRelative(-0.856f, -2.281f, -1.944f, -3.363f, -4.226f, -4.219f)
+                arcToRelative(20f, 20f, 0f, false, false, -1.594f, -0.513f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.054f, -0.018f)
+                lineToRelative(-0.044f, -0.017f)
+                lineToRelative(-0.043f, -0.02f)
+                arcToRelative(0.3f, 0.3f, 0f, false, true, -0.048f, -0.024f)
+                lineToRelative(-0.036f, -0.02f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.048f, -0.03f)
+                lineToRelative(-0.032f, -0.024f)
+                lineToRelative(-0.044f, -0.034f)
+                lineToRelative(-0.033f, -0.029f)
+                lineToRelative(-0.037f, -0.034f)
+                lineToRelative(-0.034f, -0.037f)
+                lineToRelative(-0.03f, -0.033f)
+                lineToRelative(-0.033f, -0.044f)
+                lineToRelative(-0.023f, -0.032f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.03f, -0.048f)
+                lineToRelative(-0.021f, -0.036f)
+                arcToRelative(0.3f, 0.3f, 0f, false, true, -0.024f, -0.048f)
+                lineToRelative(-0.02f, -0.043f)
+                lineToRelative(-0.017f, -0.044f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.018f, -0.054f)
+                arcToRelative(0.2f, 0.2f, 0f, false, true, -0.01f, -0.039f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, -0.014f, -0.059f)
+                lineToRelative(-0.007f, -0.04f)
+                lineToRelative(-0.007f, -0.056f)
+                lineToRelative(-0.003f, -0.044f)
+                lineToRelative(-0.002f, -0.05f)
+                verticalLineToRelative(-0.05f)
+                quadToRelative(0f, -0.023f, 0.004f, -0.044f)
+                quadToRelative(0.001f, -0.03f, 0.007f, -0.057f)
+                lineToRelative(0.007f, -0.04f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.017f, -0.076f)
+                lineToRelative(0.007f, -0.021f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.018f, -0.054f)
+                lineToRelative(0.017f, -0.044f)
+                lineToRelative(0.02f, -0.043f)
+                arcToRelative(0.3f, 0.3f, 0f, false, true, 0.024f, -0.048f)
+                lineToRelative(0.02f, -0.036f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.03f, -0.048f)
+                lineToRelative(0.024f, -0.032f)
+                lineToRelative(0.034f, -0.044f)
+                lineToRelative(0.029f, -0.033f)
+                lineToRelative(0.034f, -0.037f)
+                lineToRelative(0.037f, -0.034f)
+                lineToRelative(0.033f, -0.03f)
+                lineToRelative(0.044f, -0.033f)
+                lineToRelative(0.032f, -0.023f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.048f, -0.03f)
+                lineToRelative(0.036f, -0.021f)
+                arcToRelative(0.3f, 0.3f, 0f, false, true, 0.048f, -0.024f)
+                lineToRelative(0.043f, -0.02f)
+                lineToRelative(0.044f, -0.017f)
+                arcToRelative(0.4f, 0.4f, 0f, false, true, 0.054f, -0.018f)
+                lineToRelative(0.021f, -0.007f)
+                arcToRelative(20f, 20f, 0f, false, false, 1.568f, -0.504f)
+                curveToRelative(2.287f, -0.858f, 3.375f, -1.94f, 4.229f, -4.216f)
+                arcToRelative(19f, 19f, 0f, false, false, 0.505f, -1.579f)
+                curveToRelative(0.268f, -0.983f, 1.662f, -0.983f, 1.93f, 0f)
+            }
+        }.build()
+        return _Sparkles2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Sparkles2: ImageVector? = null

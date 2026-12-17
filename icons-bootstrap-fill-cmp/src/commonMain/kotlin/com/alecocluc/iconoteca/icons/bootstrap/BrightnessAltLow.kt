@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.bootstrap
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Bootstrap.Fill.BrightnessAltLow: ImageVector
+    get() {
+        if (_BrightnessAltLow != null) {
+            return _BrightnessAltLow!!
+        }
+        _BrightnessAltLow = ImageVector.Builder(
+            name = "BrightnessAltLow",
+            defaultWidth = 16.dp,
+            defaultHeight = 16.dp,
+            viewportWidth = 16f,
+            viewportHeight = 16f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(8.5f, 5.5f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, -1f, 0f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 1f, 0f)
+                moveToRelative(5f, 6f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, 0f, -1f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, 1f)
+                moveTo(2f, 11f)
+                arcToRelative(0.5f, 0.5f, 0f, true, false, 1f, 0f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -1f, 0f)
+                moveToRelative(10.243f, -3.536f)
+                arcToRelative(0.5f, 0.5f, 0f, true, true, -0.707f, -0.707f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0.707f, 0.707f)
+                moveToRelative(-8.486f, -0.707f)
+                arcToRelative(0.5f, 0.5f, 0f, true, false, 0.707f, 0.707f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.707f, -0.707f)
+                moveTo(8f, 7f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, 4f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.5f, 0.5f)
+                horizontalLineToRelative(7f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 0.5f, -0.5f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, -4f)
+            }
+        }.build()
+        return _BrightnessAltLow!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BrightnessAltLow: ImageVector? = null

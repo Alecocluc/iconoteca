@@ -1,0 +1,64 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.PlayLesson: ImageVector
+    get() {
+        if (_PlayLesson != null) {
+            return _PlayLesson!!
+        }
+        _PlayLesson = ImageVector.Builder(
+            name = "PlayLesson",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(120f, 881f)
+                lineTo(120f, 80f)
+                lineTo(760f, 80f)
+                lineTo(760f, 479f)
+                quadTo(747f, 477f, 730f, 477f)
+                quadTo(713f, 477f, 700f, 479f)
+                quadTo(593f, 490f, 535f, 564f)
+                quadTo(477f, 638f, 477f, 729f)
+                quadTo(477f, 764f, 488.5f, 808f)
+                quadTo(500f, 852f, 522f, 881f)
+                lineTo(120f, 881f)
+                close()
+                moveTo(591.5f, 864.5f)
+                quadTo(536f, 809f, 536f, 728f)
+                quadTo(536f, 647f, 591.5f, 591.5f)
+                quadTo(647f, 536f, 728f, 536f)
+                quadTo(809f, 536f, 864.5f, 591.5f)
+                quadTo(920f, 647f, 920f, 728f)
+                quadTo(920f, 809f, 864.5f, 864.5f)
+                quadTo(809f, 920f, 728f, 920f)
+                quadTo(647f, 920f, 591.5f, 864.5f)
+                close()
+                moveTo(679f, 820f)
+                lineTo(822f, 728f)
+                lineTo(679f, 636f)
+                lineTo(679f, 820f)
+                close()
+                moveTo(270f, 418f)
+                lineTo(366f, 359f)
+                lineTo(462f, 418f)
+                lineTo(462f, 140f)
+                lineTo(270f, 140f)
+                lineTo(270f, 418f)
+                close()
+            }
+        }.build()
+        return _PlayLesson!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PlayLesson: ImageVector? = null

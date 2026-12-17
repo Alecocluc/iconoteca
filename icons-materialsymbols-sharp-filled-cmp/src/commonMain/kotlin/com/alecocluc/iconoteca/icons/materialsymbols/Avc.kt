@@ -1,0 +1,75 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Avc: ImageVector
+    get() {
+        if (_Avc != null) {
+            return _Avc!!
+        }
+        _Avc = ImageVector.Builder(
+            name = "Avc",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(180f, 603f)
+                lineTo(230f, 603f)
+                lineTo(230f, 538f)
+                lineTo(300f, 538f)
+                lineTo(300f, 603f)
+                lineTo(350f, 603f)
+                lineTo(350f, 357f)
+                lineTo(180f, 357f)
+                lineTo(180f, 603f)
+                close()
+                moveTo(230f, 488f)
+                lineTo(230f, 407f)
+                lineTo(300f, 407f)
+                lineTo(300f, 488f)
+                lineTo(230f, 488f)
+                close()
+                moveTo(448f, 603f)
+                lineTo(505f, 603f)
+                lineTo(580f, 357f)
+                lineTo(530f, 357f)
+                lineTo(477f, 540f)
+                lineTo(430f, 357f)
+                lineTo(380f, 357f)
+                lineTo(448f, 603f)
+                close()
+                moveTo(610f, 603f)
+                lineTo(780f, 603f)
+                lineTo(780f, 531f)
+                lineTo(730f, 531f)
+                lineTo(730f, 553f)
+                lineTo(660f, 553f)
+                lineTo(660f, 407f)
+                lineTo(730f, 407f)
+                lineTo(730f, 429f)
+                lineTo(780f, 429f)
+                lineTo(780f, 357f)
+                lineTo(610f, 357f)
+                lineTo(610f, 603f)
+                close()
+                moveTo(40f, 800f)
+                lineTo(40f, 160f)
+                lineTo(920f, 160f)
+                lineTo(920f, 800f)
+                lineTo(40f, 800f)
+                close()
+            }
+        }.build()
+        return _Avc!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Avc: ImageVector? = null

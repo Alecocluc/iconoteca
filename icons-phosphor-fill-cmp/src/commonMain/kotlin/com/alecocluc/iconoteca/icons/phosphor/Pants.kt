@@ -1,0 +1,81 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.Pants: ImageVector
+    get() {
+        if (_Pants != null) {
+            return _Pants!!
+        }
+        _Pants = ImageVector.Builder(
+            name = "Pants",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(53.44f, 43.5f)
+                lineTo(54.12f, 38f)
+                arcTo(16f, 16f, 0f, false, true, 70f, 24f)
+                horizontalLineTo(186f)
+                arcToRelative(16f, 16f, 0f, false, true, 15.88f, 14f)
+                lineToRelative(0.68f, 5.49f)
+                arcToRelative(4f, 4f, 0f, false, true, -4f, 4.5f)
+                horizontalLineTo(57.41f)
+                arcTo(4f, 4f, 0f, false, true, 53.44f, 43.5f)
+                close()
+                moveTo(169f, 64f)
+                arcToRelative(32.06f, 32.06f, 0f, false, false, 31f, 24f)
+                horizontalLineToRelative(3.59f)
+                arcToRelative(4f, 4f, 0f, false, false, 4f, -4.5f)
+                lineToRelative(-2f, -16f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, -3.5f)
+                close()
+                moveTo(52.41f, 88f)
+                horizontalLineTo(56f)
+                arcTo(32.06f, 32.06f, 0f, false, false, 87f, 64f)
+                horizontalLineTo(54.41f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, 3.5f)
+                lineToRelative(-2f, 16f)
+                arcTo(4f, 4f, 0f, false, false, 52.41f, 88f)
+                close()
+                moveTo(223.88f, 214f)
+                lineTo(210.56f, 107.5f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, -3.5f)
+                horizontalLineTo(200f)
+                arcToRelative(48.07f, 48.07f, 0f, false, true, -47.32f, -40f)
+                horizontalLineTo(136f)
+                verticalLineToRelative(39.73f)
+                arcToRelative(8.18f, 8.18f, 0f, false, true, -7.47f, 8.25f)
+                arcToRelative(8f, 8f, 0f, false, true, -8.53f, -8f)
+                verticalLineTo(64f)
+                horizontalLineTo(103.32f)
+                arcTo(48.07f, 48.07f, 0f, false, true, 56f, 104f)
+                horizontalLineTo(49.41f)
+                arcToRelative(4f, 4f, 0f, false, false, -4f, 3.5f)
+                lineTo(32.12f, 214f)
+                arcToRelative(16f, 16f, 0f, false, false, 6.71f, 15.09f)
+                arcTo(16.56f, 16.56f, 0f, false, false, 48.39f, 232f)
+                horizontalLineToRelative(40.3f)
+                arcToRelative(16f, 16f, 0f, false, false, 15.51f, -12.06f)
+                lineToRelative(23.8f, -92f)
+                lineToRelative(23.79f, 91.94f)
+                arcTo(16f, 16f, 0f, false, false, 167.31f, 232f)
+                horizontalLineToRelative(40.3f)
+                arcToRelative(16.54f, 16.54f, 0f, false, false, 9.56f, -2.89f)
+                arcTo(16f, 16f, 0f, false, false, 223.88f, 214f)
+                close()
+            }
+        }.build()
+        return _Pants!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Pants: ImageVector? = null

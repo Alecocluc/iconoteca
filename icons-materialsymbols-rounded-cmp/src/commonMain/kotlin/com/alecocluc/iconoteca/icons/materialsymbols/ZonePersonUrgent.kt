@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.ZonePersonUrgent: ImageVector
+    get() {
+        if (_ZonePersonUrgent != null) {
+            return _ZonePersonUrgent!!
+        }
+        _ZonePersonUrgent = ImageVector.Builder(
+            name = "ZonePersonUrgent",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 202f)
+                lineTo(80f, 100f)
+                quadTo(80f, 76f, 98f, 58f)
+                quadTo(116f, 40f, 140f, 40f)
+                lineTo(242f, 40f)
+                quadTo(254.75f, 40f, 263.38f, 48.68f)
+                quadTo(272f, 57.35f, 272f, 70.18f)
+                quadTo(272f, 83f, 263.38f, 91.5f)
+                quadTo(254.75f, 100f, 242f, 100f)
+                lineTo(140f, 100f)
+                lineTo(140f, 202f)
+                quadTo(140f, 214.75f, 131.32f, 223.37f)
+                quadTo(122.65f, 232f, 109.82f, 232f)
+                quadTo(97f, 232f, 88.5f, 223.37f)
+                quadTo(80f, 214.75f, 80f, 202f)
+                close()
+                moveTo(140f, 840f)
+                quadTo(116f, 840f, 98f, 822f)
+                quadTo(80f, 804f, 80f, 780f)
+                lineTo(80f, 678f)
+                quadTo(80f, 665.25f, 88.68f, 656.62f)
+                quadTo(97.35f, 648f, 110.18f, 648f)
+                quadTo(123f, 648f, 131.5f, 656.62f)
+                quadTo(140f, 665.25f, 140f, 678f)
+                lineTo(140f, 780f)
+                lineTo(242f, 780f)
+                quadTo(254.75f, 780f, 263.38f, 788.68f)
+                quadTo(272f, 797.35f, 272f, 810.18f)
+                quadTo(272f, 823f, 263.38f, 831.5f)
+                quadTo(254.75f, 840f, 242f, 840f)
+                lineTo(140f, 840f)
+                close()
+                moveTo(820f, 202f)
+                lineTo(820f, 100f)
+                lineTo(718f, 100f)
+                quadTo(705.25f, 100f, 696.63f, 91.32f)
+                quadTo(688f, 82.65f, 688f, 69.82f)
+                quadTo(688f, 57f, 696.63f, 48.5f)
+                quadTo(705.25f, 40f, 718f, 40f)
+                lineTo(820f, 40f)
+                quadTo(844f, 40f, 862f, 58f)
+                quadTo(880f, 76f, 880f, 100f)
+                lineTo(880f, 202f)
+                quadTo(880f, 214.75f, 871.32f, 223.37f)
+                quadTo(862.65f, 232f, 849.82f, 232f)
+                quadTo(837f, 232f, 828.5f, 223.37f)
+                quadTo(820f, 214.75f, 820f, 202f)
+                close()
+                moveTo(488.5f, 304.58f)
+                quadTo(467f, 283.16f, 467f, 253.08f)
+                quadTo(467f, 223f, 488.42f, 201.5f)
+                quadTo(509.84f, 180f, 539.92f, 180f)
+                quadTo(570f, 180f, 591.5f, 201.42f)
+                quadTo(613f, 222.84f, 613f, 252.92f)
+                quadTo(613f, 283f, 591.58f, 304.5f)
+                quadTo(570.16f, 326f, 540.08f, 326f)
+                quadTo(510f, 326f, 488.5f, 304.58f)
+                close()
+                moveTo(357f, 685f)
+                lineTo(403f, 450f)
+                lineTo(303f, 497f)
+                lineTo(303f, 601f)
+                quadTo(303f, 613.75f, 294.32f, 622.37f)
+                quadTo(285.65f, 631f, 272.82f, 631f)
+                quadTo(260f, 631f, 251.5f, 622.37f)
+                quadTo(243f, 613.75f, 243f, 601f)
+                lineTo(243f, 476f)
+                quadTo(243f, 466.67f, 247.88f, 459.28f)
+                quadTo(252.75f, 451.89f, 261f, 448f)
+                lineTo(407f, 387f)
+                quadTo(439f, 373f, 452.5f, 369.5f)
+                quadTo(466f, 366f, 479.6f, 366f)
+                quadTo(500f, 366f, 515.5f, 374.5f)
+                quadTo(531f, 383f, 542f, 400f)
+                lineTo(584f, 467f)
+                quadTo(601f, 493f, 624.5f, 515.5f)
+                quadTo(648f, 538f, 677f, 552f)
+                lineTo(647f, 603f)
+                quadTo(618f, 587f, 592.5f, 563.5f)
+                quadTo(567f, 540f, 543f, 507f)
+                lineTo(500f, 685f)
+                lineTo(357f, 685f)
+                close()
+                moveTo(610f, 880f)
+                quadTo(593f, 880f, 584.5f, 864f)
+                quadTo(576f, 848f, 584f, 834f)
+                lineTo(744f, 555f)
+                quadTo(752f, 538f, 769.5f, 539f)
+                quadTo(787f, 540f, 797f, 554f)
+                lineTo(957f, 834f)
+                quadTo(966f, 849f, 956.25f, 864.5f)
+                quadTo(946.5f, 880f, 930f, 880f)
+                lineTo(610f, 880f)
+                close()
+                moveTo(780.5f, 835.5f)
+                quadTo(785f, 831f, 785f, 825f)
+                quadTo(785f, 819f, 780.5f, 814.5f)
+                quadTo(776f, 810f, 770f, 810f)
+                quadTo(764f, 810f, 759.5f, 814.5f)
+                quadTo(755f, 819f, 755f, 825f)
+                quadTo(755f, 831f, 759.5f, 835.5f)
+                quadTo(764f, 840f, 770f, 840f)
+                quadTo(776f, 840f, 780.5f, 835.5f)
+                close()
+                moveTo(780.5f, 770.5f)
+                quadTo(785f, 766f, 785f, 760f)
+                lineTo(785f, 625f)
+                quadTo(785f, 619f, 780.5f, 614.5f)
+                quadTo(776f, 610f, 770f, 610f)
+                quadTo(764f, 610f, 759.5f, 614.5f)
+                quadTo(755f, 619f, 755f, 625f)
+                lineTo(755f, 760f)
+                quadTo(755f, 766f, 759.5f, 770.5f)
+                quadTo(764f, 775f, 770f, 775f)
+                quadTo(776f, 775f, 780.5f, 770.5f)
+                close()
+            }
+        }.build()
+        return _ZonePersonUrgent!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ZonePersonUrgent: ImageVector? = null

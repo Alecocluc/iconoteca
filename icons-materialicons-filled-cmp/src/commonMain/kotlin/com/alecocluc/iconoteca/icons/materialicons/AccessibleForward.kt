@@ -1,0 +1,66 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Filled.AccessibleForward: ImageVector
+    get() {
+        if (_AccessibleForward != null) {
+            return _AccessibleForward!!
+        }
+        _AccessibleForward = ImageVector.Builder(
+            name = "AccessibleForward",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(15f, 4.54f)
+                arcToRelative(2f, 2f, 0f, true, false, 4f, 0f)
+                arcToRelative(2f, 2f, 0f, true, false, -4f, 0f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14f, 17f)
+                horizontalLineToRelative(-2f)
+                curveToRelative(0f, 1.65f, -1.35f, 3f, -3f, 3f)
+                reflectiveCurveToRelative(-3f, -1.35f, -3f, -3f)
+                reflectiveCurveToRelative(1.35f, -3f, 3f, -3f)
+                verticalLineToRelative(-2f)
+                curveToRelative(-2.76f, 0f, -5f, 2.24f, -5f, 5f)
+                reflectiveCurveToRelative(2.24f, 5f, 5f, 5f)
+                reflectiveCurveToRelative(5f, -2.24f, 5f, -5f)
+                close()
+                moveToRelative(3f, -3.5f)
+                horizontalLineToRelative(-1.86f)
+                lineToRelative(1.67f, -3.67f)
+                curveTo(17.42f, 8.5f, 16.44f, 7f, 14.96f, 7f)
+                horizontalLineToRelative(-5.2f)
+                curveToRelative(-0.81f, 0f, -1.54f, 0.47f, -1.87f, 1.2f)
+                lineTo(7.22f, 10f)
+                lineToRelative(1.92f, 0.53f)
+                lineTo(9.79f, 9f)
+                horizontalLineTo(12f)
+                lineToRelative(-1.83f, 4.1f)
+                curveToRelative(-0.6f, 1.33f, 0.39f, 2.9f, 1.85f, 2.9f)
+                horizontalLineTo(17f)
+                verticalLineToRelative(5f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(-5.5f)
+                curveToRelative(0f, -1.1f, -0.9f, -2f, -2f, -2f)
+                close()
+            }
+        }.build()
+        return _AccessibleForward!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AccessibleForward: ImageVector? = null

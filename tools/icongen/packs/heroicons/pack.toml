@@ -1,0 +1,32 @@
+# Heroicons - outline/solid 24x24 plus mini 20x20 and micro 16x16 solid sets.
+[pack]
+name        = "heroicons"
+receiver    = "Heroicons"
+package     = "com.alecocluc.iconoteca.icons.heroicons"
+license     = "MIT"
+license_url = "https://github.com/tailwindlabs/heroicons/blob/master/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/tailwindlabs/heroicons.git"
+ref  = "v2.2.0"
+
+[[variant]]
+id            = "outline"
+glob          = "optimized/24/outline/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "solid"
+glob          = "optimized/24/solid/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "mini"
+glob          = "optimized/20/solid/*.svg"
+default_color = "#000000"
+
+[[variant]]
+id            = "micro"
+glob          = "optimized/16/solid/*.svg"
+default_color = "#000000"

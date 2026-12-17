@@ -1,0 +1,146 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Ambulance: ImageVector
+    get() {
+        if (_Ambulance != null) {
+            return _Ambulance!!
+        }
+        _Ambulance = ImageVector.Builder(
+            name = "Ambulance",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(458.5f, 141.5f)
+                quadTo(450f, 133f, 450f, 120f)
+                lineTo(450f, 30f)
+                quadTo(450f, 17f, 458.5f, 8.5f)
+                quadTo(467f, 0f, 480f, 0f)
+                quadTo(493f, 0f, 501.5f, 8.5f)
+                quadTo(510f, 17f, 510f, 30f)
+                lineTo(510f, 120f)
+                quadTo(510f, 133f, 501.5f, 141.5f)
+                quadTo(493f, 150f, 480f, 150f)
+                quadTo(467f, 150f, 458.5f, 141.5f)
+                close()
+                moveTo(242f, 181f)
+                lineTo(173f, 112f)
+                quadTo(164f, 103f, 164f, 91f)
+                quadTo(164f, 79f, 173f, 70f)
+                quadTo(182f, 61f, 194f, 61f)
+                quadTo(206f, 61f, 215f, 70f)
+                lineTo(285f, 139f)
+                quadTo(294f, 148f, 294f, 160f)
+                quadTo(294f, 172f, 285f, 181f)
+                quadTo(276f, 190f, 263.5f, 190f)
+                quadTo(251f, 190f, 242f, 181f)
+                close()
+                moveTo(280f, 706f)
+                lineTo(370f, 706f)
+                quadTo(383f, 706f, 391.5f, 697.5f)
+                quadTo(400f, 689f, 400f, 676f)
+                quadTo(400f, 663f, 391.5f, 654.5f)
+                quadTo(383f, 646f, 370f, 646f)
+                lineTo(280f, 646f)
+                quadTo(267f, 646f, 258.5f, 654.5f)
+                quadTo(250f, 663f, 250f, 676f)
+                quadTo(250f, 689f, 258.5f, 697.5f)
+                quadTo(267f, 706f, 280f, 706f)
+                close()
+                moveTo(590f, 706f)
+                lineTo(680f, 706f)
+                quadTo(693f, 706f, 701.5f, 697.5f)
+                quadTo(710f, 689f, 710f, 676f)
+                quadTo(710f, 663f, 701.5f, 654.5f)
+                quadTo(693f, 646f, 680f, 646f)
+                lineTo(590f, 646f)
+                quadTo(577f, 646f, 568.5f, 654.5f)
+                quadTo(560f, 663f, 560f, 676f)
+                quadTo(560f, 689f, 568.5f, 697.5f)
+                quadTo(577f, 706f, 590f, 706f)
+                close()
+                moveTo(677f, 429f)
+                quadTo(686f, 438f, 698f, 438f)
+                quadTo(710f, 438f, 719f, 429f)
+                lineTo(825f, 322f)
+                quadTo(831f, 316f, 831f, 308f)
+                quadTo(831f, 300f, 825f, 294f)
+                quadTo(819f, 288f, 811f, 288f)
+                quadTo(803f, 288f, 797f, 294f)
+                lineTo(698f, 394f)
+                lineTo(653f, 349f)
+                quadTo(647f, 343f, 639f, 343f)
+                quadTo(631f, 343f, 625f, 349f)
+                quadTo(619f, 355f, 619f, 363f)
+                quadTo(619f, 371f, 625f, 377f)
+                lineTo(677f, 429f)
+                close()
+                moveTo(587.5f, 502.5f)
+                quadTo(531f, 446f, 531f, 365f)
+                quadTo(531f, 284f, 587.5f, 227.5f)
+                quadTo(644f, 171f, 725f, 171f)
+                quadTo(806f, 171f, 862.5f, 227.5f)
+                quadTo(919f, 284f, 919f, 365f)
+                quadTo(919f, 446f, 862.5f, 502.5f)
+                quadTo(806f, 559f, 725f, 559f)
+                quadTo(644f, 559f, 587.5f, 502.5f)
+                close()
+                moveTo(131.5f, 908.5f)
+                quadTo(120f, 897f, 120f, 880f)
+                lineTo(120f, 576f)
+                quadTo(120f, 571f, 120.5f, 566.5f)
+                quadTo(121f, 562f, 123f, 557f)
+                lineTo(204f, 321f)
+                quadTo(210f, 303f, 225.5f, 291.5f)
+                quadTo(241f, 280f, 261f, 280f)
+                lineTo(375f, 280f)
+                lineTo(375f, 235f)
+                quadTo(375f, 222f, 383.5f, 213.5f)
+                quadTo(392f, 205f, 405f, 205f)
+                lineTo(494f, 205f)
+                quadTo(505f, 205f, 509.5f, 214.5f)
+                quadTo(514f, 224f, 508f, 233f)
+                quadTo(495f, 253f, 486.5f, 276f)
+                quadTo(478f, 299f, 474f, 324f)
+                quadTo(473f, 331f, 468f, 335.5f)
+                quadTo(463f, 340f, 456f, 340f)
+                lineTo(258f, 340f)
+                lineTo(198f, 516f)
+                lineTo(497f, 516f)
+                quadTo(508f, 516f, 518f, 521f)
+                quadTo(528f, 526f, 536f, 535f)
+                quadTo(572f, 575f, 621.5f, 597f)
+                quadTo(671f, 619f, 725f, 619f)
+                quadTo(745f, 619f, 763.5f, 616f)
+                quadTo(782f, 613f, 800f, 607f)
+                quadTo(815f, 602f, 827.5f, 610.5f)
+                quadTo(840f, 619f, 840f, 634f)
+                lineTo(840f, 880f)
+                quadTo(840f, 897f, 828.5f, 908.5f)
+                quadTo(817f, 920f, 800f, 920f)
+                quadTo(783f, 920f, 771f, 908f)
+                quadTo(759f, 896f, 759f, 879f)
+                lineTo(759f, 836f)
+                lineTo(200f, 836f)
+                lineTo(200f, 880f)
+                quadTo(200f, 897f, 188.5f, 908.5f)
+                quadTo(177f, 920f, 160f, 920f)
+                quadTo(143f, 920f, 131.5f, 908.5f)
+                close()
+            }
+        }.build()
+        return _Ambulance!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Ambulance: ImageVector? = null

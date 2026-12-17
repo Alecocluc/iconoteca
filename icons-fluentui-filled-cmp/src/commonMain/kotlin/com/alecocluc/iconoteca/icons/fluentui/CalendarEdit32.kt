@@ -1,0 +1,79 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.CalendarEdit32: ImageVector
+    get() {
+        if (_CalendarEdit32 != null) {
+            return _CalendarEdit32!!
+        }
+        _CalendarEdit32 = ImageVector.Builder(
+            name = "CalendarEdit32",
+            defaultWidth = 32.dp,
+            defaultHeight = 32.dp,
+            viewportWidth = 32f,
+            viewportHeight = 32f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(7.5f, 3f)
+                arcTo(4.5f, 4.5f, 0f, false, false, 3f, 7.5f)
+                verticalLineTo(9f)
+                horizontalLineToRelative(26f)
+                verticalLineTo(7.5f)
+                arcTo(4.5f, 4.5f, 0f, false, false, 24.5f, 3f)
+                horizontalLineToRelative(-17f)
+                close()
+                moveTo(29f, 11f)
+                horizontalLineTo(3f)
+                verticalLineToRelative(13.5f)
+                arcTo(4.5f, 4.5f, 0f, false, false, 7.5f, 29f)
+                horizontalLineToRelative(7.18f)
+                lineToRelative(0.7f, -2.68f)
+                curveToRelative(0.18f, -0.71f, 0.55f, -1.36f, 1.07f, -1.89f)
+                lineTo(25f, 15.8f)
+                arcTo(4.37f, 4.37f, 0f, false, true, 29f, 14.6f)
+                verticalLineTo(11f)
+                close()
+                moveToRelative(-17f, 5.5f)
+                arcToRelative(1.5f, 1.5f, 0f, true, true, -3f, 0f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, 3f, 0f)
+                close()
+                moveTo(10.5f, 23f)
+                arcToRelative(1.5f, 1.5f, 0f, true, true, 0f, -3f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, 0f, 3f)
+                close()
+                moveToRelative(7f, -1.5f)
+                arcToRelative(1.5f, 1.5f, 0f, true, true, -3f, 0f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, 3f, 0f)
+                close()
+                moveTo(16f, 18f)
+                arcToRelative(1.5f, 1.5f, 0f, true, true, 0f, -3f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, 0f, 3f)
+                close()
+                moveToRelative(7f, -1.5f)
+                arcToRelative(1.5f, 1.5f, 0f, true, true, -3f, 0f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, 3f, 0f)
+                close()
+                moveToRelative(-1.47f, 12.97f)
+                lineToRelative(8.61f, -8.55f)
+                arcToRelative(2.88f, 2.88f, 0f, true, false, -4.07f, -4.07f)
+                lineToRelative(-8.56f, 8.64f)
+                curveToRelative(-0.34f, 0.33f, -0.57f, 0.75f, -0.7f, 1.2f)
+                lineToRelative(-0.78f, 3.06f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.22f, 1.22f)
+                lineToRelative(3.02f, -0.78f)
+                curveToRelative(0.48f, -0.13f, 0.91f, -0.37f, 1.26f, -0.72f)
+                close()
+            }
+        }.build()
+        return _CalendarEdit32!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CalendarEdit32: ImageVector? = null

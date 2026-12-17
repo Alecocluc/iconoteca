@@ -1,0 +1,72 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.ViadeoSquare: ImageVector
+    get() {
+        if (_ViadeoSquare != null) {
+            return _ViadeoSquare!!
+        }
+        _ViadeoSquare = ImageVector.Builder(
+            name = "ViadeoSquare",
+            defaultWidth = 448.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 448f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(448f, 96f)
+                curveToRelative(0f, -35.3f, -28.7f, -64f, -64f, -64f)
+                lineTo(64f, 32f)
+                curveTo(28.7f, 32f, 0f, 60.7f, 0f, 96f)
+                lineTo(0f, 416f)
+                curveToRelative(0f, 35.3f, 28.7f, 64f, 64f, 64f)
+                lineToRelative(320f, 0f)
+                curveToRelative(35.3f, 0f, 64f, -28.7f, 64f, -64f)
+                lineToRelative(0f, -320f)
+                close()
+                moveTo(118.3f, 381.2f)
+                curveToRelative(-68f, -73.6f, -19.8f, -196.1f, 81.2f, -196.1f)
+                curveToRelative(13.3f, 0f, 26.6f, 2.1f, 39.1f, 6.7f)
+                curveToRelative(-4.3f, 8.4f, -7.3f, 17.6f, -8.4f, 27.1f)
+                curveToRelative(-9.7f, -4.1f, -20.2f, -6f, -30.7f, -6f)
+                curveToRelative(-48.8f, 0f, -84.6f, 41.7f, -84.6f, 88.9f)
+                curveToRelative(0f, 43f, 28.5f, 78.7f, 69.5f, 85.9f)
+                curveToRelative(61.5f, -24f, 72.9f, -117.6f, 72.9f, -175f)
+                curveToRelative(0f, -7.3f, 0f, -14.8f, -0.6f, -22.1f)
+                curveToRelative(-11.2f, -32.9f, -26.6f, -64.6f, -44.2f, -94.5f)
+                curveToRelative(27.1f, 18.3f, 41.9f, 62.5f, 44.2f, 94.1f)
+                lineToRelative(0f, 0.4f)
+                curveToRelative(7.7f, 22.5f, 11.8f, 46.2f, 11.8f, 70f)
+                curveToRelative(0f, 54.1f, -21.9f, 99f, -68.3f, 128.2f)
+                lineToRelative(-2.4f, 0.2f)
+                curveToRelative(50f, 1f, 86.2f, -38.6f, 86.2f, -87.2f)
+                curveToRelative(0f, -12.2f, -2.1f, -24.3f, -6.9f, -35.7f)
+                curveToRelative(9.5f, -1.9f, 18.5f, -5.6f, 26.4f, -10.5f)
+                curveToRelative(15.3f, 36.6f, 12.6f, 87.3f, -22.8f, 125.6f)
+                curveToRelative(-42.4f, 46.2f, -120f, 46.6f, -162.4f, 0f)
+                close()
+                moveTo(274.6f, 217.6f)
+                curveToRelative(21.9f, -12f, 49.6f, -30.7f, 62.3f, -53f)
+                curveToRelative(1.5f, -3f, 4.1f, -8.6f, 4.5f, -12f)
+                curveToRelative(-12.5f, 27.9f, -44.2f, 49.8f, -73.9f, 56.7f)
+                curveToRelative(-4.7f, -7.3f, -7.5f, -15.5f, -7.5f, -24.3f)
+                curveToRelative(0f, -10.3f, 5.2f, -24.1f, 12.9f, -31.6f)
+                curveToRelative(8.3f, -7.9f, 18f, -10.9f, 27.9f, -14.1f)
+                curveToRelative(16f, -5.1f, 32.5f, -10.3f, 44.5f, -35.9f)
+                curveToRelative(32.5f, 46.2f, 13.1f, 130.3f, -36.3f, 130.3f)
+                curveToRelative(-13.3f, 0f, -25.1f, -7.1f, -34.4f, -16.1f)
+                close()
+            }
+        }.build()
+        return _ViadeoSquare!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ViadeoSquare: ImageVector? = null

@@ -1,0 +1,48 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.WaterMedium: ImageVector
+    get() {
+        if (_WaterMedium != null) {
+            return _WaterMedium!!
+        }
+        _WaterMedium = ImageVector.Builder(
+            name = "WaterMedium",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(227f, 507f)
+                quadTo(275f, 480f, 331.5f, 465f)
+                quadTo(388f, 450f, 444f, 450f)
+                quadTo(474f, 450f, 503.5f, 454f)
+                quadTo(533f, 458f, 560f, 466f)
+                quadTo(611f, 480f, 638f, 485f)
+                quadTo(665f, 490f, 696f, 490f)
+                lineTo(734f, 490f)
+                lineTo(773f, 140f)
+                lineTo(187f, 140f)
+                lineTo(227f, 507f)
+                close()
+                moveTo(208f, 880f)
+                lineTo(120f, 80f)
+                lineTo(840f, 80f)
+                lineTo(752f, 880f)
+                lineTo(208f, 880f)
+                close()
+            }
+        }.build()
+        return _WaterMedium!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _WaterMedium: ImageVector? = null

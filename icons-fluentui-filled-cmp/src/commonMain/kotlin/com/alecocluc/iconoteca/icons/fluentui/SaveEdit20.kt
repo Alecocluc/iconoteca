@@ -1,0 +1,79 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.SaveEdit20: ImageVector
+    get() {
+        if (_SaveEdit20 != null) {
+            return _SaveEdit20!!
+        }
+        _SaveEdit20 = ImageVector.Builder(
+            name = "SaveEdit20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(5f, 3f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(10f)
+                curveToRelative(0f, 1.1f, 0.9f, 2f, 2f, 2f)
+                verticalLineToRelative(-5.5f)
+                curveToRelative(0f, -0.83f, 0.67f, -1.5f, 1.5f, -1.5f)
+                horizontalLineToRelative(6.44f)
+                lineToRelative(1.16f, -1.16f)
+                arcToRelative(2.87f, 2.87f, 0f, false, true, 2.9f, -0.7f)
+                verticalLineTo(6.61f)
+                arcToRelative(2f, 2f, 0f, false, false, -0.59f, -1.41f)
+                lineTo(14.8f, 3.59f)
+                arcTo(2f, 2f, 0f, false, false, 13.38f, 3f)
+                horizontalLineTo(13f)
+                verticalLineToRelative(3.5f)
+                curveToRelative(0f, 0.83f, -0.67f, 1.5f, -1.5f, 1.5f)
+                horizontalLineToRelative(-4f)
+                arcTo(1.5f, 1.5f, 0f, false, true, 6f, 6.5f)
+                verticalLineTo(3f)
+                horizontalLineTo(5f)
+                close()
+                moveToRelative(6.94f, 8f)
+                lineToRelative(-2.67f, 2.67f)
+                curveToRelative(-0.4f, 0.41f, -0.7f, 0.92f, -0.84f, 1.49f)
+                lineToRelative(-0.37f, 1.5f)
+                curveToRelative(-0.03f, 0.11f, -0.05f, 0.23f, -0.06f, 0.34f)
+                horizontalLineTo(6f)
+                verticalLineToRelative(-5.5f)
+                curveToRelative(0f, -0.28f, 0.22f, -0.5f, 0.5f, -0.5f)
+                horizontalLineToRelative(5.44f)
+                close()
+                moveTo(7f, 3f)
+                horizontalLineToRelative(5f)
+                verticalLineToRelative(3.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.5f, 0.5f)
+                horizontalLineToRelative(-4f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, -0.5f, -0.5f)
+                verticalLineTo(3f)
+                close()
+                moveToRelative(7.8f, 6.55f)
+                lineToRelative(-4.82f, 4.83f)
+                arcToRelative(2.2f, 2.2f, 0f, false, false, -0.58f, 1.02f)
+                lineToRelative(-0.37f, 1.5f)
+                arcToRelative(0.89f, 0.89f, 0f, false, false, 1.08f, 1.07f)
+                lineToRelative(1.5f, -0.37f)
+                curveToRelative(0.38f, -0.1f, 0.73f, -0.3f, 1.01f, -0.58f)
+                lineToRelative(4.83f, -4.83f)
+                arcToRelative(1.87f, 1.87f, 0f, false, false, -2.64f, -2.64f)
+                close()
+            }
+        }.build()
+        return _SaveEdit20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SaveEdit20: ImageVector? = null

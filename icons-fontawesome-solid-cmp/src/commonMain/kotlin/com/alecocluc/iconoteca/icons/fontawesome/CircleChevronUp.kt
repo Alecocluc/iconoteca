@@ -1,0 +1,45 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Solid.CircleChevronUp: ImageVector
+    get() {
+        if (_CircleChevronUp != null) {
+            return _CircleChevronUp!!
+        }
+        _CircleChevronUp = ImageVector.Builder(
+            name = "CircleChevronUp",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(256f, 512f)
+                arcToRelative(256f, 256f, 0f, true, false, 0f, -512f)
+                arcToRelative(256f, 256f, 0f, true, false, 0f, 512f)
+                close()
+                moveTo(377f, 271f)
+                curveToRelative(9.4f, 9.4f, 9.4f, 24.6f, 0f, 33.9f)
+                reflectiveCurveToRelative(-24.6f, 9.4f, -33.9f, 0f)
+                lineToRelative(-87f, -87f)
+                lineToRelative(-87f, 87f)
+                curveToRelative(-9.4f, 9.4f, -24.6f, 9.4f, -33.9f, 0f)
+                reflectiveCurveToRelative(-9.4f, -24.6f, 0f, -33.9f)
+                lineTo(239f, 167f)
+                curveToRelative(9.4f, -9.4f, 24.6f, -9.4f, 33.9f, 0f)
+                lineTo(377f, 271f)
+                close()
+            }
+        }.build()
+        return _CircleChevronUp!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CircleChevronUp: ImageVector? = null

@@ -1,0 +1,76 @@
+package com.alecocluc.iconoteca.icons.fontawesome
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FontAwesome.Brands.Sketch: ImageVector
+    get() {
+        if (_Sketch != null) {
+            return _Sketch!!
+        }
+        _Sketch = ImageVector.Builder(
+            name = "Sketch",
+            defaultWidth = 512.dp,
+            defaultHeight = 512.dp,
+            viewportWidth = 512f,
+            viewportHeight = 512f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(27.8f, 162.2f)
+                lineToRelative(-18.5f, 24.9f)
+                lineToRelative(90.5f, 0f)
+                lineToRelative(6.9f, -130.7f)
+                lineToRelative(-78.9f, 105.8f)
+                close()
+                moveTo(396.6f, 45.7f)
+                lineTo(268f, 32f)
+                lineTo(403.7f, 179.2f)
+                lineTo(396.6f, 45.7f)
+                close()
+                moveTo(112.5f, 218.3f)
+                lineToRelative(-11.2f, -22f)
+                lineToRelative(-91.1f, 0f)
+                lineToRelative(224.9f, 261.7f)
+                lineToRelative(-122.6f, -239.7f)
+                close()
+                moveToRelative(2f, -31.2f)
+                lineToRelative(284f, 0f)
+                curveTo(340.6f, 124.3f, 293.3f, 72.9f, 256.6f, 33f)
+                lineTo(114.5f, 187.1f)
+                close()
+                moveToRelative(297.3f, 9.1f)
+                lineToRelative(-133.9f, 261.8f)
+                lineToRelative(224.8f, -261.7f)
+                lineToRelative(-90.9f, 0f)
+                lineToRelative(0f, -0.1f)
+                close()
+                moveTo(415.7f, 69f)
+                lineToRelative(-9.4f, -12.6f)
+                lineToRelative(0.9f, 17.3f)
+                lineToRelative(6.1f, 113.4f)
+                lineToRelative(90.3f, 0f)
+                lineToRelative(-87.9f, -118.1f)
+                close()
+                moveTo(113.8f, 93.5f)
+                lineTo(109.2f, 179.1f)
+                lineTo(245f, 32f)
+                lineTo(116.4f, 45.7f)
+                lineTo(113.8f, 93.5f)
+                close()
+                moveTo(401.5f, 196.2f)
+                lineToRelative(-290f, 0f)
+                curveToRelative(18.2f, 35.6f, 66.6f, 130.2f, 145.1f, 283.8f)
+                lineTo(401.5f, 196.2f)
+                close()
+            }
+        }.build()
+        return _Sketch!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Sketch: ImageVector? = null

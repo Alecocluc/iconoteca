@@ -1,0 +1,42 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Twotone.CallMissedOutgoing: ImageVector
+    get() {
+        if (_CallMissedOutgoing != null) {
+            return _CallMissedOutgoing!!
+        }
+        _CallMissedOutgoing = ImageVector.Builder(
+            name = "CallMissedOutgoing",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(19f, 10.41f)
+                verticalLineTo(15f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(7f)
+                horizontalLineToRelative(-8f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(4.59f)
+                lineTo(12f, 14.59f)
+                lineTo(4.41f, 7f)
+                lineTo(3f, 8.41f)
+                lineToRelative(9f, 9f)
+                close()
+            }
+        }.build()
+        return _CallMissedOutgoing!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CallMissedOutgoing: ImageVector? = null

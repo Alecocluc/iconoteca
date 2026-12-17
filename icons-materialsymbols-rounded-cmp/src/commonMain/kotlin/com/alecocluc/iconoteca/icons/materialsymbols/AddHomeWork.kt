@@ -1,0 +1,148 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Rounded.AddHomeWork: ImageVector
+    get() {
+        if (_AddHomeWork != null) {
+            return _AddHomeWork!!
+        }
+        _AddHomeWork = ImageVector.Builder(
+            name = "AddHomeWork",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(198f, 780f)
+                lineTo(198f, 579f)
+                lineTo(424f, 579f)
+                lineTo(424f, 780f)
+                lineTo(424f, 579f)
+                lineTo(198f, 579f)
+                lineTo(198f, 780f)
+                close()
+                moveTo(641f, 415f)
+                close()
+                moveTo(328.79f, 272.57f)
+                quadTo(337.59f, 275.13f, 346f, 281f)
+                lineTo(558f, 433f)
+                quadTo(569f, 441f, 570.5f, 453.5f)
+                quadTo(572f, 466f, 564f, 476f)
+                quadTo(556f, 486f, 544.5f, 487.5f)
+                quadTo(533f, 489f, 523f, 482f)
+                lineTo(311f, 330f)
+                lineTo(100f, 481.42f)
+                lineTo(100f, 780f)
+                lineTo(198f, 780f)
+                lineTo(198f, 639f)
+                quadTo(198f, 614.25f, 215.63f, 596.62f)
+                quadTo(233.25f, 579f, 258f, 579f)
+                lineTo(364f, 579f)
+                quadTo(388.75f, 579f, 406.38f, 596.62f)
+                quadTo(424f, 614.25f, 424f, 639f)
+                lineTo(424f, 810f)
+                quadTo(424f, 822.75f, 415.32f, 831.37f)
+                quadTo(406.65f, 840f, 393.82f, 840f)
+                quadTo(381f, 840f, 372.5f, 831.37f)
+                quadTo(364f, 822.75f, 364f, 810f)
+                lineTo(364f, 639f)
+                lineTo(258f, 639f)
+                lineTo(258f, 780f)
+                quadTo(258f, 804.75f, 240.38f, 822.37f)
+                quadTo(222.75f, 840f, 198f, 840f)
+                lineTo(100f, 840f)
+                quadTo(75.25f, 840f, 57.63f, 822.37f)
+                quadTo(40f, 804.75f, 40f, 780f)
+                lineTo(40f, 481f)
+                quadTo(40f, 467f, 46.5f, 453.5f)
+                quadTo(53f, 440f, 65f, 432f)
+                lineTo(276f, 281f)
+                quadTo(284f, 276f, 292.81f, 273f)
+                quadTo(301.62f, 270f, 310.81f, 270f)
+                quadTo(320f, 270f, 328.79f, 272.57f)
+                close()
+                moveTo(860f, 120f)
+                quadTo(884.75f, 120f, 902.38f, 137.62f)
+                quadTo(920f, 155.25f, 920f, 180f)
+                lineTo(920f, 490f)
+                quadTo(920f, 502.75f, 911.32f, 511.37f)
+                quadTo(902.65f, 520f, 889.82f, 520f)
+                quadTo(877f, 520f, 868.5f, 511.37f)
+                quadTo(860f, 502.75f, 860f, 490f)
+                lineTo(860f, 180f)
+                lineTo(465f, 180f)
+                lineTo(465f, 250f)
+                quadTo(465f, 262.75f, 456.32f, 271.37f)
+                quadTo(447.65f, 280f, 434.82f, 280f)
+                quadTo(422f, 280f, 413.5f, 271.37f)
+                quadTo(405f, 262.75f, 405f, 250f)
+                lineTo(405f, 180f)
+                quadTo(405f, 155.38f, 422.69f, 137.69f)
+                quadTo(440.38f, 120f, 465f, 120f)
+                lineTo(860f, 120f)
+                close()
+                moveTo(732.5f, 920f)
+                quadTo(655f, 920f, 600f, 864.5f)
+                quadTo(545f, 809f, 545f, 733f)
+                quadTo(545f, 654.57f, 599.99f, 599.28f)
+                quadTo(654.98f, 544f, 733f, 544f)
+                quadTo(810f, 544f, 865.5f, 599.28f)
+                quadTo(921f, 654.57f, 921f, 733f)
+                quadTo(921f, 809f, 865.5f, 864.5f)
+                quadTo(810f, 920f, 732.5f, 920f)
+                close()
+                moveTo(718f, 750f)
+                lineTo(718f, 844f)
+                quadTo(718f, 851f, 723.14f, 855.5f)
+                quadTo(728.29f, 860f, 735.14f, 860f)
+                quadTo(742f, 860f, 746.5f, 854.9f)
+                quadTo(751f, 849.8f, 751f, 843f)
+                lineTo(751f, 750f)
+                lineTo(845f, 750f)
+                quadTo(852f, 750f, 856.5f, 744.86f)
+                quadTo(861f, 739.71f, 861f, 732.86f)
+                quadTo(861f, 726f, 856.5f, 721.5f)
+                quadTo(852f, 717f, 845f, 717f)
+                lineTo(751f, 717f)
+                lineTo(751f, 623f)
+                quadTo(751f, 616f, 746.5f, 611.5f)
+                quadTo(742f, 607f, 735.14f, 607f)
+                quadTo(728.29f, 607f, 723.14f, 611.5f)
+                quadTo(718f, 616f, 718f, 623f)
+                lineTo(718f, 717f)
+                lineTo(624f, 717f)
+                quadTo(617f, 717f, 612.5f, 721.5f)
+                quadTo(608f, 726f, 608f, 732.86f)
+                quadTo(608f, 739.71f, 613.1f, 744.86f)
+                quadTo(618.2f, 750f, 625f, 750f)
+                lineTo(718f, 750f)
+                close()
+                moveTo(712f, 337f)
+                lineTo(742f, 337f)
+                quadTo(748f, 337f, 752.5f, 332.5f)
+                quadTo(757f, 328f, 757f, 322f)
+                lineTo(757f, 292f)
+                quadTo(757f, 286f, 752.5f, 281.5f)
+                quadTo(748f, 277f, 742f, 277f)
+                lineTo(712f, 277f)
+                quadTo(706f, 277f, 701.5f, 281.5f)
+                quadTo(697f, 286f, 697f, 292f)
+                lineTo(697f, 322f)
+                quadTo(697f, 328f, 701.5f, 332.5f)
+                quadTo(706f, 337f, 712f, 337f)
+                close()
+            }
+        }.build()
+        return _AddHomeWork!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _AddHomeWork: ImageVector? = null

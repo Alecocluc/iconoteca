@@ -1,0 +1,59 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.TvSignin: ImageVector
+    get() {
+        if (_TvSignin != null) {
+            return _TvSignin!!
+        }
+        _TvSignin = ImageVector.Builder(
+            name = "TvSignin",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(320f, 600f)
+                lineTo(640f, 600f)
+                lineTo(640f, 581f)
+                quadTo(640f, 543f, 594.5f, 518f)
+                quadTo(549f, 493f, 480f, 493f)
+                quadTo(411f, 493f, 365.5f, 518f)
+                quadTo(320f, 543f, 320f, 581f)
+                lineTo(320f, 600f)
+                close()
+                moveTo(531.5f, 404.5f)
+                quadTo(553f, 383f, 553f, 353f)
+                quadTo(553f, 323f, 531.5f, 301.5f)
+                quadTo(510f, 280f, 480f, 280f)
+                quadTo(450f, 280f, 428.5f, 301.5f)
+                quadTo(407f, 323f, 407f, 353f)
+                quadTo(407f, 383f, 428.5f, 404.5f)
+                quadTo(450f, 426f, 480f, 426f)
+                quadTo(510f, 426f, 531.5f, 404.5f)
+                close()
+                moveTo(330f, 840f)
+                lineTo(330f, 760f)
+                lineTo(80f, 760f)
+                lineTo(80f, 120f)
+                lineTo(880f, 120f)
+                lineTo(880f, 760f)
+                lineTo(630f, 760f)
+                lineTo(630f, 840f)
+                lineTo(330f, 840f)
+                close()
+            }
+        }.build()
+        return _TvSignin!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TvSignin: ImageVector? = null

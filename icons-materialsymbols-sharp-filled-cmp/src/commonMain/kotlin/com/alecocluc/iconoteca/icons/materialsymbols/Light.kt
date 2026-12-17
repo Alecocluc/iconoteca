@@ -1,0 +1,56 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Light: ImageVector
+    get() {
+        if (_Light != null) {
+            return _Light!!
+        }
+        _Light = ImageVector.Builder(
+            name = "Light",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(480f, 840f)
+                quadTo(417f, 840f, 373.5f, 796.5f)
+                quadTo(330f, 753f, 330f, 690f)
+                lineTo(125f, 690f)
+                quadTo(123f, 675f, 121.5f, 661f)
+                quadTo(120f, 647f, 120f, 630f)
+                quadTo(120f, 478f, 213.5f, 372f)
+                quadTo(307f, 266f, 450f, 255f)
+                lineTo(450f, 120f)
+                lineTo(510f, 120f)
+                lineTo(510f, 255f)
+                quadTo(653f, 266f, 746.5f, 372f)
+                quadTo(840f, 478f, 840f, 630f)
+                quadTo(840f, 647f, 838.5f, 661f)
+                quadTo(837f, 675f, 835f, 690f)
+                lineTo(630f, 690f)
+                quadTo(630f, 753f, 586.5f, 796.5f)
+                quadTo(543f, 840f, 480f, 840f)
+                close()
+                moveTo(180f, 630f)
+                lineTo(780f, 630f)
+                quadTo(780f, 498f, 692.5f, 406.5f)
+                quadTo(605f, 315f, 480f, 315f)
+                quadTo(355f, 315f, 267.5f, 406.5f)
+                quadTo(180f, 498f, 180f, 630f)
+                close()
+            }
+        }.build()
+        return _Light!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Light: ImageVector? = null

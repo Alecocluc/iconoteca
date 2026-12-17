@@ -1,0 +1,78 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.CalendarAppsScript: ImageVector
+    get() {
+        if (_CalendarAppsScript != null) {
+            return _CalendarAppsScript!!
+        }
+        _CalendarAppsScript = ImageVector.Builder(
+            name = "CalendarAppsScript",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(586f, 880f)
+                quadTo(573f, 880f, 564.5f, 871.5f)
+                quadTo(556f, 863f, 556f, 850f)
+                quadTo(556f, 837f, 564.5f, 828.5f)
+                quadTo(573f, 820f, 586f, 820f)
+                lineTo(731f, 820f)
+                lineTo(613f, 737f)
+                quadTo(603f, 730f, 600.5f, 718f)
+                quadTo(598f, 706f, 605f, 696f)
+                quadTo(612f, 686f, 624f, 683.5f)
+                quadTo(636f, 681f, 646f, 688f)
+                lineTo(765f, 770f)
+                lineTo(715f, 634f)
+                quadTo(710f, 623f, 716f, 612f)
+                quadTo(722f, 601f, 734f, 596f)
+                quadTo(746f, 591f, 757f, 596.5f)
+                quadTo(768f, 602f, 773f, 614f)
+                lineTo(821f, 750f)
+                lineTo(860f, 611f)
+                quadTo(863f, 600f, 873.5f, 593.5f)
+                quadTo(884f, 587f, 895f, 590f)
+                quadTo(907f, 593f, 913.5f, 603f)
+                quadTo(920f, 613f, 917f, 625f)
+                lineTo(849f, 880f)
+                lineTo(586f, 880f)
+                close()
+                moveTo(120f, 800f)
+                lineTo(120f, 140f)
+                lineTo(245f, 140f)
+                lineTo(245f, 80f)
+                lineTo(310f, 80f)
+                lineTo(310f, 140f)
+                lineTo(570f, 140f)
+                lineTo(570f, 80f)
+                lineTo(635f, 80f)
+                lineTo(635f, 140f)
+                lineTo(760f, 140f)
+                lineTo(760f, 502f)
+                quadTo(745f, 500f, 730f, 500f)
+                quadTo(715f, 500f, 700f, 502f)
+                lineTo(700f, 390f)
+                lineTo(180f, 390f)
+                lineTo(180f, 740f)
+                lineTo(500f, 740f)
+                quadTo(500f, 755f, 503f, 770f)
+                quadTo(506f, 785f, 511f, 800f)
+                lineTo(120f, 800f)
+                close()
+            }
+        }.build()
+        return _CalendarAppsScript!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CalendarAppsScript: ImageVector? = null

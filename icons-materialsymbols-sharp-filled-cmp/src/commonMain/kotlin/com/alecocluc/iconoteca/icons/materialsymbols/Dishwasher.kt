@@ -1,0 +1,62 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Dishwasher: ImageVector
+    get() {
+        if (_Dishwasher != null) {
+            return _Dishwasher!!
+        }
+        _Dishwasher = ImageVector.Builder(
+            name = "Dishwasher",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(180f, 400f)
+                lineTo(180f, 780f)
+                lineTo(780f, 780f)
+                lineTo(780f, 400f)
+                lineTo(180f, 400f)
+                close()
+                moveTo(480f, 693f)
+                quadTo(451f, 693f, 430.5f, 672.5f)
+                quadTo(410f, 652f, 410f, 623f)
+                quadTo(410f, 596f, 427.5f, 563.5f)
+                quadTo(445f, 531f, 480f, 483f)
+                quadTo(515f, 531f, 532.5f, 563.5f)
+                quadTo(550f, 596f, 550f, 623f)
+                quadTo(550f, 652f, 529.5f, 672.5f)
+                quadTo(509f, 693f, 480f, 693f)
+                close()
+                moveTo(721f, 281f)
+                quadTo(730f, 272f, 730f, 260f)
+                quadTo(730f, 248f, 721f, 239f)
+                quadTo(712f, 230f, 700f, 230f)
+                quadTo(688f, 230f, 679f, 239f)
+                quadTo(670f, 248f, 670f, 260f)
+                quadTo(670f, 272f, 679f, 281f)
+                quadTo(688f, 290f, 700f, 290f)
+                quadTo(712f, 290f, 721f, 281f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 120f)
+                lineTo(840f, 120f)
+                lineTo(840f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _Dishwasher!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Dishwasher: ImageVector? = null

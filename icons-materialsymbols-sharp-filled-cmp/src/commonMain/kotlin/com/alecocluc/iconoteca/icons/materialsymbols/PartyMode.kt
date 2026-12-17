@@ -1,0 +1,68 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.PartyMode: ImageVector
+    get() {
+        if (_PartyMode != null) {
+            return _PartyMode!!
+        }
+        _PartyMode = ImageVector.Builder(
+            name = "PartyMode",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(80f, 840f)
+                lineTo(80f, 207f)
+                lineTo(287f, 207f)
+                lineTo(360f, 120f)
+                lineTo(600f, 120f)
+                lineTo(673f, 207f)
+                lineTo(880f, 207f)
+                lineTo(880f, 840f)
+                lineTo(80f, 840f)
+                close()
+                moveTo(480f, 694f)
+                quadTo(552f, 694f, 601f, 643.5f)
+                quadTo(650f, 593f, 650f, 520f)
+                quadTo(650f, 515f, 649.5f, 512f)
+                quadTo(649f, 509f, 647f, 504f)
+                lineTo(587f, 504f)
+                quadTo(586f, 509f, 588f, 512f)
+                quadTo(590f, 515f, 590f, 520f)
+                quadTo(590f, 565f, 557f, 599.5f)
+                quadTo(524f, 634f, 480f, 634f)
+                lineTo(351f, 634f)
+                quadTo(369f, 661f, 404.5f, 677.5f)
+                quadTo(440f, 694f, 480f, 694f)
+                close()
+                moveTo(310f, 544f)
+                lineTo(365f, 544f)
+                quadTo(366f, 539f, 368f, 532f)
+                quadTo(370f, 525f, 370f, 520f)
+                quadTo(370f, 476f, 402.5f, 445f)
+                quadTo(435f, 414f, 480f, 414f)
+                lineTo(611f, 414f)
+                quadTo(588f, 387f, 553.5f, 370.5f)
+                quadTo(519f, 354f, 480f, 354f)
+                quadTo(407f, 354f, 358.5f, 401f)
+                quadTo(310f, 448f, 310f, 520f)
+                quadTo(310f, 525f, 310.5f, 532f)
+                quadTo(311f, 539f, 310f, 544f)
+                close()
+            }
+        }.build()
+        return _PartyMode!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PartyMode: ImageVector? = null

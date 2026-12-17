@@ -1,0 +1,79 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.TabletPhoneDesktop20: ImageVector
+    get() {
+        if (_TabletPhoneDesktop20 != null) {
+            return _TabletPhoneDesktop20!!
+        }
+        _TabletPhoneDesktop20 = ImageVector.Builder(
+            name = "TabletPhoneDesktop20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(16.5f, 7f)
+                curveToRelative(0.83f, 0f, 1.5f, 0.67f, 1.5f, 1.5f)
+                verticalLineToRelative(6f)
+                curveToRelative(0f, 0.83f, -0.67f, 1.5f, -1.5f, 1.5f)
+                horizontalLineTo(14f)
+                verticalLineToRelative(1f)
+                horizontalLineToRelative(0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, 1f)
+                horizontalLineToRelative(-5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, true, 0f, -1f)
+                horizontalLineToRelative(0.5f)
+                verticalLineToRelative(-1f)
+                horizontalLineTo(9f)
+                verticalLineToRelative(-4f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                horizontalLineTo(6f)
+                verticalLineTo(8.5f)
+                curveTo(6f, 7.67f, 6.67f, 7f, 7.5f, 7f)
+                horizontalLineToRelative(9f)
+                close()
+                moveTo(7f, 11f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, 1f)
+                verticalLineToRelative(4f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineTo(5f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, -1f)
+                verticalLineToRelative(-4f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, -1f)
+                horizontalLineToRelative(2f)
+                close()
+                moveToRelative(4f, 6f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(-1f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(1f)
+                close()
+                moveToRelative(2f, -14f)
+                arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
+                verticalLineToRelative(1f)
+                horizontalLineTo(7.5f)
+                arcTo(2.5f, 2.5f, 0f, false, false, 5f, 8.5f)
+                verticalLineTo(10f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(0.73f)
+                arcTo(2f, 2f, 0f, false, true, 2f, 11f)
+                verticalLineTo(5f)
+                curveToRelative(0f, -1.1f, 0.9f, -2f, 2f, -2f)
+                horizontalLineToRelative(9f)
+                close()
+            }
+        }.build()
+        return _TabletPhoneDesktop20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TabletPhoneDesktop20: ImageVector? = null

@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.ThumbUp: ImageVector
+    get() {
+        if (_ThumbUp != null) {
+            return _ThumbUp!!
+        }
+        _ThumbUp = ImageVector.Builder(
+            name = "ThumbUp",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(272f, 840f)
+                lineTo(272f, 328f)
+                lineTo(550f, 40f)
+                lineTo(608f, 86f)
+                lineTo(556f, 328f)
+                lineTo(915f, 328f)
+                lineTo(915f, 499f)
+                lineTo(767f, 840f)
+                lineTo(272f, 840f)
+                close()
+                moveTo(332f, 780f)
+                lineTo(729f, 780f)
+                lineTo(855f, 481f)
+                lineTo(855f, 388f)
+                lineTo(482f, 388f)
+                lineTo(535f, 139f)
+                lineTo(332f, 353f)
+                lineTo(332f, 780f)
+                close()
+                moveTo(332f, 353f)
+                lineTo(332f, 780f)
+                lineTo(332f, 353f)
+                close()
+                moveTo(79f, 840f)
+                lineTo(79f, 328f)
+                lineTo(272f, 328f)
+                lineTo(272f, 388f)
+                lineTo(139f, 388f)
+                lineTo(139f, 780f)
+                lineTo(272f, 780f)
+                lineTo(272f, 840f)
+                lineTo(79f, 840f)
+                close()
+            }
+        }.build()
+        return _ThumbUp!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ThumbUp: ImageVector? = null

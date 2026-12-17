@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M4.5,6.75c0,-1.8,1.46,-3.25,3.25,-3.25h12a5.75,5.75,0,0,1,5.75,5.75v7c0,1.8,-1.46,3.25,-3.25,3.25H9A4.5,4.5,0,0,1,4.5,15V6.75Z"
+        android:fillColor="#FFCD3E1D" />
+    <path
+        android:pathData="M6.69,25.87c.18,.09,.37,.13,.56,.13h.01c.26,0,.52,-.08,.74,-.25L13.04,22h6.71A3.26,3.26,0,0,0,23,18.75v-9.5A3.26,3.26,0,0,0,19.75,6H5.25A3.26,3.26,0,0,0,2,9.25v9.5A3.26,3.26,0,0,0,5.25,22H6v2.75c0,.48,.26,.91,.69,1.12Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="-2.846"
+                android:centerY="-0.1547"
+                android:gradientRadius="37.7779"
+                android:tileMode="clamp">
+                <item android:offset="0" android:color="#FFFAB500" />
+                <item android:offset="0.54" android:color="#FFFE8401" />
+                <item android:offset="1" android:color="#FFFB5937" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

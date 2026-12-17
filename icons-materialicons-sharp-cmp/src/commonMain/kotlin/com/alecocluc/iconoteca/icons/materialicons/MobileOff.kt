@@ -1,0 +1,53 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.MobileOff: ImageVector
+    get() {
+        if (_MobileOff != null) {
+            return _MobileOff!!
+        }
+        _MobileOff = ImageVector.Builder(
+            name = "MobileOff",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(17f, 5f)
+                verticalLineToRelative(8.61f)
+                lineToRelative(2f, 2f)
+                verticalLineTo(1f)
+                horizontalLineTo(5f)
+                verticalLineToRelative(0.61f)
+                lineTo(8.39f, 5f)
+                close()
+                moveTo(2.9f, 2.35f)
+                lineTo(1.49f, 3.76f)
+                lineTo(5f, 7.27f)
+                verticalLineTo(23f)
+                horizontalLineToRelative(14f)
+                verticalLineToRelative(-1.73f)
+                lineToRelative(1.7f, 1.7f)
+                lineToRelative(1.41f, -1.41f)
+                lineTo(2.9f, 2.35f)
+                close()
+                moveTo(7f, 19f)
+                verticalLineTo(9.27f)
+                lineTo(16.73f, 19f)
+                horizontalLineTo(7f)
+                close()
+            }
+        }.build()
+        return _MobileOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MobileOff: ImageVector? = null

@@ -1,0 +1,61 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.MicOff: ImageVector
+    get() {
+        if (_MicOff != null) {
+            return _MicOff!!
+        }
+        _MicOff = ImageVector.Builder(
+            name = "MicOff",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(15f, 10.6f)
+                verticalLineTo(5f)
+                curveToRelative(0f, -1.66f, -1.34f, -3f, -3f, -3f)
+                curveToRelative(-1.54f, 0f, -2.79f, 1.16f, -2.96f, 2.65f)
+                lineTo(15f, 10.6f)
+                close()
+                moveToRelative(4f, 0.4f)
+                horizontalLineToRelative(-1.7f)
+                curveToRelative(0f, 0.58f, -0.1f, 1.13f, -0.27f, 1.64f)
+                lineToRelative(1.27f, 1.27f)
+                curveToRelative(0.44f, -0.88f, 0.7f, -1.87f, 0.7f, -2.91f)
+                close()
+                moveTo(4.41f, 2.86f)
+                lineTo(3f, 4.27f)
+                lineToRelative(6f, 6f)
+                verticalLineTo(11f)
+                curveToRelative(0f, 1.66f, 1.34f, 3f, 3f, 3f)
+                curveToRelative(0.23f, 0f, 0.44f, -0.03f, 0.65f, -0.08f)
+                lineToRelative(1.66f, 1.66f)
+                curveToRelative(-0.71f, 0.33f, -1.5f, 0.52f, -2.31f, 0.52f)
+                curveToRelative(-2.76f, 0f, -5.3f, -2.1f, -5.3f, -5.1f)
+                horizontalLineTo(5f)
+                curveToRelative(0f, 3.41f, 2.72f, 6.23f, 6f, 6.72f)
+                verticalLineTo(21f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(-3.28f)
+                arcToRelative(7.13f, 7.13f, 0f, false, false, 2.55f, -0.9f)
+                lineToRelative(4.2f, 4.2f)
+                lineToRelative(1.41f, -1.41f)
+                lineTo(4.41f, 2.86f)
+                close()
+            }
+        }.build()
+        return _MicOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MicOff: ImageVector? = null

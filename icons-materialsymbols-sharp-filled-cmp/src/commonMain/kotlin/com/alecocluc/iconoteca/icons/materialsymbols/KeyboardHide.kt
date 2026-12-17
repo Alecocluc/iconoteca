@@ -1,0 +1,107 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.KeyboardHide: ImageVector
+    get() {
+        if (_KeyboardHide != null) {
+            return _KeyboardHide!!
+        }
+        _KeyboardHide = ImageVector.Builder(
+            name = "KeyboardHide",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(480f, 920f)
+                lineTo(333f, 772f)
+                lineTo(628f, 772f)
+                lineTo(480f, 920f)
+                close()
+                moveTo(80f, 680f)
+                lineTo(80f, 120f)
+                lineTo(880f, 120f)
+                lineTo(880f, 680f)
+                lineTo(80f, 680f)
+                close()
+                moveTo(324f, 555f)
+                lineTo(637f, 555f)
+                lineTo(637f, 495f)
+                lineTo(324f, 495f)
+                lineTo(324f, 555f)
+                close()
+                moveTo(197f, 430f)
+                lineTo(257f, 430f)
+                lineTo(257f, 370f)
+                lineTo(197f, 370f)
+                lineTo(197f, 430f)
+                close()
+                moveTo(324f, 430f)
+                lineTo(384f, 430f)
+                lineTo(384f, 370f)
+                lineTo(324f, 370f)
+                lineTo(324f, 430f)
+                close()
+                moveTo(450f, 430f)
+                lineTo(510f, 430f)
+                lineTo(510f, 370f)
+                lineTo(450f, 370f)
+                lineTo(450f, 430f)
+                close()
+                moveTo(577f, 430f)
+                lineTo(637f, 430f)
+                lineTo(637f, 370f)
+                lineTo(577f, 370f)
+                lineTo(577f, 430f)
+                close()
+                moveTo(703f, 430f)
+                lineTo(763f, 430f)
+                lineTo(763f, 370f)
+                lineTo(703f, 370f)
+                lineTo(703f, 430f)
+                close()
+                moveTo(197f, 305f)
+                lineTo(257f, 305f)
+                lineTo(257f, 245f)
+                lineTo(197f, 245f)
+                lineTo(197f, 305f)
+                close()
+                moveTo(324f, 305f)
+                lineTo(384f, 305f)
+                lineTo(384f, 245f)
+                lineTo(324f, 245f)
+                lineTo(324f, 305f)
+                close()
+                moveTo(450f, 305f)
+                lineTo(510f, 305f)
+                lineTo(510f, 245f)
+                lineTo(450f, 245f)
+                lineTo(450f, 305f)
+                close()
+                moveTo(577f, 305f)
+                lineTo(637f, 305f)
+                lineTo(637f, 245f)
+                lineTo(577f, 245f)
+                lineTo(577f, 305f)
+                close()
+                moveTo(703f, 305f)
+                lineTo(763f, 305f)
+                lineTo(763f, 245f)
+                lineTo(703f, 245f)
+                lineTo(703f, 305f)
+                close()
+            }
+        }.build()
+        return _KeyboardHide!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _KeyboardHide: ImageVector? = null

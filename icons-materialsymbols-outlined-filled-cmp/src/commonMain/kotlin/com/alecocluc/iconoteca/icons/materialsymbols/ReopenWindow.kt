@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.ReopenWindow: ImageVector
+    get() {
+        if (_ReopenWindow != null) {
+            return _ReopenWindow!!
+        }
+        _ReopenWindow = ImageVector.Builder(
+            name = "ReopenWindow",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(140f, 800f)
+                quadTo(116f, 800f, 98f, 782f)
+                quadTo(80f, 764f, 80f, 740f)
+                lineTo(80f, 220f)
+                quadTo(80f, 196f, 98f, 178f)
+                quadTo(116f, 160f, 140f, 160f)
+                lineTo(820f, 160f)
+                quadTo(844f, 160f, 862f, 178f)
+                quadTo(880f, 196f, 880f, 220f)
+                lineTo(880f, 520f)
+                lineTo(820f, 520f)
+                lineTo(820f, 304f)
+                lineTo(140f, 304f)
+                lineTo(140f, 740f)
+                lineTo(480f, 740f)
+                lineTo(480f, 800f)
+                lineTo(140f, 800f)
+                close()
+                moveTo(760f, 960f)
+                quadTo(687f, 960f, 632.5f, 914.5f)
+                quadTo(578f, 869f, 564f, 800f)
+                lineTo(626f, 800f)
+                quadTo(639f, 844f, 675.5f, 872f)
+                quadTo(712f, 900f, 760f, 900f)
+                quadTo(818f, 900f, 859f, 859f)
+                quadTo(900f, 818f, 900f, 760f)
+                quadTo(900f, 702f, 859f, 661f)
+                quadTo(818f, 620f, 760f, 620f)
+                quadTo(731f, 620f, 706f, 630.5f)
+                quadTo(681f, 641f, 662f, 660f)
+                lineTo(720f, 660f)
+                lineTo(720f, 720f)
+                lineTo(560f, 720f)
+                lineTo(560f, 560f)
+                lineTo(620f, 560f)
+                lineTo(620f, 617f)
+                quadTo(647f, 591f, 683f, 575.5f)
+                quadTo(719f, 560f, 760f, 560f)
+                quadTo(843f, 560f, 901.5f, 618.5f)
+                quadTo(960f, 677f, 960f, 760f)
+                quadTo(960f, 843f, 901.5f, 901.5f)
+                quadTo(843f, 960f, 760f, 960f)
+                close()
+            }
+        }.build()
+        return _ReopenWindow!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ReopenWindow: ImageVector? = null

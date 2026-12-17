@@ -1,0 +1,66 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Fill.TidalLogo: ImageVector
+    get() {
+        if (_TidalLogo != null) {
+            return _TidalLogo!!
+        }
+        _TidalLogo = ImageVector.Builder(
+            name = "TidalLogo",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(253.66f, 101.66f)
+                lineToRelative(-36f, 36f)
+                arcToRelative(8f, 8f, 0f, false, true, -11.32f, 0f)
+                lineToRelative(-36f, -36f)
+                lineToRelative(-0.34f, -0.38f)
+                lineToRelative(-0.34f, 0.38f)
+                lineTo(135.31f, 136f)
+                lineToRelative(34.35f, 34.34f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, 11.32f)
+                lineToRelative(-36f, 36f)
+                arcToRelative(8f, 8f, 0f, false, true, -11.32f, 0f)
+                lineToRelative(-36f, -36f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, -11.32f)
+                lineTo(120.69f, 136f)
+                lineTo(86.34f, 101.66f)
+                lineToRelative(-0.34f, -0.38f)
+                lineToRelative(-0.34f, 0.38f)
+                lineToRelative(-36f, 36f)
+                arcToRelative(8f, 8f, 0f, false, true, -11.32f, 0f)
+                lineToRelative(-36f, -36f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, -11.32f)
+                lineToRelative(36f, -36f)
+                arcToRelative(8f, 8f, 0f, false, true, 11.32f, 0f)
+                lineToRelative(36f, 36f)
+                lineToRelative(0.34f, 0.38f)
+                lineToRelative(0.34f, -0.38f)
+                lineToRelative(36f, -36f)
+                arcToRelative(8f, 8f, 0f, false, true, 11.32f, 0f)
+                lineToRelative(36f, 36f)
+                lineToRelative(0.34f, 0.38f)
+                lineToRelative(0.34f, -0.38f)
+                lineToRelative(36f, -36f)
+                arcToRelative(8f, 8f, 0f, false, true, 11.32f, 0f)
+                lineToRelative(36f, 36f)
+                arcTo(8f, 8f, 0f, false, true, 253.66f, 101.66f)
+                close()
+            }
+        }.build()
+        return _TidalLogo!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _TidalLogo: ImageVector? = null

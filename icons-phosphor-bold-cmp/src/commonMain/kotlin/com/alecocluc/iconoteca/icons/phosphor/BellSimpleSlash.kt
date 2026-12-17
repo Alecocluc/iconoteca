@@ -1,0 +1,63 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Bold.BellSimpleSlash: ImageVector
+    get() {
+        if (_BellSimpleSlash != null) {
+            return _BellSimpleSlash!!
+        }
+        _BellSimpleSlash = ImageVector.Builder(
+            name = "BellSimpleSlash",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(216.88f, 207.93f)
+                lineToRelative(-160f, -176f)
+                arcTo(12f, 12f, 0f, true, false, 39.12f, 48.07f)
+                lineToRelative(14.8f, 16.29f)
+                arcTo(83.58f, 83.58f, 0f, false, false, 44f, 104f)
+                curveToRelative(0f, 25.58f, -4.59f, 47f, -13.27f, 61.93f)
+                arcTo(20.08f, 20.08f, 0f, false, false, 30.68f, 186f)
+                arcTo(19.75f, 19.75f, 0f, false, false, 48f, 196f)
+                horizontalLineTo(173.6f)
+                lineToRelative(25.52f, 28.07f)
+                arcToRelative(12f, 12f, 0f, false, false, 17.76f, -16.14f)
+                close()
+                moveTo(54.68f, 172f)
+                curveTo(63.52f, 154f, 68f, 131.14f, 68f, 104f)
+                arcToRelative(59.84f, 59.84f, 0f, false, true, 3.52f, -20.29f)
+                lineTo(151.78f, 172f)
+                close()
+                moveTo(172f, 224f)
+                arcToRelative(12f, 12f, 0f, false, true, -12f, 12f)
+                horizontalLineTo(96f)
+                arcToRelative(12f, 12f, 0f, false, true, 0f, -24f)
+                horizontalLineToRelative(64f)
+                arcTo(12f, 12f, 0f, false, true, 172f, 224f)
+                close()
+                moveTo(88.89f, 42.35f)
+                arcToRelative(12f, 12f, 0f, false, true, 6.37f, -15.73f)
+                arcTo(84f, 84f, 0f, false, true, 212f, 104f)
+                curveToRelative(0f, 18.68f, 2.38f, 34.93f, 7.07f, 48.28f)
+                arcToRelative(12f, 12f, 0f, true, true, -22.64f, 8f)
+                curveTo(190.83f, 144.32f, 188f, 125.4f, 188f, 104f)
+                arcToRelative(60f, 60f, 0f, false, false, -83.38f, -55.28f)
+                arcTo(12f, 12f, 0f, false, true, 88.89f, 42.35f)
+                close()
+            }
+        }.build()
+        return _BellSimpleSlash!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BellSimpleSlash: ImageVector? = null

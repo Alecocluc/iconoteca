@@ -1,0 +1,94 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PeopleToolbox20: ImageVector
+    get() {
+        if (_PeopleToolbox20 != null) {
+            return _PeopleToolbox20!!
+        }
+        _PeopleToolbox20 = ImageVector.Builder(
+            name = "PeopleToolbox20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(10f, 5.75f)
+                arcToRelative(3.25f, 3.25f, 0f, true, true, -6.5f, 0f)
+                arcToRelative(3.25f, 3.25f, 0f, false, true, 6.5f, 0f)
+                close()
+                moveTo(14.5f, 9f)
+                arcToRelative(2.5f, 2.5f, 0f, true, false, 0f, -5f)
+                arcToRelative(2.5f, 2.5f, 0f, false, false, 0f, 5f)
+                close()
+                moveToRelative(-3.26f, 1.43f)
+                curveToRelative(-0.1f, 0.2f, -0.16f, 0.4f, -0.2f, 0.61f)
+                arcTo(2.5f, 2.5f, 0f, false, false, 9f, 13.5f)
+                verticalLineToRelative(2.2f)
+                curveToRelative(-0.62f, 0.18f, -1.36f, 0.3f, -2.25f, 0.3f)
+                curveToRelative(-5.25f, 0f, -5.25f, -4f, -5.25f, -4f)
+                curveToRelative(0f, -1.1f, 0.9f, -2f, 2f, -2f)
+                horizontalLineTo(10f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.24f, 0.43f)
+                close()
+                moveTo(12f, 12f)
+                verticalLineToRelative(-0.5f)
+                curveToRelative(0f, -0.83f, 0.67f, -1.5f, 1.5f, -1.5f)
+                horizontalLineToRelative(2f)
+                curveToRelative(0.83f, 0f, 1.5f, 0.67f, 1.5f, 1.5f)
+                verticalLineToRelative(0.5f)
+                horizontalLineToRelative(0.5f)
+                curveToRelative(0.83f, 0f, 1.5f, 0.67f, 1.5f, 1.5f)
+                verticalLineTo(15f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -1f, 0f)
+                verticalLineToRelative(0.5f)
+                horizontalLineToRelative(-3f)
+                verticalLineToRelative(-0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -1f, 0f)
+                verticalLineToRelative(0.5f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-1.5f)
+                curveToRelative(0f, -0.83f, 0.67f, -1.5f, 1.5f, -1.5f)
+                horizontalLineToRelative(0.5f)
+                close()
+                moveToRelative(1f, -0.5f)
+                verticalLineToRelative(0.5f)
+                horizontalLineToRelative(3f)
+                verticalLineToRelative(-0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.5f, -0.5f)
+                horizontalLineToRelative(-2f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, -0.5f, 0.5f)
+                close()
+                moveToRelative(4f, 4.5f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(1.5f)
+                curveToRelative(0f, 0.83f, -0.67f, 1.5f, -1.5f, 1.5f)
+                horizontalLineToRelative(-6f)
+                arcToRelative(1.5f, 1.5f, 0f, false, true, -1.5f, -1.5f)
+                verticalLineTo(16f)
+                horizontalLineToRelative(2f)
+                verticalLineToRelative(0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 1f, 0f)
+                verticalLineTo(16f)
+                horizontalLineToRelative(3f)
+                verticalLineToRelative(0.5f)
+                arcToRelative(0.5f, 0.5f, 0f, false, false, 1f, 0f)
+                verticalLineTo(16f)
+                close()
+            }
+        }.build()
+        return _PeopleToolbox20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PeopleToolbox20: ImageVector? = null

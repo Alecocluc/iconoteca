@@ -1,0 +1,52 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.Toll: ImageVector
+    get() {
+        if (_Toll != null) {
+            return _Toll!!
+        }
+        _Toll = ImageVector.Builder(
+            name = "Toll",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(373f, 707f)
+                quadTo(280f, 614f, 280f, 480f)
+                quadTo(280f, 346f, 373f, 253f)
+                quadTo(466f, 160f, 600f, 160f)
+                quadTo(734f, 160f, 827f, 253f)
+                quadTo(920f, 346f, 920f, 480f)
+                quadTo(920f, 614f, 827f, 707f)
+                quadTo(734f, 800f, 600f, 800f)
+                quadTo(466f, 800f, 373f, 707f)
+                close()
+                moveTo(294f, 788f)
+                quadTo(181f, 774f, 110.5f, 684.5f)
+                quadTo(40f, 595f, 40f, 480f)
+                quadTo(40f, 365f, 110.5f, 275.5f)
+                quadTo(181f, 186f, 294f, 172f)
+                lineTo(294f, 230f)
+                quadTo(206f, 246f, 153f, 317.5f)
+                quadTo(100f, 389f, 100f, 480f)
+                quadTo(100f, 571f, 153f, 642.5f)
+                quadTo(206f, 714f, 294f, 730f)
+                lineTo(294f, 788f)
+                close()
+            }
+        }.build()
+        return _Toll!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Toll: ImageVector? = null

@@ -1,0 +1,51 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.FlashlightOn: ImageVector
+    get() {
+        if (_FlashlightOn != null) {
+            return _FlashlightOn!!
+        }
+        _FlashlightOn = ImageVector.Builder(
+            name = "FlashlightOn",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(6f, 2f)
+                horizontalLineToRelative(12f)
+                verticalLineToRelative(3f)
+                horizontalLineTo(6f)
+                close()
+                moveToRelative(0f, 5f)
+                verticalLineToRelative(1f)
+                lineToRelative(2f, 3f)
+                verticalLineToRelative(11f)
+                horizontalLineToRelative(8f)
+                verticalLineTo(11f)
+                lineToRelative(2f, -3f)
+                verticalLineTo(7f)
+                horizontalLineTo(6f)
+                close()
+                moveToRelative(6f, 8.5f)
+                curveToRelative(-0.83f, 0f, -1.5f, -0.67f, -1.5f, -1.5f)
+                reflectiveCurveToRelative(0.67f, -1.5f, 1.5f, -1.5f)
+                reflectiveCurveToRelative(1.5f, 0.67f, 1.5f, 1.5f)
+                reflectiveCurveToRelative(-0.67f, 1.5f, -1.5f, 1.5f)
+                close()
+            }
+        }.build()
+        return _FlashlightOn!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _FlashlightOn: ImageVector? = null

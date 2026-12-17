@@ -1,0 +1,61 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.RecentActors: ImageVector
+    get() {
+        if (_RecentActors != null) {
+            return _RecentActors!!
+        }
+        _RecentActors = ImageVector.Builder(
+            name = "RecentActors",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(21f, 5f)
+                verticalLineToRelative(14f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(5f)
+                horizontalLineToRelative(-2f)
+                close()
+                moveToRelative(-4f, 14f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(5f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(14f)
+                close()
+                moveTo(15f, 5f)
+                horizontalLineTo(1f)
+                verticalLineToRelative(14f)
+                horizontalLineToRelative(14f)
+                verticalLineTo(5f)
+                close()
+                moveTo(8f, 7.75f)
+                curveToRelative(1.24f, 0f, 2.25f, 1.01f, 2.25f, 2.25f)
+                reflectiveCurveTo(9.24f, 12.25f, 8f, 12.25f)
+                reflectiveCurveTo(5.75f, 11.24f, 5.75f, 10f)
+                reflectiveCurveTo(6.76f, 7.75f, 8f, 7.75f)
+                close()
+                moveTo(12.5f, 17f)
+                horizontalLineToRelative(-9f)
+                verticalLineToRelative(-0.75f)
+                curveToRelative(0f, -1.5f, 3f, -2.25f, 4.5f, -2.25f)
+                reflectiveCurveToRelative(4.5f, 0.75f, 4.5f, 2.25f)
+                verticalLineTo(17f)
+                close()
+            }
+        }.build()
+        return _RecentActors!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _RecentActors: ImageVector? = null

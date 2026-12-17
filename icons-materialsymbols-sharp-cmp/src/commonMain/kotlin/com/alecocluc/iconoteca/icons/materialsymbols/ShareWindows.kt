@@ -1,0 +1,53 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Sharp.ShareWindows: ImageVector
+    get() {
+        if (_ShareWindows != null) {
+            return _ShareWindows!!
+        }
+        _ShareWindows = ImageVector.Builder(
+            name = "ShareWindows",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(300f, 590f)
+                lineTo(300f, 290f)
+                lineTo(710f, 290f)
+                lineTo(597f, 177f)
+                lineTo(640f, 135f)
+                lineTo(825f, 320f)
+                lineTo(640f, 506f)
+                lineTo(597f, 464f)
+                lineTo(710f, 350f)
+                lineTo(360f, 350f)
+                lineTo(360f, 590f)
+                lineTo(300f, 590f)
+                close()
+                moveTo(120f, 840f)
+                lineTo(120f, 140f)
+                lineTo(180f, 140f)
+                lineTo(180f, 780f)
+                lineTo(700f, 780f)
+                lineTo(700f, 590f)
+                lineTo(760f, 590f)
+                lineTo(760f, 840f)
+                lineTo(120f, 840f)
+                close()
+            }
+        }.build()
+        return _ShareWindows!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ShareWindows: ImageVector? = null

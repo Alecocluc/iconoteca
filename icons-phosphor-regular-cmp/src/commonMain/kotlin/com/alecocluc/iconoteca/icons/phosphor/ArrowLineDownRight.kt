@@ -1,0 +1,50 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.ArrowLineDownRight: ImageVector
+    get() {
+        if (_ArrowLineDownRight != null) {
+            return _ArrowLineDownRight!!
+        }
+        _ArrowLineDownRight = ImageVector.Builder(
+            name = "ArrowLineDownRight",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(224f, 40f)
+                arcToRelative(8f, 8f, 0f, false, true, -8f, 8f)
+                horizontalLineTo(40f)
+                arcToRelative(8f, 8f, 0f, false, true, 0f, -16f)
+                horizontalLineTo(216f)
+                arcTo(8f, 8f, 0f, false, true, 224f, 40f)
+                close()
+                moveTo(192f, 96f)
+                arcToRelative(8f, 8f, 0f, false, false, -8f, 8f)
+                verticalLineToRelative(76.69f)
+                lineTo(85.66f, 82.34f)
+                arcTo(8f, 8f, 0f, false, false, 74.34f, 93.66f)
+                lineTo(172.69f, 192f)
+                horizontalLineTo(96f)
+                arcToRelative(8f, 8f, 0f, false, false, 0f, 16f)
+                horizontalLineToRelative(96f)
+                arcToRelative(8f, 8f, 0f, false, false, 8f, -8f)
+                verticalLineTo(104f)
+                arcTo(8f, 8f, 0f, false, false, 192f, 96f)
+                close()
+            }
+        }.build()
+        return _ArrowLineDownRight!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _ArrowLineDownRight: ImageVector? = null

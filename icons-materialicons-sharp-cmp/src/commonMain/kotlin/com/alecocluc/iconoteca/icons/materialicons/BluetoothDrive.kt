@@ -1,0 +1,89 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.BluetoothDrive: ImageVector
+    get() {
+        if (_BluetoothDrive != null) {
+            return _BluetoothDrive!!
+        }
+        _BluetoothDrive = ImageVector.Builder(
+            name = "BluetoothDrive",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(15f, 10f)
+                horizontalLineTo(4.81f)
+                lineToRelative(1.04f, -3f)
+                horizontalLineTo(15f)
+                verticalLineTo(5f)
+                horizontalLineTo(4.43f)
+                lineTo(2f, 12f)
+                verticalLineToRelative(9f)
+                horizontalLineToRelative(3f)
+                verticalLineToRelative(-2f)
+                horizontalLineToRelative(12f)
+                verticalLineToRelative(2f)
+                horizontalLineToRelative(3f)
+                verticalLineToRelative(-9f)
+                horizontalLineToRelative(-3f)
+                curveToRelative(-1.1f, 0f, -2f, -0.9f, -2f, -2f)
+                close()
+                moveToRelative(-8.5f, 6f)
+                curveToRelative(-0.83f, 0f, -1.5f, -0.67f, -1.5f, -1.5f)
+                reflectiveCurveTo(5.67f, 13f, 6.5f, 13f)
+                reflectiveCurveToRelative(1.5f, 0.67f, 1.5f, 1.5f)
+                reflectiveCurveTo(7.33f, 16f, 6.5f, 16f)
+                close()
+                moveToRelative(9f, 0f)
+                curveToRelative(-0.83f, 0f, -1.5f, -0.67f, -1.5f, -1.5f)
+                reflectiveCurveToRelative(0.67f, -1.5f, 1.5f, -1.5f)
+                reflectiveCurveToRelative(1.5f, 0.67f, 1.5f, 1.5f)
+                reflectiveCurveToRelative(-0.67f, 1.5f, -1.5f, 1.5f)
+                close()
+            }
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(22f, 3.85f)
+                lineTo(19.15f, 1f)
+                horizontalLineToRelative(-0.5f)
+                verticalLineToRelative(3.79f)
+                lineToRelative(-2.3f, -2.29f)
+                lineToRelative(-0.7f, 0.7f)
+                lineTo(18.44f, 6f)
+                lineToRelative(-2.79f, 2.79f)
+                lineToRelative(0.7f, 0.71f)
+                lineToRelative(2.3f, -2.3f)
+                verticalLineTo(11f)
+                horizontalLineToRelative(0.5f)
+                lineTo(22f, 8.14f)
+                lineTo(19.85f, 6f)
+                lineTo(22f, 3.85f)
+                close()
+                moveToRelative(-2.35f, -0.94f)
+                lineToRelative(0.94f, 0.94f)
+                lineToRelative(-0.94f, 0.94f)
+                verticalLineTo(2.91f)
+                close()
+                moveToRelative(0.94f, 5.23f)
+                lineToRelative(-0.94f, 0.94f)
+                verticalLineTo(7.2f)
+                lineToRelative(0.94f, 0.94f)
+                close()
+            }
+        }.build()
+        return _BluetoothDrive!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _BluetoothDrive: ImageVector? = null

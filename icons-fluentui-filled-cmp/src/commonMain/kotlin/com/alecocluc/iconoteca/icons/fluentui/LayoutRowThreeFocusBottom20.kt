@@ -1,0 +1,54 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.LayoutRowThreeFocusBottom20: ImageVector
+    get() {
+        if (_LayoutRowThreeFocusBottom20 != null) {
+            return _LayoutRowThreeFocusBottom20!!
+        }
+        _LayoutRowThreeFocusBottom20 = ImageVector.Builder(
+            name = "LayoutRowThreeFocusBottom20",
+            defaultWidth = 20.dp,
+            defaultHeight = 20.dp,
+            viewportWidth = 20f,
+            viewportHeight = 20f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(6f, 17f)
+                arcToRelative(3f, 3f, 0f, false, true, -3f, -3f)
+                verticalLineTo(6f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                horizontalLineToRelative(8f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, 3f)
+                verticalLineToRelative(8f)
+                arcToRelative(3f, 3f, 0f, false, true, -3f, 3f)
+                horizontalLineTo(6f)
+                close()
+                moveToRelative(10f, -9f)
+                horizontalLineTo(4f)
+                verticalLineToRelative(4f)
+                horizontalLineToRelative(12f)
+                verticalLineTo(8f)
+                close()
+                moveToRelative(0f, -1f)
+                verticalLineTo(6f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                horizontalLineTo(6f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
+                verticalLineToRelative(1f)
+                horizontalLineToRelative(12f)
+                close()
+            }
+        }.build()
+        return _LayoutRowThreeFocusBottom20!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _LayoutRowThreeFocusBottom20: ImageVector? = null

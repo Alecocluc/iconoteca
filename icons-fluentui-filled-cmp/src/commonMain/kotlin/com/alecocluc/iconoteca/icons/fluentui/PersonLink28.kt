@@ -1,0 +1,71 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.PersonLink28: ImageVector
+    get() {
+        if (_PersonLink28 != null) {
+            return _PersonLink28!!
+        }
+        _PersonLink28 = ImageVector.Builder(
+            name = "PersonLink28",
+            defaultWidth = 28.dp,
+            defaultHeight = 28.dp,
+            viewportWidth = 28f,
+            viewportHeight = 28f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(20f, 16f)
+                arcToRelative(3f, 3f, 0f, false, true, 2.96f, 2.5f)
+                horizontalLineToRelative(-5.21f)
+                arcToRelative(4.75f, 4.75f, 0f, false, false, -3.89f, 7.48f)
+                lineTo(13f, 26f)
+                curveToRelative(-5.79f, 0f, -10f, -2.57f, -10f, -6.29f)
+                verticalLineTo(19f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                horizontalLineToRelative(14f)
+                close()
+                moveTo(13f, 2f)
+                arcToRelative(6f, 6f, 0f, true, true, 0f, 12f)
+                arcToRelative(6f, 6f, 0f, false, true, 0f, -12f)
+                close()
+                moveToRelative(4.75f, 19f)
+                arcToRelative(2.25f, 2.25f, 0f, false, false, 0f, 4.5f)
+                horizontalLineToRelative(0.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, 1.5f)
+                horizontalLineToRelative(-0.5f)
+                arcToRelative(3.75f, 3.75f, 0f, true, true, 0f, -7.5f)
+                horizontalLineToRelative(0.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, 1.5f)
+                horizontalLineToRelative(-0.5f)
+                close()
+                moveTo(17f, 23.25f)
+                curveToRelative(0f, -0.41f, 0.34f, -0.75f, 0.75f, -0.75f)
+                horizontalLineToRelative(5.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, 1.5f)
+                horizontalLineToRelative(-5.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, -0.75f, -0.75f)
+                close()
+                moveToRelative(6.25f, 2.25f)
+                arcToRelative(2.25f, 2.25f, 0f, false, false, 0f, -4.5f)
+                horizontalLineToRelative(-0.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, -1.5f)
+                horizontalLineToRelative(0.5f)
+                arcToRelative(3.75f, 3.75f, 0f, true, true, 0f, 7.5f)
+                horizontalLineToRelative(-0.5f)
+                arcToRelative(0.75f, 0.75f, 0f, false, true, 0f, -1.5f)
+                horizontalLineToRelative(0.5f)
+                close()
+            }
+        }.build()
+        return _PersonLink28!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _PersonLink28: ImageVector? = null

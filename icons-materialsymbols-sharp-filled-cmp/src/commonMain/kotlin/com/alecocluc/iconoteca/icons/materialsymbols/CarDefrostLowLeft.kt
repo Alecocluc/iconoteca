@@ -1,0 +1,116 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.SharpFilled.CarDefrostLowLeft: ImageVector
+    get() {
+        if (_CarDefrostLowLeft != null) {
+            return _CarDefrostLowLeft!!
+        }
+        _CarDefrostLowLeft = ImageVector.Builder(
+            name = "CarDefrostLowLeft",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(538f, 920f)
+                lineTo(419f, 718f)
+                lineTo(95f, 718f)
+                lineTo(40f, 432f)
+                quadTo(31f, 389f, 59f, 355f)
+                quadTo(87f, 321f, 131f, 321f)
+                quadTo(163f, 321f, 188.5f, 341.5f)
+                quadTo(214f, 362f, 223f, 394f)
+                lineTo(285f, 617f)
+                lineTo(430f, 617f)
+                lineTo(590f, 890f)
+                lineTo(538f, 920f)
+                close()
+                moveTo(691f, 744f)
+                lineTo(500f, 554f)
+                lineTo(542f, 512f)
+                lineTo(661f, 628f)
+                lineTo(661f, 360f)
+                lineTo(721f, 360f)
+                lineTo(721f, 629f)
+                lineTo(838f, 512f)
+                lineTo(880f, 554f)
+                lineTo(691f, 744f)
+                close()
+                moveTo(111f, 262f)
+                quadTo(82f, 262f, 61f, 241f)
+                quadTo(40f, 220f, 40f, 191f)
+                quadTo(40f, 162f, 61f, 141f)
+                quadTo(82f, 120f, 111f, 120f)
+                quadTo(140f, 120f, 161f, 141f)
+                quadTo(182f, 162f, 182f, 191f)
+                quadTo(182f, 220f, 161f, 241f)
+                quadTo(140f, 262f, 111f, 262f)
+                close()
+                moveTo(630f, 300f)
+                quadTo(628f, 293f, 626f, 286.5f)
+                quadTo(624f, 280f, 619f, 273f)
+                quadTo(610f, 260f, 605f, 244f)
+                quadTo(600f, 228f, 600f, 211f)
+                quadTo(600f, 198f, 603f, 186f)
+                quadTo(606f, 174f, 611f, 163f)
+                lineTo(614f, 157f)
+                lineTo(649f, 174f)
+                lineTo(646f, 181f)
+                quadTo(643f, 188f, 641.5f, 195f)
+                quadTo(640f, 202f, 640f, 210f)
+                quadTo(640f, 221f, 643f, 230.5f)
+                quadTo(646f, 240f, 653f, 250f)
+                quadTo(660f, 261f, 664.5f, 273.5f)
+                quadTo(669f, 286f, 671f, 300f)
+                lineTo(630f, 300f)
+                close()
+                moveTo(503f, 300f)
+                lineTo(471f, 77f)
+                quadTo(522f, 61f, 584.5f, 50.5f)
+                quadTo(647f, 40f, 700f, 40f)
+                quadTo(753f, 40f, 815.5f, 50f)
+                quadTo(878f, 60f, 929f, 77f)
+                quadTo(921f, 133f, 913f, 188.5f)
+                quadTo(905f, 244f, 897f, 300f)
+                lineTo(856f, 300f)
+                lineTo(884f, 105f)
+                quadTo(839f, 94f, 793f, 87f)
+                quadTo(747f, 80f, 700f, 80f)
+                quadTo(653f, 80f, 607f, 87f)
+                quadTo(561f, 94f, 516f, 105f)
+                lineTo(544f, 300f)
+                lineTo(503f, 300f)
+                close()
+                moveTo(758f, 300f)
+                quadTo(757f, 294f, 744f, 275f)
+                quadTo(733f, 263f, 726f, 245.5f)
+                quadTo(719f, 228f, 719f, 210f)
+                quadTo(719f, 196f, 722.5f, 183f)
+                quadTo(726f, 170f, 734f, 159f)
+                lineTo(737f, 154f)
+                lineTo(771f, 176f)
+                lineTo(768f, 181f)
+                quadTo(763f, 187f, 761f, 194f)
+                quadTo(759f, 201f, 759f, 209f)
+                quadTo(759f, 220f, 763.5f, 230f)
+                quadTo(768f, 240f, 776f, 248f)
+                quadTo(785f, 259f, 792.5f, 272.5f)
+                quadTo(800f, 286f, 801f, 300f)
+                lineTo(758f, 300f)
+                close()
+            }
+        }.build()
+        return _CarDefrostLowLeft!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CarDefrostLowLeft: ImageVector? = null

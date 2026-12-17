@@ -1,0 +1,64 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Sharp.VisibilityOff: ImageVector
+    get() {
+        if (_VisibilityOff != null) {
+            return _VisibilityOff!!
+        }
+        _VisibilityOff = ImageVector.Builder(
+            name = "VisibilityOff",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(12f, 6.5f)
+                curveToRelative(2.76f, 0f, 5f, 2.24f, 5f, 5f)
+                curveToRelative(0f, 0.51f, -0.1f, 1f, -0.24f, 1.46f)
+                lineToRelative(3.06f, 3.06f)
+                curveToRelative(1.39f, -1.23f, 2.49f, -2.77f, 3.18f, -4.53f)
+                curveTo(21.27f, 7.11f, 17f, 4f, 12f, 4f)
+                curveToRelative(-1.27f, 0f, -2.49f, 0.2f, -3.64f, 0.57f)
+                lineToRelative(2.17f, 2.17f)
+                curveToRelative(0.47f, -0.14f, 0.96f, -0.24f, 1.47f, -0.24f)
+                close()
+                moveTo(3.42f, 2.45f)
+                lineTo(2.01f, 3.87f)
+                lineToRelative(2.68f, 2.68f)
+                arcTo(11.738f, 11.738f, 0f, false, false, 1f, 11.5f)
+                curveTo(2.73f, 15.89f, 7f, 19f, 12f, 19f)
+                curveToRelative(1.52f, 0f, 2.97f, -0.3f, 4.31f, -0.82f)
+                lineToRelative(3.43f, 3.43f)
+                lineToRelative(1.41f, -1.41f)
+                lineTo(3.42f, 2.45f)
+                close()
+                moveTo(12f, 16.5f)
+                curveToRelative(-2.76f, 0f, -5f, -2.24f, -5f, -5f)
+                curveToRelative(0f, -0.77f, 0.18f, -1.5f, 0.49f, -2.14f)
+                lineToRelative(1.57f, 1.57f)
+                curveToRelative(-0.03f, 0.18f, -0.06f, 0.37f, -0.06f, 0.57f)
+                curveToRelative(0f, 1.66f, 1.34f, 3f, 3f, 3f)
+                curveToRelative(0.2f, 0f, 0.38f, -0.03f, 0.57f, -0.07f)
+                lineTo(14.14f, 16f)
+                curveToRelative(-0.65f, 0.32f, -1.37f, 0.5f, -2.14f, 0.5f)
+                close()
+                moveToRelative(2.97f, -5.33f)
+                arcToRelative(2.97f, 2.97f, 0f, false, false, -2.64f, -2.64f)
+                lineToRelative(2.64f, 2.64f)
+                close()
+            }
+        }.build()
+        return _VisibilityOff!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _VisibilityOff: ImageVector? = null

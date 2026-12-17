@@ -1,0 +1,58 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Rounded.Inventory2: ImageVector
+    get() {
+        if (_Inventory2 != null) {
+            return _Inventory2!!
+        }
+        _Inventory2 = ImageVector.Builder(
+            name = "Inventory2",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(20f, 2f)
+                horizontalLineTo(4f)
+                curveToRelative(-1f, 0f, -2f, 0.9f, -2f, 2f)
+                verticalLineToRelative(3.01f)
+                curveToRelative(0f, 0.72f, 0.43f, 1.34f, 1f, 1.69f)
+                verticalLineTo(20f)
+                curveToRelative(0f, 1.1f, 1.1f, 2f, 2f, 2f)
+                horizontalLineToRelative(14f)
+                curveToRelative(0.9f, 0f, 2f, -0.9f, 2f, -2f)
+                verticalLineTo(8.7f)
+                curveToRelative(0.57f, -0.35f, 1f, -0.97f, 1f, -1.69f)
+                verticalLineTo(4f)
+                curveToRelative(0f, -1.1f, -1f, -2f, -2f, -2f)
+                close()
+                moveToRelative(-6f, 12f)
+                horizontalLineToRelative(-4f)
+                curveToRelative(-0.55f, 0f, -1f, -0.45f, -1f, -1f)
+                reflectiveCurveToRelative(0.45f, -1f, 1f, -1f)
+                horizontalLineToRelative(4f)
+                curveToRelative(0.55f, 0f, 1f, 0.45f, 1f, 1f)
+                reflectiveCurveToRelative(-0.45f, 1f, -1f, 1f)
+                close()
+                moveToRelative(6f, -7f)
+                horizontalLineTo(4f)
+                verticalLineTo(4f)
+                horizontalLineToRelative(16f)
+                verticalLineToRelative(3f)
+                close()
+            }
+        }.build()
+        return _Inventory2!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Inventory2: ImageVector? = null

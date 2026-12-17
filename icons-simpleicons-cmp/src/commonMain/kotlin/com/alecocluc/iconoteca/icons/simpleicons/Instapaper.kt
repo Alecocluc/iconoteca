@@ -1,0 +1,44 @@
+package com.alecocluc.iconoteca.icons.simpleicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val SimpleIcons.Instapaper: ImageVector
+    get() {
+        if (_Instapaper != null) {
+            return _Instapaper!!
+        }
+        _Instapaper = ImageVector.Builder(
+            name = "Instapaper",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(14.766f, 20.259f)
+                curveToRelative(0f, 1.819f, 0.271f, 2.089f, 2.934f, 2.292f)
+                verticalLineTo(24f)
+                horizontalLineTo(6.301f)
+                verticalLineToRelative(-1.449f)
+                curveToRelative(2.666f, -0.203f, 2.934f, -0.473f, 2.934f, -2.292f)
+                verticalLineTo(3.708f)
+                curveToRelative(0f, -1.784f, -0.27f, -2.089f, -2.934f, -2.292f)
+                verticalLineTo(0f)
+                horizontalLineToRelative(11.398f)
+                verticalLineToRelative(1.416f)
+                curveToRelative(-2.662f, 0.203f, -2.934f, 0.506f, -2.934f, 2.292f)
+                verticalLineToRelative(16.551f)
+                close()
+            }
+        }.build()
+        return _Instapaper!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Instapaper: ImageVector? = null

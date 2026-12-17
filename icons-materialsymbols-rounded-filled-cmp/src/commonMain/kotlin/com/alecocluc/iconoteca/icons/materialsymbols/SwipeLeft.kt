@@ -1,0 +1,99 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.SwipeLeft: ImageVector
+    get() {
+        if (_SwipeLeft != null) {
+            return _SwipeLeft!!
+        }
+        _SwipeLeft = ImageVector.Builder(
+            name = "SwipeLeft",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(127f, 220f)
+                lineTo(240f, 220f)
+                quadTo(248f, 220f, 254f, 226f)
+                quadTo(260f, 232f, 260f, 240f)
+                quadTo(260f, 248f, 254f, 254f)
+                quadTo(248f, 260f, 240f, 260f)
+                lineTo(110f, 260f)
+                quadTo(97f, 260f, 88.5f, 251.5f)
+                quadTo(80f, 243f, 80f, 230f)
+                lineTo(80f, 100f)
+                quadTo(80f, 92f, 86f, 86f)
+                quadTo(92f, 80f, 100f, 80f)
+                quadTo(108f, 80f, 114f, 86f)
+                quadTo(120f, 92f, 120f, 100f)
+                lineTo(120f, 173f)
+                quadTo(201f, 109f, 294f, 74.5f)
+                quadTo(387f, 40f, 490f, 40f)
+                quadTo(615f, 40f, 714.5f, 91f)
+                quadTo(814f, 142f, 867f, 236f)
+                quadTo(872f, 244f, 869f, 252f)
+                quadTo(866f, 260f, 858f, 260f)
+                quadTo(847f, 260f, 837.5f, 254.5f)
+                quadTo(828f, 249f, 822f, 240f)
+                quadTo(770f, 162f, 684.5f, 121f)
+                quadTo(599f, 80f, 490f, 80f)
+                quadTo(390f, 80f, 298f, 115.5f)
+                quadTo(206f, 151f, 127f, 220f)
+                close()
+                moveTo(470f, 880f)
+                quadTo(448f, 880f, 428f, 872f)
+                quadTo(408f, 864f, 392f, 848f)
+                lineTo(202f, 658f)
+                quadTo(194f, 650f, 193f, 639f)
+                quadTo(192f, 628f, 198f, 619f)
+                lineTo(199f, 618f)
+                quadTo(210f, 602f, 227.5f, 595.5f)
+                quadTo(245f, 589f, 264f, 594f)
+                lineTo(360f, 620f)
+                lineTo(360f, 280f)
+                quadTo(360f, 267f, 368.5f, 258.5f)
+                quadTo(377f, 250f, 390f, 250f)
+                quadTo(403f, 250f, 411.5f, 258.5f)
+                quadTo(420f, 267f, 420f, 280f)
+                lineTo(420f, 570f)
+                lineTo(487f, 570f)
+                lineTo(487f, 420f)
+                quadTo(487f, 407f, 495.5f, 398.5f)
+                quadTo(504f, 390f, 517f, 390f)
+                quadTo(530f, 390f, 538.5f, 398.5f)
+                quadTo(547f, 407f, 547f, 420f)
+                lineTo(547f, 570f)
+                lineTo(613f, 570f)
+                lineTo(613f, 460f)
+                quadTo(613f, 447f, 621.5f, 438.5f)
+                quadTo(630f, 430f, 643f, 430f)
+                quadTo(656f, 430f, 664.5f, 438.5f)
+                quadTo(673f, 447f, 673f, 460f)
+                lineTo(673f, 570f)
+                lineTo(740f, 570f)
+                lineTo(740f, 540f)
+                quadTo(740f, 527f, 748.5f, 518.5f)
+                quadTo(757f, 510f, 770f, 510f)
+                quadTo(783f, 510f, 791.5f, 518.5f)
+                quadTo(800f, 527f, 800f, 540f)
+                lineTo(800f, 720f)
+                quadTo(800f, 786f, 753f, 833f)
+                quadTo(706f, 880f, 640f, 880f)
+                lineTo(470f, 880f)
+                close()
+            }
+        }.build()
+        return _SwipeLeft!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _SwipeLeft: ImageVector? = null

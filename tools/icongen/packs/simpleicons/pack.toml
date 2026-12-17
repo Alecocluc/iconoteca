@@ -1,0 +1,24 @@
+# Simple Icons — single-variant 24x24 brand logos.
+[pack]
+name        = "simpleicons"
+receiver    = "SimpleIcons"
+package     = "com.alecocluc.iconoteca.icons.simpleicons"
+license     = "CC0-1.0"
+license_url = "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+license_notice = """
+Simple Icons contains third-party brand logos. Those brands may be protected by
+trademark and other laws even though the artwork is offered under CC0. You are
+responsible for ensuring your use complies with the applicable brand guidelines
+and law. See https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md.
+"""
+
+[source]
+kind    = "npm"
+package = "simple-icons"
+repo    = "https://github.com/simple-icons/simple-icons"
+ref     = "16.26.0"
+
+[[variant]]
+id            = ""
+glob          = "icons/*.svg"
+default_color = "#000000"

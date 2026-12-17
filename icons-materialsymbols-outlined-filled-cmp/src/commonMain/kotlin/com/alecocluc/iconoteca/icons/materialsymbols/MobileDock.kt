@@ -1,0 +1,66 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.OutlinedFilled.MobileDock: ImageVector
+    get() {
+        if (_MobileDock != null) {
+            return _MobileDock!!
+        }
+        _MobileDock = ImageVector.Builder(
+            name = "MobileDock",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(500f, 231f)
+                quadTo(509f, 222f, 509f, 210f)
+                quadTo(509f, 198f, 500f, 189f)
+                quadTo(491f, 180f, 479f, 180f)
+                quadTo(467f, 180f, 458f, 189f)
+                quadTo(449f, 198f, 449f, 210f)
+                quadTo(449f, 222f, 458f, 231f)
+                quadTo(467f, 240f, 479f, 240f)
+                quadTo(491f, 240f, 500f, 231f)
+                close()
+                moveTo(720f, 100f)
+                lineTo(720f, 206f)
+                quadTo(735f, 208f, 743.5f, 220.5f)
+                quadTo(752f, 233f, 752f, 249f)
+                lineTo(752f, 303f)
+                quadTo(752f, 319f, 743.5f, 332f)
+                quadTo(735f, 345f, 720f, 347f)
+                lineTo(720f, 700f)
+                quadTo(720f, 725f, 702.5f, 742.5f)
+                quadTo(685f, 760f, 660f, 760f)
+                lineTo(301f, 760f)
+                quadTo(276f, 760f, 258.5f, 742.5f)
+                quadTo(241f, 725f, 241f, 700f)
+                lineTo(241f, 100f)
+                quadTo(241f, 75f, 258.5f, 57.5f)
+                quadTo(276f, 40f, 301f, 40f)
+                lineTo(660f, 40f)
+                quadTo(685f, 40f, 702.5f, 57.5f)
+                quadTo(720f, 75f, 720f, 100f)
+                close()
+                moveTo(320f, 910f)
+                lineTo(320f, 850f)
+                lineTo(640f, 850f)
+                lineTo(640f, 910f)
+                lineTo(320f, 910f)
+                close()
+            }
+        }.build()
+        return _MobileDock!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _MobileDock: ImageVector? = null

@@ -1,0 +1,145 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.RoundedFilled.Kayaking: ImageVector
+    get() {
+        if (_Kayaking != null) {
+            return _Kayaking!!
+        }
+        _Kayaking = ImageVector.Builder(
+            name = "Kayaking",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(120f, 920f)
+                lineTo(110f, 920f)
+                quadTo(97f, 920f, 88.5f, 911.5f)
+                quadTo(80f, 903f, 80f, 890f)
+                quadTo(80f, 877f, 88.5f, 868.5f)
+                quadTo(97f, 860f, 110f, 860f)
+                lineTo(120f, 860f)
+                quadTo(146f, 860f, 171f, 853f)
+                quadTo(196f, 846f, 220f, 828f)
+                quadTo(228f, 821f, 240f, 821f)
+                quadTo(252f, 821f, 260f, 828f)
+                quadTo(284f, 846f, 309f, 853f)
+                quadTo(334f, 860f, 360f, 860f)
+                quadTo(385f, 860f, 410.5f, 852.5f)
+                quadTo(436f, 845f, 460f, 828f)
+                quadTo(469f, 822f, 480.5f, 822f)
+                quadTo(492f, 822f, 500f, 828f)
+                quadTo(524f, 846f, 549f, 853f)
+                quadTo(574f, 860f, 600f, 860f)
+                quadTo(625f, 860f, 650.5f, 852.5f)
+                quadTo(676f, 845f, 700f, 828f)
+                quadTo(708f, 822f, 720f, 822f)
+                quadTo(732f, 822f, 740f, 828f)
+                quadTo(764f, 845f, 789.5f, 852.5f)
+                quadTo(815f, 860f, 840f, 860f)
+                lineTo(850f, 860f)
+                quadTo(863f, 860f, 871.5f, 868.5f)
+                quadTo(880f, 877f, 880f, 890f)
+                quadTo(880f, 903f, 871.5f, 911.5f)
+                quadTo(863f, 920f, 850f, 920f)
+                lineTo(840f, 920f)
+                quadTo(811f, 920f, 780.5f, 911.5f)
+                quadTo(750f, 903f, 720f, 880f)
+                quadTo(690f, 903f, 659.5f, 911.5f)
+                quadTo(629f, 920f, 600f, 920f)
+                quadTo(571f, 920f, 540.5f, 911.5f)
+                quadTo(510f, 903f, 480f, 880f)
+                quadTo(450f, 903f, 419.5f, 911.5f)
+                quadTo(389f, 920f, 360f, 920f)
+                quadTo(331f, 920f, 300.5f, 911.5f)
+                quadTo(270f, 903f, 240f, 880f)
+                quadTo(210f, 903f, 179.5f, 911.5f)
+                quadTo(149f, 920f, 120f, 920f)
+                close()
+                moveTo(428.5f, 344.5f)
+                quadTo(407f, 323f, 407f, 293f)
+                quadTo(407f, 263f, 428.5f, 241.5f)
+                quadTo(450f, 220f, 480f, 220f)
+                quadTo(510f, 220f, 531.5f, 241.5f)
+                quadTo(553f, 263f, 553f, 293f)
+                quadTo(553f, 323f, 531.5f, 344.5f)
+                quadTo(510f, 366f, 480f, 366f)
+                quadTo(450f, 366f, 428.5f, 344.5f)
+                close()
+                moveTo(360f, 764f)
+                quadTo(336f, 764f, 312.5f, 754.5f)
+                quadTo(289f, 745f, 269f, 728f)
+                quadTo(255f, 717f, 239f, 716.5f)
+                quadTo(223f, 716f, 210f, 726f)
+                quadTo(201f, 733f, 192f, 739.5f)
+                quadTo(183f, 746f, 174f, 751f)
+                quadTo(160f, 748f, 144.5f, 744.5f)
+                quadTo(129f, 741f, 113f, 736f)
+                quadTo(72f, 725f, 72f, 700f)
+                quadTo(72f, 675f, 113f, 664f)
+                quadTo(158f, 652f, 205f, 642f)
+                quadTo(252f, 632f, 293f, 625f)
+                lineTo(349f, 446f)
+                quadTo(357f, 418f, 383f, 407f)
+                quadTo(409f, 396f, 434f, 409f)
+                lineTo(540f, 465f)
+                lineTo(661f, 401f)
+                lineTo(731f, 239f)
+                lineTo(715f, 198f)
+                quadTo(713f, 192f, 713.5f, 186f)
+                quadTo(714f, 180f, 716f, 175f)
+                lineTo(747f, 108f)
+                quadTo(752f, 97f, 763.5f, 92.5f)
+                quadTo(775f, 88f, 786f, 93f)
+                lineTo(841f, 118f)
+                quadTo(852f, 123f, 856.5f, 134.5f)
+                quadTo(861f, 146f, 856f, 157f)
+                lineTo(826f, 224f)
+                quadTo(824f, 229f, 819f, 233f)
+                quadTo(814f, 237f, 809f, 239f)
+                lineTo(768f, 255f)
+                lineTo(612f, 618f)
+                quadTo(669f, 625f, 730.5f, 637.5f)
+                quadTo(792f, 650f, 847f, 664f)
+                quadTo(886f, 675f, 886f, 700f)
+                quadTo(886f, 725f, 847f, 736f)
+                quadTo(831f, 741f, 815.5f, 744.5f)
+                quadTo(800f, 748f, 786f, 751f)
+                quadTo(777f, 746f, 768f, 739.5f)
+                quadTo(759f, 733f, 750f, 726f)
+                quadTo(737f, 716f, 721f, 716.5f)
+                quadTo(705f, 717f, 691f, 728f)
+                quadTo(671f, 745f, 647.5f, 754.5f)
+                quadTo(624f, 764f, 600f, 764f)
+                quadTo(576f, 764f, 552.5f, 754.5f)
+                quadTo(529f, 745f, 509f, 728f)
+                quadTo(496f, 717f, 480f, 717f)
+                quadTo(464f, 717f, 451f, 728f)
+                quadTo(431f, 745f, 407.5f, 754.5f)
+                quadTo(384f, 764f, 360f, 764f)
+                close()
+                moveTo(569f, 613f)
+                lineTo(621f, 489f)
+                lineTo(540f, 531f)
+                lineTo(464f, 493f)
+                lineTo(428f, 610f)
+                lineTo(480f, 610f)
+                quadTo(503f, 610f, 524.5f, 610.5f)
+                quadTo(546f, 611f, 569f, 613f)
+                close()
+            }
+        }.build()
+        return _Kayaking!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Kayaking: ImageVector? = null

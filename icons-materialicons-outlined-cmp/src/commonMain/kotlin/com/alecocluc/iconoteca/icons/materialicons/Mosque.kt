@@ -1,0 +1,86 @@
+package com.alecocluc.iconoteca.icons.materialicons
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialIcons.Outlined.Mosque: ImageVector
+    get() {
+        if (_Mosque != null) {
+            return _Mosque!!
+        }
+        _Mosque = ImageVector.Builder(
+            name = "Mosque",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(24f, 7f)
+                curveToRelative(0f, -1.1f, -2f, -3f, -2f, -3f)
+                reflectiveCurveToRelative(-2f, 1.9f, -2f, 3f)
+                curveToRelative(0f, 0.74f, 0.4f, 1.38f, 1f, 1.72f)
+                verticalLineTo(13f)
+                horizontalLineToRelative(-2f)
+                verticalLineToRelative(-2f)
+                curveToRelative(0f, -0.95f, -0.66f, -1.74f, -1.55f, -1.94f)
+                curveToRelative(0.34f, -0.58f, 0.55f, -1.25f, 0.55f, -1.97f)
+                curveToRelative(0f, -1.31f, -0.65f, -2.53f, -1.74f, -3.25f)
+                lineTo(12f, 1f)
+                lineTo(7.74f, 3.84f)
+                arcTo(3.887f, 3.887f, 0f, false, false, 6f, 7.09f)
+                curveToRelative(0f, 0.72f, 0.21f, 1.39f, 0.55f, 1.96f)
+                curveTo(5.66f, 9.26f, 5f, 10.05f, 5f, 11f)
+                verticalLineToRelative(2f)
+                horizontalLineTo(3f)
+                verticalLineTo(8.72f)
+                curveToRelative(0.6f, -0.34f, 1f, -0.98f, 1f, -1.72f)
+                curveToRelative(0f, -1.1f, -2f, -3f, -2f, -3f)
+                reflectiveCurveTo(0f, 5.9f, 0f, 7f)
+                curveToRelative(0f, 0.74f, 0.4f, 1.38f, 1f, 1.72f)
+                verticalLineTo(21f)
+                horizontalLineToRelative(10f)
+                verticalLineToRelative(-4f)
+                curveToRelative(0f, -0.55f, 0.45f, -1f, 1f, -1f)
+                reflectiveCurveToRelative(1f, 0.45f, 1f, 1f)
+                verticalLineToRelative(4f)
+                horizontalLineToRelative(10f)
+                verticalLineTo(8.72f)
+                curveToRelative(0.6f, -0.34f, 1f, -0.98f, 1f, -1.72f)
+                close()
+                moveTo(8.85f, 5.5f)
+                lineTo(12f, 3.4f)
+                lineToRelative(3.15f, 2.1f)
+                curveToRelative(0.53f, 0.36f, 0.85f, 0.95f, 0.85f, 1.59f)
+                curveTo(16f, 8.14f, 15.14f, 9f, 14.09f, 9f)
+                horizontalLineTo(9.91f)
+                curveTo(8.86f, 9f, 8f, 8.14f, 8f, 7.09f)
+                curveToRelative(0f, -0.64f, 0.32f, -1.23f, 0.85f, -1.59f)
+                close()
+                moveTo(21f, 19f)
+                horizontalLineToRelative(-6f)
+                verticalLineToRelative(-2f)
+                curveToRelative(0f, -1.65f, -1.35f, -3f, -3f, -3f)
+                reflectiveCurveToRelative(-3f, 1.35f, -3f, 3f)
+                verticalLineToRelative(2f)
+                horizontalLineTo(3f)
+                verticalLineToRelative(-4f)
+                horizontalLineToRelative(4f)
+                verticalLineToRelative(-4f)
+                horizontalLineToRelative(10f)
+                verticalLineToRelative(4f)
+                horizontalLineToRelative(4f)
+                verticalLineToRelative(4f)
+                close()
+            }
+        }.build()
+        return _Mosque!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Mosque: ImageVector? = null

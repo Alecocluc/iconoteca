@@ -1,0 +1,46 @@
+package com.alecocluc.iconoteca.icons.fluentui
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val FluentIcons.Filled.CellularData424: ImageVector
+    get() {
+        if (_CellularData424 != null) {
+            return _CellularData424!!
+        }
+        _CellularData424 = ImageVector.Builder(
+            name = "CellularData424",
+            defaultWidth = 24.dp,
+            defaultHeight = 24.dp,
+            viewportWidth = 24f,
+            viewportHeight = 24f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(8f, 14f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, 1f)
+                verticalLineToRelative(4f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, -1f)
+                verticalLineToRelative(-4f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, -1f)
+                close()
+                moveToRelative(-4f, 3f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, 0.98f)
+                verticalLineToRelative(1.04f)
+                arcTo(1f, 1f, 0f, false, true, 4f, 20f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, -0.98f)
+                verticalLineToRelative(-1.04f)
+                arcTo(1f, 1f, 0f, false, true, 4f, 17f)
+                close()
+            }
+        }.build()
+        return _CellularData424!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _CellularData424: ImageVector? = null

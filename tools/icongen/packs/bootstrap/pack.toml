@@ -1,0 +1,27 @@
+# Bootstrap Icons — a single flat `icons/` dir, 16x16, fill="currentColor".
+# Upstream is not split into fill/outline folders: ~670 icons have a `-fill`
+# companion (e.g. `alarm.svg` + `alarm-fill.svg`). We model two variants — the
+# outline set excludes `*-fill.svg`, the fill set strips the `-fill` suffix.
+[pack]
+name        = "bootstrap"
+receiver    = "Bootstrap"
+package     = "com.alecocluc.iconoteca.icons.bootstrap"
+license     = "MIT"
+license_url = "https://github.com/twbs/icons/blob/main/LICENSE"
+
+[source]
+kind = "git"
+repo = "https://github.com/twbs/icons.git"
+ref  = "v1.13.1"
+
+[[variant]]
+id            = "outline"
+glob          = "icons/*.svg"
+exclude_glob  = "icons/*-fill.svg"
+default_color = "#000000"
+
+[[variant]]
+id                = "fill"
+glob              = "icons/*-fill.svg"
+name_strip_suffix = "-fill"
+default_color     = "#000000"

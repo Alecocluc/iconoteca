@@ -1,0 +1,80 @@
+package com.alecocluc.iconoteca.icons.materialsymbols
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val MaterialSymbols.Outlined.EventSeat: ImageVector
+    get() {
+        if (_EventSeat != null) {
+            return _EventSeat!!
+        }
+        _EventSeat = ImageVector.Builder(
+            name = "EventSeat",
+            defaultWidth = 960.dp,
+            defaultHeight = 960.dp,
+            viewportWidth = 960f,
+            viewportHeight = 960f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(160f, 840f)
+                lineTo(160f, 620f)
+                lineTo(800f, 620f)
+                lineTo(800f, 840f)
+                lineTo(740f, 840f)
+                lineTo(740f, 680f)
+                lineTo(220f, 680f)
+                lineTo(220f, 840f)
+                lineTo(160f, 840f)
+                close()
+                moveTo(169.88f, 550f)
+                quadTo(149f, 550f, 134.5f, 535.38f)
+                quadTo(120f, 520.76f, 120f, 499.88f)
+                quadTo(120f, 479f, 134.62f, 464.5f)
+                quadTo(149.24f, 450f, 170.12f, 450f)
+                quadTo(191f, 450f, 205.5f, 464.62f)
+                quadTo(220f, 479.24f, 220f, 500.12f)
+                quadTo(220f, 521f, 205.38f, 535.5f)
+                quadTo(190.76f, 550f, 169.88f, 550f)
+                close()
+                moveTo(280f, 560f)
+                lineTo(280f, 180f)
+                quadTo(280f, 155.25f, 297.63f, 137.62f)
+                quadTo(315.25f, 120f, 340f, 120f)
+                lineTo(620f, 120f)
+                quadTo(644.75f, 120f, 662.38f, 137.62f)
+                quadTo(680f, 155.25f, 680f, 180f)
+                lineTo(680f, 560f)
+                lineTo(280f, 560f)
+                close()
+                moveTo(754.5f, 535.38f)
+                quadTo(740f, 520.76f, 740f, 499.88f)
+                quadTo(740f, 479f, 754.62f, 464.5f)
+                quadTo(769.24f, 450f, 790.12f, 450f)
+                quadTo(811f, 450f, 825.5f, 464.62f)
+                quadTo(840f, 479.24f, 840f, 500.12f)
+                quadTo(840f, 521f, 825.38f, 535.5f)
+                quadTo(810.76f, 550f, 789.88f, 550f)
+                quadTo(769f, 550f, 754.5f, 535.38f)
+                close()
+                moveTo(340f, 500f)
+                lineTo(620f, 500f)
+                lineTo(620f, 180f)
+                lineTo(340f, 180f)
+                lineTo(340f, 500f)
+                close()
+                moveTo(340f, 500f)
+                lineTo(620f, 500f)
+                lineTo(340f, 500f)
+                close()
+            }
+        }.build()
+        return _EventSeat!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _EventSeat: ImageVector? = null

@@ -1,0 +1,73 @@
+package com.alecocluc.iconoteca.icons.phosphor
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+public val Phosphor.Regular.Command: ImageVector
+    get() {
+        if (_Command != null) {
+            return _Command!!
+        }
+        _Command = ImageVector.Builder(
+            name = "Command",
+            defaultWidth = 256.dp,
+            defaultHeight = 256.dp,
+            viewportWidth = 256f,
+            viewportHeight = 256f,
+        ).apply {
+            path(
+                fill = SolidColor(Color(0xFF000000)),
+            ) {
+                moveTo(180f, 144f)
+                horizontalLineTo(160f)
+                verticalLineTo(112f)
+                horizontalLineToRelative(20f)
+                arcToRelative(36f, 36f, 0f, true, false, -36f, -36f)
+                verticalLineTo(96f)
+                horizontalLineTo(112f)
+                verticalLineTo(76f)
+                arcToRelative(36f, 36f, 0f, true, false, -36f, 36f)
+                horizontalLineTo(96f)
+                verticalLineToRelative(32f)
+                horizontalLineTo(76f)
+                arcToRelative(36f, 36f, 0f, true, false, 36f, 36f)
+                verticalLineTo(160f)
+                horizontalLineToRelative(32f)
+                verticalLineToRelative(20f)
+                arcToRelative(36f, 36f, 0f, true, false, 36f, -36f)
+                close()
+                moveTo(160f, 76f)
+                arcToRelative(20f, 20f, 0f, true, true, 20f, 20f)
+                horizontalLineTo(160f)
+                close()
+                moveTo(56f, 76f)
+                arcToRelative(20f, 20f, 0f, false, true, 40f, 0f)
+                verticalLineTo(96f)
+                horizontalLineTo(76f)
+                arcTo(20f, 20f, 0f, false, true, 56f, 76f)
+                close()
+                moveTo(96f, 180f)
+                arcToRelative(20f, 20f, 0f, true, true, -20f, -20f)
+                horizontalLineTo(96f)
+                close()
+                moveToRelative(16f, -68f)
+                horizontalLineToRelative(32f)
+                verticalLineToRelative(32f)
+                horizontalLineTo(112f)
+                close()
+                moveToRelative(68f, 88f)
+                arcToRelative(20f, 20f, 0f, false, true, -20f, -20f)
+                verticalLineTo(160f)
+                horizontalLineToRelative(20f)
+                arcToRelative(20f, 20f, 0f, false, true, 0f, 40f)
+                close()
+            }
+        }.build()
+        return _Command!!
+    }
+
+@Suppress("ObjectPropertyName")
+private var _Command: ImageVector? = null
